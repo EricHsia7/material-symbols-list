@@ -2,9 +2,9 @@
   "search_index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/search-index.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/search-index.gz",
-    "md5": "d049bc1b533c21b176126f9b5b92e1ff",
-    "sha256": "1bf7cc15dfb1bb8698b158eb7d1677435ac3ba97f659c394927dd0a39cea5fe3",
-    "sha512": "ede95b1f3e326df6d70ae970d627ca8e925e9a12e4ef1d4b1f0fb78b45902f5ae18052620bba20682158726d985222691221cef7bcb8ef6aa866f864abebe828"
+    "md5": "14be7f1e08c3d4f5c88e9b41050b6dbe",
+    "sha256": "2851a61b539d244916ed74f2e4dd4e9492070f5820c68475d95d3063fe575cae",
+    "sha512": "162028fb8b5b77919cd81c06f33fbf22b9404591c4de935c35b824bc2bfd48f131a705d86cb534b690b43acc2812f035977436ead6443caaaa064401b40407bd"
   },
   "index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/index.json",
@@ -16,9 +16,9 @@
   "similarity": {
     "raw": "https://erichsia7.github.io/material-symbols-list/similarity.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/similarity.gz",
-    "md5": "a06d71379ee8b65c4eeb061c082505a8",
-    "sha256": "dbd3f8a03dfdef805d944c2cb48d306d04e894ce93fab107b01f9baaebf05739",
-    "sha512": "707ce1796d0e6132ebb137c8ceefec218efaf5866a91fac0d913c345185f74b83202e0d15fe328034902b369a8c12117a198a3236b4df4b4138f1ce91ad42dba"
+    "md5": "4794019d717a600779acb208b77c79fd",
+    "sha256": "37e10af6cd17cd9e51c4d1853fe70db6e11a16d2345ed0fca624ba00cf2391f4",
+    "sha512": "4533a9b23467e5716bd2ce77a0fa98fe7a063254b04da76edf55b64a700a130eebbd8231d0369c41587b0ca1944eec8044e1023ad7a201b987ac579276d2995e"
   },
   "description": {
     "raw": "https://erichsia7.github.io/material-symbols-list/description.json",
