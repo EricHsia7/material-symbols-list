@@ -2,29 +2,29 @@
   "search_index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/search-index.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/search-index.gz",
-    "md5": "4a76bb208b257cd2a5dd2e10da0ae7ab",
-    "sha256": "f7c7a1b6b8ca62b729df28911cfcf30258c42627c515fa9fcd1c110d5f615b29",
-    "sha512": "a5c61e70852c67518886c1d004451f74a5f37ef5640609c48d491d784148ff7e5def102207793af45e0e6fec1eb841d762e7938334b5df1a20f17c9df0d6b1f8"
+    "md5": "db698a6a6f0c651521b38052f240dcef",
+    "sha256": "3a935a5ceababf8bd79926042d9acda7ee058360970acfe019518ba6bcd396cc",
+    "sha512": "69fe7a9d8c0e99cdb34129b6580d89f4b718dc4719f394cbcae0e63e2dae4dcfafa7ae6879d33c8a7260025f219cc27c5defa60cb6b00bf72692c1b3f359afda"
   },
   "index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/index.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/index.gz",
-    "md5": "fee3456a99e372546c65e37edd2704c9",
-    "sha256": "2cc00544cbba0876781e0860110bb0cddf5f78f47f8108c6a513eb354caac749",
-    "sha512": "820320ab235071388d05b2533a90ea6ac4d203f87a79b56a37f25ca9c0ed1400c1ac06bfa970478d4baf30796c3aa924f50347bf752c67b66c04b099c86976af"
+    "md5": "7497bb92c61f2fa991d6c2114c7c0a3c",
+    "sha256": "eb1bac8a07a276a84ef3b884452ff9408e2e06ed6f7f839f81b8492b1f1f1e82",
+    "sha512": "9a20f465155df0b364f879158df9124dab5fb40b8c403d66a5c853523495d3cb11a362d27a679d648a160b9cedf602ac9fab613bb881496479e72f9f16ab6c43"
   },
   "similarity": {
     "raw": "https://erichsia7.github.io/material-symbols-list/similarity.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/similarity.gz",
-    "md5": "7717004cf0317548f539fc17f509bc14",
-    "sha256": "8c9b52bd5b03dd77f52494e70b19625ac1f3fcd537b753174c2203598c235fce",
-    "sha512": "b034482e65f837150f4da6b04481691d8b4d49400d5f5f59700cc7b10ebec9c7f201bc5b4de573a6b34a9fda0f30ecb04d3a483c4b152dcc75e7d49d63653bd8"
+    "md5": "97e33a4ae1d151567267a4ac1f7fb1a6",
+    "sha256": "4d9d980c019ff43a142d42f190d38ec6b3184a57501c0b234645a32f9ffbed06",
+    "sha512": "2602ba36df4552802462fddba466cc364588d44e8e5154718ede1c0f28668dbe083f338a29eda90cfeb71b7ced80e7ee9e1573b320f8105d57cd212d5d9eecbc"
   },
   "description": {
     "raw": "https://erichsia7.github.io/material-symbols-list/description.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/description.gz",
-    "md5": "28d7785f153b012a8d42940394a75446",
-    "sha256": "262fa7c39fd667ef4c7f377bff0349087d38320c6ff1d8cb09f89cc4a04abae2",
-    "sha512": "c90f662da7a31eb18fd82427356edd96143271afade0f449c0fc7afb85a825565e84f01e628516dd793e9b5828ffd4c696253eb27b50950becc237cfd2b4f0cd"
+    "md5": "08828958d4123917bf47cee19883698c",
+    "sha256": "957ee9c975f5dcabed9b9f4f7c76d339279d13923a80224ad50161c0add7a8f1",
+    "sha512": "f9f6f08ac2ec2841a0d0a89de5ae0007a69c9f1651fe51c700b36d07fda6c82dbcbd7c308eb83c9a73ea30360eec5d55e7214c65f9a05baf56c560fbbb2422e2"
   }
 }

@@ -366,7 +366,6 @@ export type MaterialSymbol = '123'
  | 'backlight_low'
  | 'backpack'
  | 'backspace'
- | 'backup'
  | 'backup_table'
  | 'badge'
  | 'badge_critical_battery'
@@ -735,6 +734,7 @@ export type MaterialSymbol = '123'
  | 'chess_pawn'
  | 'chess_pawn_2'
  | 'chess_queen'
+ | 'chess_queen_off'
  | 'chess_rook'
  | 'chevron_backward'
  | 'chevron_forward'
@@ -2088,6 +2088,7 @@ export type MaterialSymbol = '123'
  | 'magnify_fullscreen'
  | 'mail'
  | 'mail_asterisk'
+ | 'mail_gear'
  | 'mail_lock'
  | 'mail_off'
  | 'mail_person'
@@ -4682,8 +4683,6 @@ _backlight_low = 'backlight_low',
 _backpack = 'backpack',
 /** The icon shows a left-pointing arrow in the shape of an eraser key. This indicates the action used to delete or revert the last character typed while editing text. */
 _backspace = 'backspace',
-/** An image showing data flowing into or being stored within a cloud formation. This signifies that files are being safely backed up or synchronized across multiple devices. */
-_backup = 'backup',
 /** Depicts a clearly delineated grid structure with intersecting rows and columns. This icon typically represents structured data or content, like a spreadsheet or table format. */
 _backup_table = 'backup_table',
 /** Depicts a circular patch or stylized sticker that can be affixed to clothing or an object. This symbol is commonly used to denote special status, membership, or recognized achievement. */
@@ -5420,6 +5419,8 @@ _chess_pawn = 'chess_pawn',
 _chess_pawn_2 = 'chess_pawn_2',
 /** It depicts one of the distinct pieces used in the game of chess. This piece generally symbolizes royalty, power, or strategic authority. */
 _chess_queen = 'chess_queen',
+/** The design shows a highly abstract silhouette of a stylized chess piece. It generally represents the queen, and in digital contexts, it may indicate that the piece is removed or currently unavailable. */
+_chess_queen_off = 'chess_queen_off',
 /** A stylized piece resembling a castle tower is shown here. It represents one of the most straightforward and powerful pieces in the game of chess. */
 _chess_rook = 'chess_rook',
 /** A pointing triangle composed of an arrowhead and a line segment points to the left. It commonly indicates going back, returning to a previous screen, or moving backward. */
@@ -8126,6 +8127,8 @@ _magnify_fullscreen = 'magnify_fullscreen',
 _mail = 'mail',
 /** The icon depicts an open envelope shape paired with a prominent asterisk symbol. This combination typically indicates supplementary details, footnotes, or special notes regarding a message or email communication. */
 _mail_asterisk = 'mail_asterisk',
+/** The image features a mail envelope integrated with a settings gear. It is commonly used to represent mail preferences or account configuration. */
+_mail_gear = 'mail_gear',
 /** The design features an outline of an open envelope paired with a closed padlock icon. This combination is used to indicate that communications are confidential, protected, or encrypted. */
 _mail_lock = 'mail_lock',
 /** The icon depicts a simple outline of an open envelope overlaid with a strong diagonal slash. It is commonly used to signify sending messages or outgoing communication that leaves the current system. */
@@ -11629,13 +11632,13 @@ _water_do = 'water_do',
 _water_drop = 'water_drop',
 /** The design features two stylized, rounded water droplets of different sizes. It commonly represents themes of liquid elements, purity, refreshment, or hydration in various contexts. */
 _water_drops = 'water_drops',
-/** A single drop of water is depicted. It is commonly used to represent liquids, hydration, or environmental themes. */
+/** The icon shows a stylized water droplet containing a lightning bolt symbol. This symbol typically represents electrical energy, often indicating charging status or available power. */
 _water_ec = 'water_ec',
-/** The image shows a clear cup that is entirely filled up with water. This is often used to represent refreshment, hydration, or potable liquid. */
+/** The icon shows a stylized cup filled completely with a liquid. It is typically used to represent a beverage or a container that is full of fluid. */
 _water_full = 'water_full',
-/** Depicts an appliance designed for elevating water temperature. It often signifies hot water access, warmth, or facilities like spas and saunas. */
+/** The icon visually combines elements representing water and heat. This icon is typically used to indicate the presence of hot water or a water heating system. */
 _water_heater = 'water_heater',
-/** A padlock overlaying a glass of water. This commonly signifies security, privacy protection, or restricted access to information. */
+/** This icon depicts a solid, recognizable padlock. It is commonly used to signify that a system, data, or connection is secure, encrypted, or protected. */
 _water_lock = 'water_lock',
 /** The icon depicts a simple outline of a drinking glass or cup containing a wavy horizontal line segment. This visual typically signifies low fluid levels, often used to represent dehydration or the need for increased hydration. */
 _water_loss = 'water_loss',
