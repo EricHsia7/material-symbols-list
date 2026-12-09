@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { makeDirectory, writeTextFile, getFiles, readFile } = require('./files.js');
-const emojiRegex = require('emoji-regex');
+const { default: emojiRegex } = require('emoji-regex');
 const { splitByDelimiter, joinByDelimiters } = require('./split.js');
 const { gzipSync } = require('fflate');
 
