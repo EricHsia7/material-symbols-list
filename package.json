@@ -1,11 +1,11 @@
 {
   "dependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "emoji-regex": "10.6.0",
-    "fflate": "0.8.3",
+    "emoji-regex": "11.0.0",
+    "fflate": "0.8.4",
     "gh-pages": "6.3.0",
-    "jimp": "1.6.1",
+    "jimp": "2.3.0",
     "js-levenshtein": "1.1.6",
-    "ollama": "0.6.3"
+    "ollama": "0.6.4"
   }
 }
