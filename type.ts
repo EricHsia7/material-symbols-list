@@ -3946,65 +3946,65 @@ export type MaterialSymbol = '123'
  | 'zoom_out_map';
 
 export enum MaterialSymbolList {
-/** It depicts the numerals one, two, and three lined up in a sequence. This commonly indicates a basic set of functions, a progression through steps, or numbered input options. */
+/** The design consists of the three numerals 1, 2, and 3 presented in a clear, bold font. This icon is generally used to denote numerical data, count items, or represent a fundamental series. */
 _123 = '123',
-/** It depicts an arrow that traces a path forming a complete circle. This symbol commonly suggests continuity, full rotations, or cycles of completion. */
+/** The icon depicts a thick, curved arrow that sweeps back upon itself, forming a continuous loop. It is typically used in interfaces to signify a refresh, reload, or update function. */
 _360 = '360',
-/** Depicts the number ten followed by the letter K. This notation commonly signifies large quantities, financial milestones, or rates reaching ten thousand units. */
+/** The image displays "10K" centered within a defined square shape. This notation is typically used as a shorthand to indicate a quantity or metric scaled by thousands. */
 _10k = '10k',
-/** Depicts the number ten, often displayed within a gauge or digital read-out face. This marker indicates an exact measurement or specific value point for tracking status, intensity, or level. */
+/** The icon clearly displays the number 10 and the abbreviation MP within a square frame. This symbol is generally used to indicate a resolution of 10 megapixels, often associated with digital cameras. */
 _10mp = '10mp',
-/** Depicts the measurement value 11 megapixels. This metric indicates the resolution power of a digital image sensor, suggesting detailed quality for photography or videography. */
+/** It depicts the text "11 mp" centered within a simple square outline. This symbol is commonly used to specify the megapixel count, indicating the image resolution or quality of a device. */
 _11mp = '11mp',
-/** This label indicates the megapixel count being used for image capture. It helps users understand the resolution or detail level of the photo they are about to take. */
+/** The design features the characters "12 MP" positioned inside a clear square border. This symbol commonly indicates the camera sensor's resolution, specifying twelve megapixels. */
 _12mp = '12mp',
-/** Depicts an adjustable dial or slider control panel component. This indicator is typically used within settings menus to choose the desired vacuum suction level or cleaning speed. */
+/** The icon displays the numbers 13 and the abbreviation MP contained within a square frame. This symbol is typically used to indicate a precise operational mode or intensity level of an appliance. */
 _13mp = '13mp',
-/** The text displays the measurement of fourteen megapixels. This setting determines the image's overall resolution and detail captured during a photograph. */
+/** The icon depicts the numbers "14" and the letters "MP" contained within a square outline. This symbol typically indicates that a device possesses a 14-megapixel resolution capability. */
 _14mp = '14mp',
-/** This selection indicator shows fifteen megapixels of resolution detail. This setting specifies the maximum potential image size and level of photographic clarity. */
+/** The design features the text "15 MP" centered within a square frame. This icon indicates the camera's resolution, signifying a sensor capable of capturing 15 megapixels. */
 _15mp = '15mp',
-/** The indicator displays the numeric value and unit measurement for image capacity. This specifies the resolution of a camera sensor or lens in megapixels, indicating detail level. */
+/** The image displays "16 MP" centered inside a square frame. This icon is a common indicator of camera specification, representing a resolution of 16 megapixels. */
 _16mp = '16mp',
-/** The display shows "17mp," representing seventeen megapixels of image resolution. This measurement indicates the detail capacity and potential size for photos captured by the device's camera sensor. */
+/** The design features the text "17 MP" displayed inside a simple square graphic. It is typically used to specify a device's capability or a certain level of quality. */
 _17mp = '17mp',
-/** Depicts the number 18 followed by an arrow pointing upwards, suggesting increase. It commonly indicates positive progress, improvement, or a high score achievement. */
+/** The icon features the number 18 centered within a square frame. This symbol is used to indicate that the content is rated for adults aged 18 and over. */
 _18_up_rating = '18_up_rating',
-/** The symbol shows text indicating an image capture specification. It is commonly used in technology and photography to denote the camera's digital sensor resolution or detail level. */
+/** The design features the number 18 alongside the abbreviation MP, presented within a distinct square border. This symbol commonly signifies a sensor's resolution, indicating that the device captures images at 18 megapixels. */
 _18mp = '18mp',
-/** A representation of advanced photographic specifications. This indicates the high potential for detail and clarity in captured images. */
+/** The icon clearly depicts the characters "19mp" enclosed within a simple square outline. This notation typically represents a measurement of capability or a specific performance designation within a digital system. */
 _19mp = '19mp',
-/** A small, subtle gray badge is positioned next to the number one thousand. This usually indicates a threshold of success or popularity, such as reaching over one thousand users. */
+/** The design features the characters "1K" inside a distinct square frame. This symbol typically refers to a value of one thousand, often used to denote scale or quantity. */
 _1k = '1k',
-/** This icon displays the number one thousand followed by a plus sign. It indicates an ongoing, substantial total or cumulative metric. */
+/** The icon features the characters "1K+" displayed inside a square outline. It is generally used to denote a specific numerical value or a measurable standard. */
 _1k_plus = '1k_plus',
-/** Depicts an indicator, often consisting of stylized waves or vertical bars. This confirms that the device is currently connected to cellular mobile internet service. */
+/** The icon features the numeral 1 followed by the letter X. It is typically used to indicate a baseline speed or the standard multiplier rate. */
 _1x_mobiledata = '1x_mobiledata',
-/** A stylized indicator that represents wireless network connectivity. It commonly signifies that a device has active internet access or data service available. */
+/** The icon is a square badge featuring the characters "1X" centered within the frame. This symbol typically denotes a standard or baseline rate, often indicating a primary tier or default data speed multiplier. */
 _1x_mobiledata_badge = '1x_mobiledata_badge',
-/** A visual readout showing electrical parameters and metrics. This typically displays vital signs, such as oxygen levels or current readings. */
+/** The icon features the numerical value "20" accompanied by the abbreviation "MP" inside a defined square boundary. It is typically used to indicate a specific technical specification or a quantified operational parameter of a device. */
 _20mp = '20mp',
-/** This selects different operational modes and speeds for recording video content. Users typically utilize this feature to adjust resolution or frame rate based on the desired outcome. */
+/** It is a simple square graphic containing the text 21 MP. This symbol is used to denote the camera's sensor resolution, indicating an image quality of 21 megapixels. */
 _21mp = '21mp',
-/** A display showing "22mp" likely relates to a measurement of megapixels. This indicates the image resolution or quality available for capture. */
+/** The square frame contains the characters "22MP" in a bold, clean typeface. This icon is used to specify the megapixel count, representing the detailed resolution of the captured image. */
 _22mp = '22mp',
-/** The icon displays the numerical value 23 followed by an abbreviation. This commonly signifies a resolution measurement, such as megapixels, concerning image quality or detail. */
+/** Inside a bordered square, the icon displays the text "23mp". It is commonly used to specify a photo or video capture quality of 23 megapixels. */
 _23mp = '23mp',
-/** Shows a selection indicator displaying 24 frames per second. This common setting represents the standard frame rate typically used in cinema and film production. */
+/** It depicts the number 24 positioned above a graphical indicator composed of vertical lines and a horizontal block. This icon is typically used as a selector for a specific speed, counter, or numerical setting. */
 _24fps_select = '24fps_select',
-/** The depiction represents a camera specification of twenty-four megapixels. This setting allows for highly detailed, professional-grade photography and video capture. */
+/** The icon displays the numbers "24" followed by the letters "MP" inside a square border. This designation typically indicates that the device or camera possesses a 24-megapixel resolution, signifying high image quality. */
 _24mp = '24mp',
 /** The design consists of two prominent numerals, '2' and '0', enclosed within a square frame. It is commonly used to denote that content or an object exists in a two-dimensional format. */
 _2d = '2d',
 /** The design literally displays the characters '2' followed by 'D'. This symbol generally indicates something that is flat or planar, meaning it exists in two dimensions of space rather than having physical depth. */
 _2d_2 = '2d_2',
-/** Indicates a video or display resolution standard, typically around 2000 pixels wide. This represents a high level of detail and is often used as an alternative to full HD resolution. */
+/** The design features the characters "2K" centered within a clear square frame. This symbol commonly signifies a standard of high resolution or quality, frequently used when discussing digital media or display performance. */
 _2k = '2k',
-/** This symbol indicates an enhanced quality or resolution setting of 2K clarity. It is typically used in media interfaces to signify high-definition output and superior visual fidelity. */
+/** The icon depicts the text "2K+" centered within a square frame. This symbol typically indicates a specific version or an enhanced level of quality or speed. */
 _2k_plus = '2k_plus',
-/** The depiction shows the number two alongside specific measurement units. This typically indicates a current or measured level used by specialized medical or technical monitoring equipment. */
+/** The icon features the characters "2mp" presented inside a simple, square border. This symbol generally indicates a resolution or capacity of two megapixels, commonly found in camera or sensor specifications. */
 _2mp = '2mp',
-/** It displays the number thirty followed by the abbreviation "fps." This rate indicates that video or animated content is set to display thirty frames every second. */
+/** The icon displays the numeral 30. This symbol commonly indicates a video or animation playback speed of 30 frames per second. */
 _30fps = '30fps',
 /** A display indicating a selection of frame rates, specifically marking 30 frames per second. This is typically used in video or animation applications to control playback speed settings. */
 _30fps_select = '30fps_select',

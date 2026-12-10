@@ -2,9 +2,9 @@
   "search_index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/search-index.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/search-index.gz",
-    "md5": "1a365358792426f8ca3e2970df4992fa",
-    "sha256": "59c14276e70c229c822eec662e0c8da1a4a9149a71c89d5f32ea186781b62f10",
-    "sha512": "c01bf104da5fd10f13b7ae4d28453303592793c53943aaa9c811ea9ae2691207eff22b714476ad290a272f6d0211da50874660297e32b52f15b98c29edfd6526"
+    "md5": "5179cf8200088a9e2fcae95c670fe54c",
+    "sha256": "45121f17ea16c15d0cc9fd68c9ae4d5c3d5b815e0cdfeb9d0751eca64ac00455",
+    "sha512": "23e96105f99349c13598f7ffe1c3686b479d41301a1e2bc7036de5019570d1e844b2a5430bfd4b7a62610c857f11e82e9b6f897924affcf42cf9a3b516bcf9e1"
   },
   "index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/index.json",
@@ -16,15 +16,15 @@
   "similarity": {
     "raw": "https://erichsia7.github.io/material-symbols-list/similarity.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/similarity.gz",
-    "md5": "1516ab0356ff6cb1502b6c6d61ff0e07",
-    "sha256": "e311c7ee8f05e1c980eaf82e11b0258b2aa0777aa95c5f3d3453513870320678",
-    "sha512": "15e5cb77755828c33b83b03241428ece00b9de4774b24552d329263d49c791a9219840cfd4b833a90bf0b3dbeec1e53b30a132d0bd6d5312c16be80f9ff08e28"
+    "md5": "54fef386563167ecba7655e725354d1e",
+    "sha256": "6c24b468d62adb57e4732c5f58dd7cb76fffd50cfaed0111a26f9a8459027b4a",
+    "sha512": "565be3cc675b68534dd8d701ab9949a0a1580377ff8a7f8accedea565cdd67d1ba5605ae10f4f024214617f45ed6967f96a5ca210ec477fd005a6c617aee48bf"
   },
   "description": {
     "raw": "https://erichsia7.github.io/material-symbols-list/description.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/description.gz",
-    "md5": "08828958d4123917bf47cee19883698c",
-    "sha256": "957ee9c975f5dcabed9b9f4f7c76d339279d13923a80224ad50161c0add7a8f1",
-    "sha512": "f9f6f08ac2ec2841a0d0a89de5ae0007a69c9f1651fe51c700b36d07fda6c82dbcbd7c308eb83c9a73ea30360eec5d55e7214c65f9a05baf56c560fbbb2422e2"
+    "md5": "38ecd7207ef03defd11906e4bc69c80c",
+    "sha256": "6d2156daaf4ddbf89d3cd8a44065afdcc54b2454584d3d8fb9e83323a8530ca2",
+    "sha512": "72b26fb21fd61792315e971f75e7e5dd18efb2b095b9b80659dff5a6b408fec38f17ac35e567edce11c6f7c5b740ab3deafff6ba048745ce967ade354cc002c9"
   }
 }
