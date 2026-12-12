@@ -4006,132 +4006,131 @@ _2k_plus = '2k_plus',
 _2mp = '2mp',
 /** The icon displays the numeral 30. This symbol commonly indicates a video or animation playback speed of 30 frames per second. */
 _30fps = '30fps',
-/** A display indicating a selection of frame rates, specifically marking 30 frames per second. This is typically used in video or animation applications to control playback speed settings. */
+/** The icon clearly depicts the numeral 30 positioned above a stylized horizontal indicator bar. This symbol is typically used to denote a specific rate or speed, commonly referring to 30 frames per second (30fps). */
 _30fps_select = '30fps_select',
-/** This icon depicts a representation of depth or three dimensions. It typically indicates content that can be viewed with a sense of spatial reality or stereoscopy. */
+/** The icon features the letters "3D" centered within a clean, square border. It is typically used to indicate content that possesses three-dimensional depth or utilizes 3D rendering. */
 _3d = '3d',
 /** The design consists of the numeral '3' followed by the capital letter 'D'. It is commonly used to indicate content that exists in three dimensions, signifying depth or advanced graphical rendering. */
 _3d_2 = '3d_2',
-/** A circular arrow is displayed with three dimensions, indicating a process of revolving. This typically represents the action or concept of spinning something in space or achieving a full cycle. */
+/** Curved arrows form an abstract circular shape, symbolizing motion in three dimensions. It is generally used to signify 3D viewing modes, rotation capabilities, or immersive spatial content. */
 _3d_rotation = '3d_rotation',
-/** A digital graphic displaying three vertical signal bars alongside the text "3G." This indicates connectivity to a third-generation cellular mobile data network. */
+/** The image shows the letters 3G. It is typically seen to indicate mobile data connectivity operating on 3G standards. */
 _3g_mobiledata = '3g_mobiledata',
-/** The image depicts a network indicator badge with the letters "3G" and three adjacent signal bars. This generally signifies that the device is connected to a third-generation cellular data network. */
+/** The icon displays the letters "3G" enclosed within a square frame. This symbol indicates that a device is compatible with 3rd generation mobile data services. */
 _3g_mobiledata_badge = '3g_mobiledata_badge',
-/** Depicts a measure of visual resolution or data standard. This measurement indicates the level of detail available for an image or video stream. */
+/** The design features the abbreviation "3k" centered within a simple square boundary. This icon typically signifies a specific level of quality, resolution, or service tier designation. */
 _3k = '3k',
-/** This icon displays three followed by "K" and a plus sign symbol, representing an incremental step marker. It commonly denotes advancing to the next major grouping or level of complexity within a system flow. */
+/** The design features the alphanumeric characters "3K+" centered inside a square boundary. This icon is typically used to denote a specific technical specification, version, or enhanced feature within a software or hardware environment. */
 _3k_plus = '3k_plus',
-/** A stylized graphic featuring "3mp" within a container. This measurement typically relates to a device's camera resolution or mobile data transmission capacity. */
+/** A square enclosure holds the combination of the number three and the letters 'mp'. This symbol is typically used in technology contexts to refer to a 3 megapixel camera or a 3 Mbps network speed. */
 _3mp = '3mp',
-/** Depicts various controls for managing online video chats and message streams. These functions allow users to adjust settings, cancel calls, or interact with communication features. */
+/** Featuring a stylized person silhouette within a speech bubble, this icon signifies direct communication. It is typically used for initiating private chats or video meetings with another user. */
 _3p = '3p',
-/** A signal indicator showing four bars of wireless connectivity. This typically signifies that fast, reliable mobile internet access is available to the user. */
+/** The icon shows the text "4G". This badge indicates that the device is connected to high-speed fourth-generation mobile data service. */
 _4g_mobiledata = '4g_mobiledata',
-/** A colored circular emblem displaying "4G" alongside signal indicators. This icon typically indicates that a device has access to fast, high-capacity mobile data connectivity. */
+/** The image displays the characters "4G" centered within a clean, square badge. This symbol is used to indicate that a device is connected to high-speed mobile data service. */
 _4g_mobiledata_badge = '4g_mobiledata_badge',
-/** Depicts a stylized letter '4' with an arrow pointing upwards, suggesting increased signal strength. This typically indicates the availability or performance level of fourth-generation cellular data service. */
+/** The illustration consists of the text "4G+". This symbol is used to denote the capability of the device to handle high-speed mobile internet. */
 _4g_plus_mobiledata = '4g_plus_mobiledata',
-/** This badge displays the text "4K." It indicates ultra-high definition resolution, suggesting exceptional clarity for video content or display quality. */
+/** The icon is a square containing the prominent text "4K". This marking is widely used to indicate ultra high-definition quality, especially concerning video or display resolution. */
 _4k = '4k',
-/** Depicts the characters "4K+" inside a stylized rectangular badge. This indicates high-definition quality or advanced streaming capability. */
+/** A square graphic contains the alphanumeric designation "4K+". This symbol is used to indicate that content or a display supports high or ultra-high definition resolution. */
 _4k_plus = '4k_plus',
-/** It depicts the numeral four followed by the letters "mp." This indicator commonly signifies strong or high-speed mobile data connectivity. */
+/** A bordered square holds the characters "4mp". This icon usually denotes a device or sensor capable of capturing images at four megapixels. */
 _4mp = '4mp',
-/** It depicts the number 50 accompanied by 'MP' units. Megapixels is a measurement used to indicate the resolution and potential level of detail captured by digital camera sensors. */
+/** The icon depicts the text "50 MP" centered within a simple square outline. This specification is commonly used to indicate the resolution of a digital sensor, meaning fifty megapixels. */
 _50mp = '50mp',
-/** It depicts a badge with the letters 5 and G inside it. This indicator is used to signify connection to fifth-generation wireless mobile internet service. */
+/** The design is simply the alphanumeric string "5G". This icon confirms that the device is utilizing the latest 5G cellular standard for robust and fast data transfer. */
 _5g = '5g',
-/** This badge shows the letters "5G," indicating a specific type of wireless signal strength. It signifies that the device is connected to or utilizing the fifth generation mobile data network. */
+/** The icon displays the characters "5G" enclosed within a neat square badge. This symbol is used to indicate that the mobile device supports or is currently using fifth-generation mobile data technology. */
 _5g_mobiledata_badge = '5g_mobiledata_badge',
-/** Please provide the visual icon so I can generate the description using the established format. */
+/** The image features the text "5K" enclosed within a simple, bold square outline. This indicator is commonly used to denote a high-resolution standard, such as 5K display quality. */
 _5k = '5k',
-/** The icon depicts people downhill skiing on snow. It commonly represents winter sports, resort vacations, or general outdoor activity during colder seasons. */
+/** The icon presents the text "5K+" inside a square boundary. This symbol is commonly used to denote a high-quality standard or a premium tier, often associated with 5K resolution. */
 _5k_plus = '5k_plus',
-/** This graphic displays the measurement '5mp'. This typically indicates the megapixel resolution or quality of a camera sensor or captured image. */
+/** The icon displays the characters "5mp" within a clean, square frame. It typically functions as a badge or label used to denote a specific numerical value or technical specification. */
 _5mp = '5mp',
-/** Displays the numerical sequence "60fps." This indicator signifies a sixty frames per second refresh rate, commonly used to denote smooth motion or high video quality. */
+/** The icon features the digits 6 and 0. In media and technology, this number commonly denotes 60 frames per second (60fps), indicating superior smoothness and quality. */
 _60fps = '60fps',
-/** Depicts the numbers sixty and "fps" together in an indicator style. It signifies a framerate of sixty frames per second, indicating high smoothness or performance capability. */
+/** The icon shows the numeral 60 above three stacked horizontal bars. It is commonly used in media settings to indicate or select a 60 frames per second refresh rate. */
 _60fps_select = '60fps_select',
-/** Two figures are shown separated by a measurable gap. This icon symbolizes recommended physical distance or social distancing between people in public settings. */
+/** The icon illustrates two human figures separated by a measured distance of six feet. This symbol is used to indicate minimum required spacing or social distancing requirements between individuals. */
 _6_ft_apart = '6_ft_apart',
-/** The icon displays the number six followed by the letter K. This indicator typically denotes a very high capability or resolution, often related to video quality or digital display depth. */
+/** The design features the text "6K" centered within a square border. This designation is commonly used to represent a high level of quality or video resolution, such as 6K. */
 _6k = '6k',
-/** A badge displaying the numbers 6, 'k', and plus sign is shown. It typically indicates a service tier or data capacity of over six thousand units. */
+/** This square badge features the characters "6K+" prominently. It signifies an enhanced or premium tier, commonly used to denote high quality, superior resolution, or advanced data capabilities. */
 _6k_plus = '6k_plus',
-/** The icon depicts a measurement marker labeled with 6 megapixels. This indicator is commonly used to describe the resolution and potential detail captured by a device's camera system. */
+/** The design features the characters "6mp" displayed within a square boundary. This icon typically represents the camera resolution, indicating a sensor capable of capturing six megapixels. */
 _6mp = '6mp',
-/** This depiction shows an exponential increase in value, typically representing seven thousand units. It commonly signifies a quantitative measure, such as high reach, followers, or sales figures. */
+/** The design consists of the characters "7K" centered inside a square outline. This symbol typically indicates a high level of scale or measurement, often used in technical specifications to denote quality or size. */
 _7k = '7k',
-/** It depicts the number seven followed by a 'k' and an upward plus sign. This symbol is typically used to indicate an increase or growth in a count, metric, or accumulated value. */
+/** The design features the numerical value 7, the letter K, and a plus sign. This icon commonly represents a superior quality level or a resolution surpassing the 7K standard. */
 _7k_plus = '7k_plus',
 /** The icon displays the numbers '7' followed by the letters 'mp' enclosed within a solid square frame. This notation typically indicates an image or sensor resolution of seven megapixels, often used in camera specifications. */
 _7mp = '7mp',
-/** A diagram showing three columns containing interconnected cards.
-This organizational view is typically used in project management to track tasks through various workflow stages. */
+/** The icon features the text "8K" centered within a simple square frame. It is a standard symbol used to denote ultra high definition or 8,000 pixel resolution quality. */
 _8k = '8k',
-/** Displays a graphical element signifying advanced performance or resolution enhancement. This generally denotes superior quality, maximum scale, or an upgrade to the standard experience. */
+/** The design depicts a square frame containing the capitalized letters B, K, and a plus symbol. This icon typically indicates an enhanced mode, a specialized kit, or advanced operational features within a system. */
 _8k_plus = '8k_plus',
-/** An indicator showing the value "8 MP." This signifies the megapixel count, suggesting a high-resolution image or video recording quality. */
+/** The icon displays the alphanumeric characters "8mp" inside a clear square border. This designation is typically used to represent a specific technical specification, such as image quality or feature level. */
 _8mp = '8mp',
-/** This symbol represents quantified data, usually in thousands, displayed as fluctuating numbers. It commonly shows metrics such as view counts, followers, or overall engagement statistics. */
+/** Inside a simple square border, the characters "9K" are prominently displayed. This symbol is commonly used to denote 9K resolution, signifying extremely high picture quality or video capability. */
 _9k = '9k',
-/** The image displays the number nine thousand alongside an indicator of addition or enhancement. This symbol is commonly used to signify extremely high levels of quality, detail, or resolution. */
+/** A stylized black square contains the inscription "9K+". This icon generally indicates that the associated media or device supports ultra-high definition, specifically reaching 9K resolution or higher. */
 _9k_plus = '9k_plus',
-/** A stylized readout displaying the numbers nine and the acronym MP. This measurement usually denotes the megapixels, indicating the image resolution of a camera or screen. */
+/** The image depicts the number 9 and the letters MP enclosed within a square frame. This icon typically signifies a camera resolution of nine megapixels, indicating the detail and quality of a photograph. */
 _9mp = '9mp',
 /** The icon displays the sequence of three capital English letters: A, B, and C. It is typically used to signify a basic starting point, such as accessing an alphabetical index or core set of categories within a system. */
 _abc = 'abc',
-/** A boxy external mechanism often found mounted on a building wall. It commonly represents climate control, air conditioning services, or general cooling. */
+/** The icon features a stylized, six-pointed snowflake. It is typically used to indicate winter weather or snowfall. */
 _ac_unit = 'ac_unit',
-/** A stylized person seated in a wheelchair. It universally marks areas, transport, or services accessible to individuals with mobility limitations. */
+/** The icon is a basic, solid black silhouette of a standing human figure. It is commonly used to represent an individual, a user, or a person in general. */
 _accessibility = 'accessibility',
-/** A simple depiction of a stylized human figure or body outline. It commonly indicates features designed to support universal usability for all people, regardless of ability. */
+/** The image shows a solid black human silhouette with arms spread wide. It is typically used to represent a person or figure in a general context. */
 _accessibility_new = 'accessibility_new',
-/** A stylized figure in a wheelchair, symbolizing physical mobility. This icon generally indicates that an area or feature is available to people with disabilities. */
+/** The image displays the standard symbol of a person seated in a wheelchair. This icon indicates that a location or service is accessible to people with mobility challenges. */
 _accessible = 'accessible',
-/** A figure in a wheelchair walking toward the right. This icon represents accessibility features or functions available for people with disabilities. */
+/** The icon depicts the standard silhouette of a person seated in a wheelchair. It is used to signify that a location, entrance, or service is available to individuals with mobility impairments. */
 _accessible_forward = 'accessible_forward',
-/** It shows three horizontal lines framed by brackets or connectors. This typically indicates an expanded menu containing options related to universal accessibility and user settings. */
+/** The design features a silhouette of a person next to a vertical sequence of dots. This icon typically represents an accessible menu or a list of options available to the user. */
 _accessible_menu = 'accessible_menu',
-/** A square display with stacked coins and a dollar sign. This often represents financial accounts, balances, or transaction details. */
+/** The icon is a stylized depiction of a classical building featuring prominent columns and a triangular roof. It is commonly used to represent a financial institution, banking services, or an overall account balance. */
 _account_balance = 'account_balance',
-/** A depiction of a wallet showing both inside and outside views. It commonly represents financial status, available funds, or account balance information. */
+/** The design shows a simple, stylized outline of a wallet. This icon is commonly used to symbolize personal finances, account balances, or funding. */
 _account_balance_wallet = 'account_balance_wallet',
-/** Depicts an error or warning notification over a profile or user status area. This typically signals that an account issue needs attention or that an action cannot be completed. */
+/** The design features a minimalist outline of a person's head and shoulders contained within a square frame. This icon typically represents a user profile, account area, or access to personal settings within digital interfaces. */
 _account_box = 'account_box',
-/** The icon depicts a full-sized human figure standing next to or linked with a smaller, subsidiary profile avatar. It often represents a minor's account or relationship under parental supervision or guardianship. */
+/** The design features a simple human silhouette enclosed within a circular border. It is often used to indicate a user account that is supervised or requires specific oversight. */
 _account_child = 'account_child',
-/** Depicts an individual figure marked with symbols indicating special accommodation needs. It signals that the account holder requires necessary assistance or accessibility features. */
+/** A person's outline is displayed, containing a smaller circle positioned centrally within the figure. It is commonly used to indicate a family unit or a guardian accompanying a child. */
 _account_child_invert = 'account_child_invert',
-/** Depicts a simple silhouette of a person's head and shoulders contained within an outer circle. This icon typically represents a generic profile or account setting in digital interfaces. */
+/** A simple silhouette of a person's head and shoulders is centered within a circle outline. This icon is universally used to signify a personal account, user profile, or login area across various applications. */
 _account_circle = 'account_circle',
-/** A silhouette of a person is contained within a circular border that has been struck through with a line. This commonly indicates deactivation, cancellation, or removal of an account or profile. */
+/** A profile outline enclosed in a circle is marked with a diagonal prohibition slash. This symbol typically indicates that an account, profile, or feature has been deactivated or canceled. */
 _account_circle_off = 'account_circle_off',
-/** It depicts multiple interconnected nodes forming a structured or branching hierarchy. This symbol is commonly used to visualize organizational structures, complex relationships, or data dependency trees. */
+/** The design features several square nodes connected by lines in a branching pattern. It is typically used to represent a network hierarchy, system architecture, or a complex organizational tree. */
 _account_tree = 'account_tree',
-/** Depicts a stylized key or button often used within software interfaces. This icon generally indicates accessing a command menu, help function, or quick action palette. */
+/** The icon depicts several circles alongside a magnifying glass symbol. It often represents an action command or a function used to inspect and select specific data or parameters. */
 _action_key = 'action_key',
-/** Depicts a stylized, interconnected area with multiple nodes and radiating lines. It commonly signifies network coverage or an active zone for wireless connectivity. */
+/** The icon depicts a square structure formed by four connected nodes at its corners. It is commonly used to symbolize a network cell, connectivity zone, or active node within a data system. */
 _activity_zone = 'activity_zone',
-/** A narrow watercraft is shown traveling across smooth canal waters. It commonly suggests Venetian settings, leisurely trips, or scenic waterway navigation. */
+/** The design features three simple vertical figures topped with circles, resting on a curved line. It is commonly used to symbolize a group journey or a maritime fleet. */
 _acupuncture = 'acupuncture',
-/** A small circle with a diagonal arrow pointing upward. This is often used to indicate that something is increasing or moving forward in time. */
+/** The icon depicts a circular timepiece combined with a dynamic arrow element. It is typically used to symbolize timed events, such as a running timer, a loading process, or a time extension. */
 _acute = 'acute',
-/** A block composed of two letters, A and D. It typically marks content that has been paid promotion or marketing material within a digital interface. */
+/** The icon is a solid black square. It typically represents a tablet screen or a dedicated display area within an application. */
 _ad = 'ad',
-/** Depicts several connected elements forming a distinct unit or cluster. This icon commonly indicates a collection of items, grouped sections of content, or organizational categories. */
+/** The design depicts several rectangular screens stacked one above the other. This icon typically represents a grouping of related items or a multi-view setup. */
 _ad_group = 'ad_group',
-/** A labeled toggle switch is depicted flipped into the inactive, off position. This signifies the option to disable or turn off related advertising content or group features. */
+/** The icon illustrates a square shape marked with a diagonal line crossing through it. This symbol is typically used to indicate that a feature or function has been disabled or is turned off. */
 _ad_group_off = 'ad_group_off',
-/** A circle with a horizontal line through it, representing cancellation or deactivation. This typically indicates that a feature is disabled or that advertising has been turned off. */
+/** The icon depicts a square frame intersected by a diagonal line. It is commonly used to signify cancellation, prohibition, or that a feature has been turned off. */
 _ad_off = 'ad_off',
-/** It depicts a microphone symbol accompanied by graphical waves or indicators of sound input. This suggests advanced voice recording features or real-time audio processing capabilities. */
+/** A stylized person's head is illustrated, featuring a microphone component below the face. It represents smart audio technology that automatically adapts to various sound conditions for clear communication. */
 _adaptive_audio_mic = 'adaptive_audio_mic',
-/** A drawing of a microphone covered by a diagonal slash. This typically means that audio input, voice recording, or speaking functions are currently disabled or restricted. */
+/** A human silhouette is shown with a diagonal prohibition slash crossing over a sound or microphone element. This icon indicates that the microphone or audio input function is currently disabled or muted. */
 _adaptive_audio_mic_off = 'adaptive_audio_mic_off',
-/** A set of system status symbols depicting variations of power levels and connectivity bars. These icons are used on mobile operating systems to inform users about device health, such as battery charge or network connection quality. */
+/** The icon shows a solid black silhouette of the recognizable Android mascot head. It typically represents the Android operating system or technology. */
 _adb = 'adb',
 /** It depicts a cross shape formed by two perpendicular lines. This symbol is commonly used to signify addition, joining items, or expanding content. */
 _add = 'add',
