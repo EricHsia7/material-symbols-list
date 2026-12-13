@@ -4,27 +4,32 @@
     "compressed": "https://erichsia7.github.io/material-symbols-list/search-index.gz",
     "md5": "102a5622422a173b6760a883cc5b5f1b",
     "sha256": "aced65474b9002dcee7e2835309e29477a9a6cd063ffd816a321ad637579fa07",
-    "sha512": "7ea54d014b4ad3dcc72a54dd7c361a04304eaa02009f97a0b5aad996ecc1bfce48d8d09429c2514e58ab152fdacda13d6d053445d71d5fce44f91e5089de2ec2"
+    "sha512": "7ea54d014b4ad3dcc72a54dd7c361a04304eaa02009f97a0b5aad996ecc1bfce48d8d09429c2514e58ab152fdacda13d6d053445d71d5fce44f91e5089de2ec2",
+    "byte_length": 644364
   },
   "index": {
     "raw": "https://erichsia7.github.io/material-symbols-list/index.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/index.gz",
     "md5": "7497bb92c61f2fa991d6c2114c7c0a3c",
     "sha256": "eb1bac8a07a276a84ef3b884452ff9408e2e06ed6f7f839f81b8492b1f1f1e82",
-    "sha512": "9a20f465155df0b364f879158df9124dab5fb40b8c403d66a5c853523495d3cb11a362d27a679d648a160b9cedf602ac9fab613bb881496479e72f9f16ab6c43"
+    "sha512": "9a20f465155df0b364f879158df9124dab5fb40b8c403d66a5c853523495d3cb11a362d27a679d648a160b9cedf602ac9fab613bb881496479e72f9f16ab6c43",
+    "byte_length": 52640
   },
   "similarity": {
     "raw": "https://erichsia7.github.io/material-symbols-list/similarity.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/similarity.gz",
     "md5": "44f846e5f957e4991e7b9cc9c7cd734b",
     "sha256": "de83833a7360077049cdd8b7817496b5ef685163a2f56efdffe40dbd19d8262c",
-    "sha512": "814ccebaffe0b6e81e422c66a0c06d675ec49d542fc61dbf997561703b02924291d2be0ec4288de3dca5d7be538d5b985651445e97299a85db39cb47ea59f85b"
+    "sha512": "814ccebaffe0b6e81e422c66a0c06d675ec49d542fc61dbf997561703b02924291d2be0ec4288de3dca5d7be538d5b985651445e97299a85db39cb47ea59f85b",
+    "byte_length": 351012
   },
   "description": {
     "raw": "https://erichsia7.github.io/material-symbols-list/description.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/description.gz",
     "md5": "c34b4b37c525a6a64268413c6f1ed089",
     "sha256": "8004ffcbad6baab95f4a87f746da4b9c92733337d9a772c42dd20281af30acca",
-    "sha512": "a3e87e55dac396963f413adc5eacaa0a1814c2a4227a21e0768fe57d8b5c39bd886e68a949e1530a581e5784d1e428fa0980a620b3c89ea97ac9b867b7808eec"
-  }
+    "sha512": "a3e87e55dac396963f413adc5eacaa0a1814c2a4227a21e0768fe57d8b5c39bd886e68a949e1530a581e5784d1e428fa0980a620b3c89ea97ac9b867b7808eec",
+    "byte_length": 455102
+  },
+  "build_time": "2026-12-13T11:22:41.595Z"
 }
