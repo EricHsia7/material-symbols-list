@@ -44,8 +44,7 @@ async function main() {
       sha256: sha256(description),
       sha512: sha512(description),
       byte_length: textEncoder.encode(description).byteLength
-    },
-    build_time: new Date().toISOString()
+    }
   };
 
   await writeTextFile(path.join(outputDir, 'manifest.json'), JSON.stringify(manifest, null, 2));
