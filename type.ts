@@ -130,6 +130,8 @@ export type MaterialSymbol = '123'
  | 'ads_click'
  | 'agender'
  | 'agriculture'
+ | 'ai_glasses'
+ | 'ai_glasses_sound'
  | 'air'
  | 'air_freshener'
  | 'air_purifier'
@@ -452,6 +454,9 @@ export type MaterialSymbol = '123'
  | 'battery_unknown'
  | 'battery_very_low'
  | 'beach_access'
+ | 'beam_high'
+ | 'beam_low'
+ | 'beam_mid'
  | 'bed'
  | 'bedroom_baby'
  | 'bedroom_child'
@@ -1271,8 +1276,6 @@ export type MaterialSymbol = '123'
  | 'eye_tracking'
  | 'eyebrow'
  | 'eyeglasses'
- | 'eyeglasses_2'
- | 'eyeglasses_2_sound'
  | 'eyeglasses_3'
  | 'face'
  | 'face_2'
@@ -4132,113 +4135,117 @@ _adaptive_audio_mic = 'adaptive_audio_mic',
 _adaptive_audio_mic_off = 'adaptive_audio_mic_off',
 /** The icon shows a solid black silhouette of the recognizable Android mascot head. It typically represents the Android operating system or technology. */
 _adb = 'adb',
-/** It depicts a cross shape formed by two perpendicular lines. This symbol is commonly used to signify addition, joining items, or expanding content. */
+/** This symbol is a clean cross shape, formed by two perpendicular lines meeting at a central point. It is widely used to represent mathematical addition, or to indicate the action of adding or increasing a quantity in various contexts. */
 _add = 'add',
-/** The icon displays a mathematical plus sign centered between two parallel horizontal lines. It typically indicates an operation of adding, calculating, or determining a positive increase in value. */
+/** The icon depicts a simple, centered plus sign, forming a clear cross shape. It is commonly used to symbolize addition, increase, or the concept of combining values. */
 _add_2 = 'add_2',
-/** A symbol depicting the action of adding or uploading visual content. It is used to indicate that an image or photo needs to be selected for submission. */
+/** It depicts a stylized photo frame or camera outline paired with a prominent plus sign. This icon is used to signify the action of adding, uploading, or selecting a new image file. */
 _add_a_photo = 'add_a_photo',
-/** A rectangular graphic displaying segmented bars that represent a power source. It indicates the current charge level of a device or battery system. */
+/** The design shows a document or card outline paired with a prominent plus sign. It is widely used in user interfaces to signify the action of adding or creating a new item. */
 _add_ad = 'add_ad',
-/** Shows a stylized graphical indicator of an alert or warning. This feature is typically used to set up critical reminders, notifications, or monitoring functions within an application. */
+/** The design features a prominent bell outline, often associated with a doorbell or alarm chime. The central plus sign signifies the action of adding or subscribing to a new alert or notification. */
 _add_alert = 'add_alert',
-/** A small box containing a plus sign sits adjacent to other components. This usually indicates that a new item or measurement can be added to the displayed information. */
+/** This icon depicts a simple square outline containing a prominent plus sign centered within it. It is universally used in digital interfaces to indicate the action of adding new content, creating an item, or expanding options. */
 _add_box = 'add_box',
-/** Depicts a plus symbol near an illustration of local commercial storefronts or shops. This indicates the ability to add a new business or point of interest location. */
+/** The icon shows a simplified building structure positioned next to a plus sign. This symbol is used to denote the function of adding a new business or point of interest to a map or directory. */
 _add_business = 'add_business',
-/** This symbol depicts a telephone receiver next to a plus sign. It is typically used to initiate or add a new outgoing phone call. */
+/** A traditional telephone receiver is paired with a simple plus sign. This symbol is used to easily access the feature for initiating a new call or adding a contact. */
 _add_call = 'add_call',
-/** It depicts a rectangle that resembles a payment card or identification chip. This symbol typically indicates the ability to add new information, such as linking an account or entering details. */
+/** The icon depicts a rectangular shape resembling a card paired with a plus sign. This design is typically used in user interfaces to signify the action of adding a new card or payment method. */
 _add_card = 'add_card',
-/** The icon depicts a mathematical chart structure with an indicator suggesting addition or creation. This symbol is typically used in analytics interfaces for generating new visualizations from existing data metrics. */
+/** It shows a stylized chart structure accompanied by an addition sign. This commonly represents the function for creating or uploading new data visualizations and reports. */
 _add_chart = 'add_chart',
-/** A circular border containing plus signs or crosses marks is depicted. This symbol commonly indicates the action of adding an item, expanding a menu, or initiating a calculation. */
+/** The icon literally depicts a plus sign situated in the center of a surrounding circular border. This symbol is commonly used across various applications to initiate the process of adding or creating something new. */
 _add_circle = 'add_circle',
-/** An icon depicting three vertical lines with a plus sign positioned immediately to their left. This symbol is used in applications and software to insert or add a new column into a data grid or layout structure. */
+/** The graphic features a battery outline accompanied by a plus sign. In this interface, it is used to signify the action of adding a new column to the left side of a display. */
 _add_column_left = 'add_column_left',
-/** A series of three vertical lines with a right-pointing arrow appended to the structure. This symbol commonly indicates the action of adding a column or field within a table or data view. */
+/** The design illustrates a battery silhouette accompanied by a plus symbol. This icon typically represents the function of charging or boosting the available power supply. */
 _add_column_right = 'add_column_right',
-/** A speech bubble paired with a plus sign or an input marker. This icon indicates the option to start a new contribution or reply within a chat thread. */
+/** The image displays a conversation bubble containing a prominent plus sign. This symbol commonly represents the action of adding a new comment or initiating a fresh discussion thread. */
 _add_comment = 'add_comment',
-/** It depicts a plus symbol combined with an outline of a diamond gemstone. This icon is often used to represent additions, upgrades, or premium status features. */
+/** The design features a central cross enclosed by a geometric diamond outline. It is commonly used to indicate alignment to the center or to denote an addition function. */
 _add_diamond = 'add_diamond',
-/** It shows the basic outline of a single-story dwelling with a pitched roof. This icon commonly signifies a primary residence or general household location. */
+/** A simple outline of a house is paired with a circular addition symbol. This icon is used to initiate the process of adding a new residence or property to a system. */
 _add_home = 'add_home',
-/** A drawing of a small house structure with an attached roof and chimney. This symbol is commonly used to indicate a residential location or home-related service. */
+/** A stylized home shape is shown overlapping with a prominent plus sign. This icon typically signifies the action of adding a residential address, property, or requesting a related service. */
 _add_home_work = 'add_home_work',
-/** The icon features two interconnected ovals forming a symbolic chain link structure. It is commonly used to signify adding a hyperlink or connecting an external reference to content. */
+/** The icon depicts a stylized chain link combined with a plus symbol. It is commonly used to signify the ability to link content or share a web address. */
 _add_link = 'add_link',
-/** A map marker pin appears next to an addition indicator. Use this when you need to set a new precise point or destination on the map. */
+/** A location pin is shown, featuring a plus sign centered within its body. This icon is used to initiate the process of adding a new destination or pinpointing a specific location on a map. */
 _add_location = 'add_location',
-/** A location marker placed over a detailed cardiac monitor graphic. This commonly indicates the ability to pinpoint or add a point of care on a medical map. */
+/** The design features a location pin symbol combined with a plus sign. This icon is typically used to indicate the addition or search for a new location, often within a healthcare or medical context. */
 _add_location_alt = 'add_location_alt',
-/** This icon depicts a plus sign paired with an individual person silhouette. It is used when assigning or adding elevated permissions to a community member. */
+/** The icon literally depicts a protective shield combined with a plus sign. It signifies the addition of a secure feature or enhanced level of protection. */
 _add_moderator = 'add_moderator',
-/** A sheet of paper is shown alongside an addition marker or note symbol. This icon indicates the ability to write annotations or append explanatory notes to existing content. */
+/** A stylized document, represented by lines of text, is shown alongside a circular plus sign. This icon typically indicates the function of adding new notes or annotations to an existing file. */
 _add_notes = 'add_notes',
-/** Depicts a graphic combining a picture icon with a plus symbol. This is typically used to indicate the option of attaching, uploading, or adding media content. */
+/** The icon depicts a square picture frame containing a mountain landscape, which is overlaid with a plus sign in the upper corner. This symbol is commonly used to indicate the function of adding or uploading a new photograph. */
 _add_photo_alternate = 'add_photo_alternate',
-/** Depicts a plus sign next to an emoticon, suggesting the addition of sentiment. It is commonly used in communication interfaces to quickly add an emotional reaction to a message. */
+/** A smiling face is shown alongside a plus sign. This icon typically signifies the ability to add a reaction or express positive sentiment to content. */
 _add_reaction = 'add_reaction',
-/** Depicts a paved road stretching into an open landscape. This symbol is commonly used to represent navigation, routes, or physical pathways between locations. */
+/** The illustration shows a line structure with an addition symbol positioned below it. This icon is generally used to indicate the ability to add a new road or path segment. */
 _add_road = 'add_road',
-/** It depicts a horizontal line with a plus sign positioned just above it. This symbol typically indicates the action of adding or inserting an element immediately into the section preceding this one. */
+/** A stylized list or calendar structure is depicted with a plus sign centered above a horizontal dividing line. This icon indicates the function of adding a new row or entry immediately above the existing content. */
 _add_row_above = 'add_row_above',
-/** A horizontal line appears beneath a series of objects. This typically indicates the addition of another row or entry in a list or table. */
+/** The design shows a stylized row element with a plus sign positioned directly below it. It is used to denote the action of appending or adding a new entry to a list or table. */
 _add_row_below = 'add_row_below',
-/** A detailed drawing of a shopping cart. This icon typically indicates the collection of goods selected, often leading to checkout or purchase completion. */
+/** A stylized shopping cart is shown, topped with a distinct plus symbol. It functions as a clear indicator to add a product to the online cart. */
 _add_shopping_cart = 'add_shopping_cart',
-/** A plus sign placed next to a list item indicates the ability to add something. It is commonly used in user interfaces to initiate a new task or checklist entry. */
+/** The icon features a checkmark placed within a clean circular frame. It commonly signifies that an action has been completed, verified, or that a new task has been successfully added. */
 _add_task = 'add_task',
-/** A plus sign is shown linking to a depiction of stored data or a container. This commonly signifies adding, saving, or backing up an item to cloud storage or online drive space. */
+/** The design features a stylized folder or cloud shape accompanied by a prominent plus sign. This symbol indicates the action of adding or saving a new item to a storage drive. */
 _add_to_drive = 'add_to_drive',
-/** This symbol depicts three horizontal lines with a plus sign at the beginning. It usually indicates the ability to add content or items to a list or queue. */
+/** The icon features a simple computer screen outline with a large plus sign displayed in the center. This symbol is used to indicate the action of adding content or items to a queue. */
 _add_to_queue = 'add_to_queue',
-/** This graphic shows an outlined equilateral triangle shape. It commonly functions as a visible marker to draw attention to necessary safety warnings, alerts, or required information. */
+/** The design features a prominent triangle shape enclosing a plus sign. It is commonly used to signify the action of adding a new alert, safety measure, or notification. */
 _add_triangle = 'add_triangle',
-/** Depicts a specialized unit for automatically scanning or processing physical documents and papers. This symbol typically represents document input, digitization services, or automated feeder capabilities. */
+/** The icon depicts a flat, rectangular peripheral device, resembling a scanner or printer. It is commonly used to symbolize the ability to scan, digitize, or handle physical documents. */
 _adf_scanner = 'adf_scanner',
-/** Depicts a control mechanism or dial meant for gradual change. This symbol indicates that settings can be refined, calibrated, or adjusted precisely. */
+/** The icon shows a prominent ring surrounding a smaller, solid circle in the middle. This symbol is used to indicate options for fine-tuning or making adjustments to settings. */
 _adjust = 'adjust',
-/** Depicts various items related to drug treatment, such as pills and liquids in containers. This icon is generally used for topics involving the administration or management of prescribed medications. */
+/** The icon displays a clipboard with a capsule resting on its surface. This image commonly signifies medical prescriptions, pharmacy services, or the administration of medication. */
 _admin_meds = 'admin_meds',
-/** Depicts a gear icon placed within a segmented panel of controls. This signifies an area for deep, technical customizations and global settings adjustments. */
+/** The design features a person silhouette partially protected by a shield shape. It typically represents security settings, privacy controls, or overall data protection within an application. */
 _admin_panel_settings = 'admin_panel_settings',
-/** A pointed finger is shown tapping a defined rectangular area. This typically indicates that an element is clickable and requires user interaction. */
+/** The design features a circular target motif with an arrow pointing diagonally outward from the center. This icon typically denotes a click action, indicating interaction with a targeted advertisement or a call-to-action. */
 _ads_click = 'ads_click',
-/** This symbol represents the concept of agender. It indicates a gender identity that exists outside of traditional male or female binary categories. */
+/** The icon consists of a circle intersected by a centered horizontal bar. It is frequently used to represent neutrality, balance, or a state that exists outside of strict binary definitions. */
 _agender = 'agender',
-/** A representation of farm activities or agricultural machinery. It signifies themes related to planting, harvesting, and rural work. */
+/** The icon depicts a small, wheeled vehicle resembling a utility cart or scooter. It typically represents mobility and transport used in agricultural or rural settings. */
 _agriculture = 'agriculture',
-/** It depicts open space or an unseen, gaseous element. Conceptually, it often suggests a light tone, room for interpretation, or taking a necessary pause in discussion. */
+/** The icon is a simple outline of a pair of eyeglasses. It is often used to convey focused vision, analysis, or the application of intelligent technology. */
+_ai_glasses = 'ai_glasses',
+/** Depicting a pair of eyeglasses, the icon shows a visual representation of eyewear. It is commonly used to symbolize smart glasses, AI features, or augmented reality technology. */
+_ai_glasses_sound = 'ai_glasses_sound',
+/** The icon depicts a straight horizontal line that gracefully terminates in a curled, wavy flourish. It is commonly used to represent a handwritten signature, a stylistic underline, or general cursive movement. */
 _air = 'air',
-/** A canister or dispenser meant to release scents into an enclosed space. It is commonly utilized to mask undesirable smells or add fragrance to a room. */
+/** A stylized bottle is depicted, from which wisps of steam or aroma are emanating. It is typically used to represent products that diffuse pleasant scents into the air. */
 _air_freshener = 'air_freshener',
-/** Depicts a modern-day portable appliance designed to improve air quality in an indoor setting. It suggests concerns with clean air, respiratory health, or home environmental care. */
+/** A simple outline of a device that suggests filtration or cleansing. This icon is used to indicate an air purifier or a device designed to improve air quality. */
 _air_purifier = 'air_purifier',
-/** Depicts a portable electronic unit designed to filter and improve indoor air quality. It is commonly used to symbolize advanced atmospheric purification or clean air status. */
+/** The icon features a streamlined, upright appliance alongside stylized wavy lines. These elements represent the device's capability to clean or circulate the surrounding air, indicating an air purifier. */
 _air_purifier_gen = 'air_purifier_gen',
-/** This depicts a row of unoccupied seating units arranged in a line. It is typically used to indicate available or designated passenger seating areas, such as on an airplane. */
+/** The icon features a long, flat horizontal structure. It typically denotes a seat designed for comfortable, extended rest or sleeping. */
 _airline_seat_flat = 'airline_seat_flat',
-/** A representation of a flight's individual passenger seat viewed from the side. This icon is commonly used in travel contexts to indicate available airline seating options. */
+/** It depicts a stylized passenger seat shown in a specific angled orientation. This icon is typically used to represent flight seating or general travel accommodation options. */
 _airline_seat_flat_angled = 'airline_seat_flat_angled',
-/** Depicts a private, enclosed seating arrangement found on commercial aircraft. It is used to mark premium or suite-style accommodations for added privacy and comfort during travel. */
+/** A simplified line drawing illustrates a dedicated, elongated seat structure. This icon signifies a private or first-class suite experience while traveling. */
 _airline_seat_individual_suite = 'airline_seat_individual_suite',
-/** Depicts a standardized icon of an airline seat structure with emphasis on extra spacing underneath. This indicates a superior class or section designed for enhanced passenger comfort and greater legroom. */
+/** The illustration depicts a stylized seat with an extended line suggesting additional space. It is commonly used to indicate superior comfort and extra legroom, particularly in airline seating. */
 _airline_seat_legroom_extra = 'airline_seat_legroom_extra',
-/** A diagram is displayed illustrating the spacing and structure of airline seating. This symbol indicates that the standard level of legroom is available for passengers. */
+/** The outline depicts a chair or seat. It is commonly used to represent typical seating conditions. */
 _airline_seat_legroom_normal = 'airline_seat_legroom_normal',
-/** Depicts an airplane seat with visible limitations on leg room. This icon typically signifies restricted space or a reduced amount of comfort in seating arrangements. */
+/** This graphic depicts a stylized representation of an airplane seat. It is used to indicate that the seating area has restricted or reduced legroom. */
 _airline_seat_legroom_reduced = 'airline_seat_legroom_reduced',
-/** Depicts an airline seat fully extended into a wide, relaxed position. This symbol indicates accommodations with extra space or increased recline capability on flights. */
+/** A stylized figure is shown seated in an airline-style chair. This icon indicates an accommodation offering extended legroom or a fully reclining seat. */
 _airline_seat_recline_extra = 'airline_seat_recline_extra',
-/** Depicts a standard airline seat with an adjustable or reclining backrest. This indicates that the seating provides typical comfort adjustments during travel. */
+/** The design features a stylized representation of a seated figure or chair. It is used to denote a standard passenger seat configuration, often indicating normal legroom and recline. */
 _airline_seat_recline_normal = 'airline_seat_recline_normal',
-/** A signpost structure featuring several arrows pointing in various directions. This symbol typically indicates a point of choice, multiple routes, or transferring between destinations. */
+/** The design features two arrows splitting away from a single origin point. It commonly symbolizes a junction or a transfer point, indicating multiple possible routes or stops. */
 _airline_stops = 'airline_stops',
-/** Depicts an airplane or related air travel symbol. It generally indicates services, directions, or information pertaining to aviation and airports. */
+/** The icon illustrates a sharp, geometric shape containing a circular marker. It commonly functions as a status indicator or a general directional sign. */
 _airlines = 'airlines',
-/** A rectangular slip of paper labeled like an airline boarding pass or travel itinerary. It is often used to symbolize air travel, journeys, or flight-related documents. */
+/** The icon depicts a stylized ticket containing the silhouette of an airplane. It is commonly used to represent air travel, flight information, or airline services. */
 _airplane_ticket = 'airplane_ticket',
 /** A graphical representation of signal indicators, often set within a toggle switch. This display signifies that wireless connections are currently enabled and operational. */
 _airplanemode_inactive = 'airplanemode_inactive',
@@ -4854,6 +4861,12 @@ _battery_unknown = 'battery_unknown',
 _battery_very_low = 'battery_very_low',
 /** A path leads from sandy ground directly into blue ocean waves. This symbol indicates nearby access to a beach or waterfront area for recreation. */
 _beach_access = 'beach_access',
+/** The icon depicts a tapered, asymmetrical shape. It is typically used to signify a strong projection or an elevated state of functionality. */
+_beam_high = 'beam_high',
+/** The icon displays a simple, thick horizontal bar. It is typically used to indicate a minimal level of power, signal, or transmission intensity. */
+_beam_low = 'beam_low',
+/** The icon is a stylized graphical representation of a battery charge level. It shows the power level is in the middle range. */
+_beam_mid = 'beam_mid',
 /** A representation of a made-up bed with a blanket covering it. It typically suggests topics related to sleep, accommodation, or rest. */
 _bed = 'bed',
 /** A baby resting in a crib or bed is shown within a framed rectangle. This icon typically denotes sleeping areas, childcare, or infant care services. */
@@ -6492,10 +6505,6 @@ _eye_tracking = 'eye_tracking',
 _eyebrow = 'eyebrow',
 /** The design depicts a simple pair of round-lensed spectacles with basic frames. This icon is commonly used to represent vision correction, scholarly pursuits, or general intelligence. */
 _eyeglasses = 'eyeglasses',
-/** The icon depicts a pair of eyeglasses viewed straight on. It commonly symbolizes vision, eyesight, or optical settings within an application interface. */
-_eyeglasses_2 = 'eyeglasses_2',
-/** The design illustrates a pair of eyeglasses with wavy lines positioned near the frame, which resemble radiating sound waves or an indicator. This icon typically signifies audio input, hearing assistance, or monitoring sensory data provided through visual aids. */
-_eyeglasses_2_sound = 'eyeglasses_2_sound',
 /** The icon depicts a simple pair of round eyeglasses with two circular lenses and a connecting bridge. It is commonly used to symbolize enhanced vision, intellectual pursuits, or close observation. */
 _eyeglasses_3 = 'eyeglasses_3',
 /** The icon depicts a minimalist, circular outline representing a human face with two simple dots for eyes. It is commonly used in digital communication as an emoji or placeholder to identify a person or convey general emotion. */
