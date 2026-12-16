@@ -4247,135 +4247,135 @@ _airline_stops = 'airline_stops',
 _airlines = 'airlines',
 /** The icon depicts a stylized ticket containing the silhouette of an airplane. It is commonly used to represent air travel, flight information, or airline services. */
 _airplane_ticket = 'airplane_ticket',
-/** A graphical representation of signal indicators, often set within a toggle switch. This display signifies that wireless connections are currently enabled and operational. */
+/** The image displays a solid silhouette of an airplane crossed through by a diagonal line. This symbol typically indicates that airplane mode is deactivated or unavailable. */
 _airplanemode_inactive = 'airplanemode_inactive',
-/** An abstract symbol showing multiple concentric lines emanating outwards. This indicates wirelessly casting media, such as video or audio, from one device to another. */
+/** The icon shows a simplified rectangular screen shape with a downward-pointing arrow situated beneath it. It represents the function used to wirelessly cast media, such as audio or video, to an external display or speaker. */
 _airplay = 'airplay',
-/** Depicts a small bus or van used for transporting passengers between locations. It typically signifies airport transfers or dedicated local shuttle routes. */
+/** The icon depicts the side profile of a transport vehicle, resembling a van or a shuttle bus. It commonly represents airport shuttles, taxi services, or general passenger transportation. */
 _airport_shuttle = 'airport_shuttle',
-/** A pattern of gentle, curved lines emanates across the surface. It typically represents ripples, wave disturbance, or radiating effects on water or air. */
+/** The icon depicts three parallel, wavy lines stacked vertically. It is commonly used to symbolize ripples, flow, movement, or atmospheric conditions like airwaves. */
 _airwave = 'airwave',
-/** A stylized depiction of a classic, ringing alarm clock. This icon often represents reminders, scheduling, or the need to wake up for an event. */
+/** The design features a circular clock face topped by a stylized bell or sound wave indicator. This icon is widely used to denote the function of setting a wake-up time or a timed reminder. */
 _alarm = 'alarm',
-/** A warning bell structure with a plus sign attached is visible. This generally indicates the ability to add a new alarm, reminder, or critical monitoring alert. */
+/** The icon literally depicts a simple plus sign centered within a circular outline. It is commonly utilized in user interfaces to initiate the addition of a new feature or setting, such as a new alarm. */
 _alarm_add = 'alarm_add',
-/** A warning sign featuring a stylized siren and a diagonal strike-through line. It signifies that an alert, alarm, or active noise signal can be disabled or turned off. */
+/** The design features a stylized alarm bell contained within a circle, which is crossed out by a strike-through. This symbol indicates that an alarm, notification, or disruptive sound has been turned off or silenced. */
 _alarm_off = 'alarm_off',
-/** A clock face with a sound wave or radiating lines emanating from it. This generally indicates an activated alarm, scheduled reminder, or warning time. */
+/** The design shows a timer outline with a checkmark inside, accompanied by radiating alert lines. This icon is typically used to indicate that a scheduled alarm or notification is currently active. */
 _alarm_on = 'alarm_on',
-/** Shows a clock face combined with the standard pause indicator symbol. This is commonly used to indicate that an alarm, timer, or repeated action has been temporarily suspended. */
+/** The icon features a central circular shape containing two parallel vertical strokes. This symbol is associated with the function of pausing an alarm or a timed event. */
 _alarm_pause = 'alarm_pause',
-/** A person appears to be waking up in bed. This represents a smart alarm or gradual wake-up feature that aims for gentle awakening. */
+/** The icon displays a central circle containing three dots, complemented by curved lines that suggest an alert or sound wave. It is typically used to indicate an active alarm or a smart wake-up notification. */
 _alarm_smart_wake = 'alarm_smart_wake',
-/** A stylized stack of papers, often resembling bound photographs or printed pages. This typically indicates a collection, gallery, or organized group of related media items. */
+/** The icon is a circular graphic featuring a thick outer ring surrounding a solid central circle. It is commonly used to represent a music album, a stylized record, or a focal point. */
 _album = 'album',
-/** This symbol depicts three stacked lines of varying lengths. It is used in formatting tools to visually center blocks of text between two margins. */
+/** The icon depicts a main horizontal line with two shorter parallel lines centered above and below it. It is typically used to represent the functionality of centering text or elements within a layout. */
 _align_center = 'align_center',
-/** Depicts formatting guides showing content alignment toward the right edge. It is used in word processors or editors to flush align text to the end of a line or margin. */
+/** The design depicts three parallel horizontal lines stacked vertically. This symbol is typically used in text editors to indicate that content should be aligned flush with the right margin. */
 _align_end = 'align_end',
-/** Depicts an icon used to center content vertically within a parent element. It indicates the setting for aligning items along the cross axis in layout frameworks like Flexbox. */
+/** The icon is a simple, bold plus sign. It commonly symbolizes addition, expansion, or the centering of an element within a layout. */
 _align_flex_center = 'align_flex_center',
-/** A line is depicted with an arrowhead and a small cutout at the end. This icon typically indicates alignment or flexible spacing in digital layout design. */
+/** The icon shows a horizontal line segment with a short vertical line attached to its right side. It is typically used to indicate right alignment or positioning content at the end of a row or container. */
 _align_flex_end = 'align_flex_end',
-/** Draws several lines representing content that aligns with the starting edge. This symbol is used in editing interfaces to align and format content from the left side. */
+/** The icon depicts items lined up precisely along the beginning edge of a layout area. This setting is used in design tools to ensure that all content starts flush with the left or top boundary. */
 _align_flex_start = 'align_flex_start',
-/** Three evenly spaced horizontal lines are depicted side by side. This symbol generally represents an option for centering, formatting, or aligning content within a document. */
+/** The icon features a cross shape positioned upon a horizontal line. It is typically used to indicate that text or content should be horizontally centered. */
 _align_horizontal_center = 'align_horizontal_center',
-/** A set of horizontal lines appears with a marker at the edge. This symbol is used in word processors and formatting tools to ensure content aligns flush with the left margin. */
+/** The icon features a vertical stroke paired with two parallel horizontal strokes. This symbol is used in document editors to ensure that text is neatly aligned to the left side. */
 _align_horizontal_left = 'align_horizontal_left',
-/** It depicts a set of parallel horizontal lines with their right edges aligned to form a straight vertical line. This tool is used in text editing to ensure that all content within a paragraph or block aligns flush against the right margin. */
+/** The icon features three horizontal lines that are visually structured to demonstrate right-hand alignment. It serves as a formatting tool, commonly used in text editors to ensure paragraphs line up neatly against the right margin. */
 _align_horizontal_right = 'align_horizontal_right',
-/** Depicts multiple vertical sections that expand equally across their designated container space. This setting dictates that all items within a layout should automatically scale to fill the full height of the column or row. */
+/** The icon displays two parallel vertical bars. It represents a layout setting that causes items to expand fully to meet the boundaries of their parent container. */
 _align_items_stretch = 'align_items_stretch',
-/** A set of four parallel horizontal lines are shown inside a box to indicate text formatting settings. It is used to control how paragraphs or blocks of content should be aligned or spaced on a page. */
+/** The icon displays three horizontal lines separated by a central vertical line. It is used to indicate that content should be aligned precisely to the center. */
 _align_justify_center = 'align_justify_center',
-/** Three horizontal lines separated by brackets on both sides. This symbol is used in user interfaces to represent options for horizontally distributing or aligning elements within a confined space. */
+/** The icon features a set of vertical bars, with the rightmost bar appearing distinct or extended. This symbol is used to specify that content should be aligned or positioned toward the far end of its designated container. */
 _align_justify_flex_end = 'align_justify_flex_end',
-/** The icon depicts several staggered horizontal lines of varying lengths. This symbol is commonly used in text editors or formatting tools to adjust text alignment and spacing. */
+/** The icon shows two vertical bars standing side-by-side. This symbol is widely used to represent the volume level or a paused state in media playback. */
 _align_justify_flex_start = 'align_justify_flex_start',
-/** Shows horizontal lines with arrows and surrounding space indicators. It signifies formatting options used to evenly distribute content or justify alignment in text layout. */
+/** The icon depicts two central vertical lines separated by a gap, contained within a wider boundary. It is used to control the even distribution of space around content. */
 _align_justify_space_around = 'align_justify_space_around',
-/** Four vertical lines are displayed with equal spacing between them. This symbol indicates uniform alignment that spans the entire width of a document or container. */
+/** The icon displays two parallel vertical lines separated by a gap. It is commonly used in design tools to represent justified alignment, ensuring content is spaced evenly across a line. */
 _align_justify_space_between = 'align_justify_space_between',
-/** Depicts layout controls designed for adjusting how lines of text are spaced across a container. This setting distributes space evenly between margins, creating a neat, uniform block of type. */
+/** The design features three equally tall, parallel vertical bars. It signifies the option to fully justify text, which evenly distributes space between words. */
 _align_justify_space_even = 'align_justify_space_even',
-/** Depicts four horizontal lines of increasing and decreasing length. This is a formatting tool used in word processing to justify text, making lines stretch to match both margins. */
+/** The icon shows several parallel lines enclosed by vertical brackets. It is used in software applications to manage how content is justified or aligned across a designated area. */
 _align_justify_stretch = 'align_justify_stretch',
-/** Depicts a section of horizontal lines with directional arrows at the end points. This alignment setting forces content elements to stretch and occupy the full width of their containing space. */
+/** The icon shows a heavy horizontal line with a thick vertical bar centered within it. This symbol is typically used to represent elements that are set to fill the entire available space along an axis. */
 _align_self_stretch = 'align_self_stretch',
-/** Depicts several dots or squares spaced out on a horizontal line, suggesting equal distribution. This controls layout formatting to evenly space items across a defined area for visual balance. */
+/** Three parallel horizontal bars are shown stacked one above the other. This icon typically signifies the arrangement or distribution of space between elements. */
 _align_space_around = 'align_space_around',
-/** This symbol depicts elements spaced evenly between two fixed points. It indicates a layout function used to distribute content or items with equal horizontal separation. */
+/** Two parallel horizontal lines are shown separated by a vertical gap. This icon is used in design and layout tools to ensure that content is evenly distributed between two boundaries. */
 _align_space_between = 'align_space_between',
-/** It illustrates multiple horizontal lines with carefully measured gaps between them. This formatting tool is typically used to align text or space content evenly across a document section. */
+/** Three parallel horizontal lines are stacked vertically in this design. It typically represents the function used to evenly distribute space or justify text alignment in a document. */
 _align_space_even = 'align_space_even',
-/** An icon depicting a vertical bar at the start of several horizontal lines. This marker represents text alignment settings, typically used to ensure content starts flush against the left margin. */
+/** The icon depicts three parallel horizontal lines stacked vertically. This symbol is used in text editors to align content flush with the starting margin, typically positioning text to the left. */
 _align_start = 'align_start',
-/** A visual representation of a horizontal line with dashed ends. It is often used to indicate sections, dividing lines, or continuous content flow on web pages. */
+/** The design features two solid, horizontal rectangular blocks placed one above the other. This symbol is commonly used in interfaces to represent controls for horizontal alignment or element stretching. */
 _align_stretch = 'align_stretch',
-/** A line with a horizontal bar beneath it indicates bottom alignment. This formatting tool ensures that content aligns precisely to the base boundary of its container. */
+/** The icon depicts three parallel horizontal lines stacked upon one another. It serves as a text alignment tool, ensuring that content is justified flush with the bottom margin. */
 _align_vertical_bottom = 'align_vertical_bottom',
-/** A set of three horizontal lines with a short line positioned exactly in the middle. This icon typically represents centering alignment or formatting tools. */
+/** The icon displays two parallel vertical strokes, often stylized to represent a centered axis. It is used in formatting commands to ensure that content is vertically aligned precisely in the middle of its container. */
 _align_vertical_center = 'align_vertical_center',
-/** A vertical line with a small triangle pointing downwards is positioned at the top of a block. This icon typically indicates alignment settings or an increase in value/measurement. */
+/** The design features two vertical lines positioned beneath a single horizontal line. This symbol is used to specify vertical alignment or indentation within text or table columns. */
 _align_vertical_top = 'align_vertical_top',
-/** This image displays a mailbox structure with multiple indicators suggesting incoming communications. It typically represents the total collection of all emails or messages waiting for review. */
+/** This design features a modern outline of a mailbox. It represents the central location where incoming emails or messages are stored. */
 _all_inbox = 'all_inbox',
-/** A badge encircles a checkmark, symbolizing completeness and full coverage. It is typically used to indicate that all necessary services or features are included in one single price or package. */
+/** The design consists of a single, continuous line shaped like a figure-eight. This symbol represents infinity, signifying that something is endless, complete, or all-inclusive. */
 _all_inclusive = 'all_inclusive',
-/** A collection of interconnected checks or matching elements. This typically indicates a process where multiple conditions have been met or verified successfully. */
+/** The icon depicts a checkmark enclosed within a circle, accompanied by a preceding symbol suggesting a comprehensive summation or directional flow. This symbol is used to indicate that all criteria or conditions have been successfully matched or verified. */
 _all_match = 'all_match',
-/** It displays an indicator or burst symbol often used in technical interfaces. This generally suggests maximizing settings, full power, or reaching maximum capacity. */
+/** The icon features a reticle design, showing a central circle framed by a square with corner markers. It is commonly used to indicate focusing, magnification, or the activation of a detailed camera view. */
 _all_out = 'all_out',
-/** A symbol depicting caution regarding physiological sensitivities. It indicates that a subject may contain triggers or substances capable of causing allergic reactions. */
+/** The icon depicts a stylized 'Y' shape centered within a circular boundary. It is commonly used to represent allergies or an immune response. */
 _allergies = 'allergies',
-/** Depicts various symbols related to language characters and international currency systems. It often indicates global linguistic topics or financial conversion points. */
+/** The icon is a distinctive, looped symbol composed of several flowing lines. It represents the Euro, which is the official currency used by many countries in the Eurozone. */
 _allergy = 'allergy',
-/** A curved arrow splits into two diverging paths, suggesting alternatives. This symbol is used to indicate an alternate route or available detour when navigating a location. */
+/** The icon displays a pair of diverging arrows originating from a central base. It is used to illustrate multiple available choices or alternate directions. */
 _alt_route = 'alt_route',
-/** The image depicts a stylized envelope icon often associated with digital messaging. It is typically used to signify email contact, sending messages, or providing an alternative mailing address. */
+/** The icon is a unique typographical character consisting of a ring and an internal loop. It serves as the standard symbol for indicating an electronic mail address. */
 _alternate_email = 'alternate_email',
-/** A cluster of arrows pointing in various directions. This generally represents a diverse range of choices, options, or directional navigation. */
+/** The illustration features a mountain silhouette and an arrow pointing steeply upward. It is typically used to represent rising altitude or an upward trajectory in a journey. */
 _altitude = 'altitude',
-/** A white van vehicle featuring flashing lights and markings on its side. It typically represents emergency medical services or urgent assistance in a crisis. */
+/** The illustration depicts a stylized bed or transport cot accompanied by an alert indicator. This icon typically signifies healthcare, emergency services, or hospital accommodation. */
 _ambulance = 'ambulance',
-/** It depicts a visual indicator, often placed next to text or data fields. This symbol indicates that the associated content has been revised or modified since it was originally saved. */
+/** The icon features a circular shape containing a counter-clockwise looping arrow. It is commonly used to signify revision, modification, or the ability to amend content. */
 _amend = 'amend',
-/** It depicts several layered rectangular panels placed on top of one another. This generally indicates access to short-form multimedia content or sequential visual narratives. */
+/** The design is a stylized vertical battery outline with symmetrical side bars. It is typically used to indicate the power level or charging status of a mobile device. */
 _amp_stories = 'amp_stories',
 /** The icon visually depicts a group of varying vertical bars arranged within a square boundary, resembling a bar graph or histogram. It typically represents data analytics, statistical insights, or tracking performance metrics. */
 _analytics = 'analytics',
-/** A ship anchor resting on the seabed. It commonly signifies stability, grounding, or a safe return point. */
+/** The design is a clear outline of a classic ship's anchor, featuring a shank and curved flukes. It typically represents navigation, mooring, or the concept of a steady and secure point. */
 _anchor = 'anchor',
-/** Shows a battery graphic combined with various signal bars for wireless data. This indicates the current power status and available Wi-Fi connection strength of an Android device. */
+/** A solid black silhouette depicts a friendly, stylized robot character. This icon is the official symbol for the Android operating system, representing mobile technology and digital platforms. */
 _android = 'android',
-/** It depicts four ascending vertical bars used to gauge strength. This typically represents a high or good level of wireless cellular signal availability. */
+/** The graphic displays four vertical bars that increase in height from left to right. It is used to represent a strong level of cellular network signal strength. */
 _android_cell_4_bar = 'android_cell_4_bar',
-/** It depicts four vertical bars designed to represent a strong cellular network signal strength. This commonly indicates that the mobile device has excellent wireless connectivity. */
+/** The design features four vertical bars representing signal strength, accompanied by an exclamation point. This icon typically indicates a strong cellular signal is available, but there is an active warning or connectivity problem, such as no internet access. */
 _android_cell_4_bar_alert = 'android_cell_4_bar_alert',
-/** Four vertical bars are shown within a radio signal indicator shape. This typically represents cellular connectivity status, indicating service is available even if no data is currently connected. */
+/** The icon displays four vertical bars, which is the standard visual representation for cellular signal strength. It typically indicates the device is connected to a cellular network, but the 'off' designation suggests that cellular data is disabled or service is unavailable. */
 _android_cell_4_bar_off = 'android_cell_4_bar_off',
-/** The image depicts four vertically oriented bars of varying thickness. This usually confirms the device is connected to a strong and robust mobile network signal. */
+/** The icon displays four vertical signal bars accompanied by a plus sign, representing mobile cellular service. It indicates that a strong, active connection to the cellular network is available. */
 _android_cell_4_bar_plus = 'android_cell_4_bar_plus',
-/** Five vertical bars of varying heights are displayed in a graph format. This typically represents an equalizer or the current sound volume level for media playback. */
+/** The icon displays five vertical bars of increasing height, resembling a stacked bar chart. It is commonly used to visually represent the current volume level or sound intensity. */
 _android_cell_5_bar = 'android_cell_5_bar',
-/** Five vertical lines appear inside a rectangular signal icon. This typically indicates a very strong cellular connection or network signal strength. */
+/** The icon features five vertical bars that rise in height. It typically signifies excellent signal strength, indicating strong connectivity or a high alert status. */
 _android_cell_5_bar_alert = 'android_cell_5_bar_alert',
-/** A smartphone-style display featuring five solid bars with a clear strike-through. This typically indicates that cellular data services have been manually disabled on the device. */
+/** The icon depicts a graphical signal strength indicator, featuring a set of vertical bars that are crossed out by a diagonal line. This symbol commonly represents a lack of mobile data or signal availability, indicating that cellular service is absent or disabled. */
 _android_cell_5_bar_off = 'android_cell_5_bar_off',
-/** Five signal bars radiate outward from a stylized antenna accompanied by a cross symbol. It commonly signifies strong network coverage and robust connectivity status. */
+/** The design consists of a set of five ascending sound bars and a prominent plus symbol. This symbol is commonly used to represent high volume, maximum audio output, or an active sound enhancement mode. */
 _android_cell_5_bar_plus = 'android_cell_5_bar_plus',
-/** It shows a status indicator consisting of two colors and four vertical signal bars. This typically signifies a robust cellular network connection, indicating reliable service strength. */
+/** The icon displays four solid vertical lines arranged in a column. It indicates the current strength of the cellular network signal. */
 _android_cell_dual_4_bar = 'android_cell_dual_4_bar',
-/** Depicts a signal strength indicator showing four full bars and an alert symbol. This icon is typically used to indicate strong mobile network connectivity with important information. */
+/** The icon displays four vertical bars indicating a cellular signal strength, accompanied by a prominent exclamation mark. This symbol typically functions as a warning, alerting the user to an issue or service limitation despite having a connection. */
 _android_cell_dual_4_bar_alert = 'android_cell_dual_4_bar_alert',
-/** Depicts a rectangular symbol with four vertical signal bars inside. This typically indicates a strong connection to a mobile network. */
+/** The icon depicts four vertical bars of increasing height, characteristic of a strong cellular signal. The accompanying plus sign indicates a specific connectivity status or enhanced service available with the robust signal. */
 _android_cell_dual_4_bar_plus = 'android_cell_dual_4_bar_plus',
-/** A graphic displaying five solid vertical bars shows maximum signal capacity. This usually means you have excellent connectivity with your wireless network or carrier. */
+/** This icon features five distinct vertical bars, where each bar is progressively taller than the last. It is used to communicate that the device has a maximum and strong cellular signal connection. */
 _android_cell_dual_5_bar = 'android_cell_dual_5_bar',
-/** Depicts five solid, radiating vertical bars arranged to represent mobile signal strength. This typically signifies an extremely strong connection to the nearest cellular network tower. */
+/** The icon illustrates a series of five rising bars, typical of a mobile device's signal indicator. It is used to signify a specific cellular connection status, often accompanied by an alert to notify the user of a network issue despite perceived signal strength. */
 _android_cell_dual_5_bar_alert = 'android_cell_dual_5_bar_alert',
-/** It depicts five vertical bars radiating outward from a wireless signal indicator symbol. This usually signifies maximum service strength, indicating optimal cellular connectivity. */
+/** The design features an arrangement of bars and associated symbols that indicate connection status. This graphic is used to communicate the current state of a cellular or mobile network connection. */
 _android_cell_dual_5_bar_plus = 'android_cell_dual_5_bar_plus',
 /** It depicts three curved, radiating lines indicating a wireless signal strength. This icon is commonly used to show the current connectivity or availability of a Wi-Fi network on a device. */
 _android_wifi_3_bar = 'android_wifi_3_bar',

@@ -26,9 +26,9 @@
   "description": {
     "raw": "https://erichsia7.github.io/material-symbols-list/description.json",
     "compressed": "https://erichsia7.github.io/material-symbols-list/description.gz",
-    "md5": "9e685138b97ab98feeac4400817a882e",
-    "sha256": "21595a88c9e52f0e957701780beb1536a2ac25efd8598f04be31063decce684d",
-    "sha512": "ca21f585a7108acace29f499fb36338cb5f0c8e22260c928e27c2c298aed476549fbf5feb2eb92502d459943ad383cc0fbca079d04553dd5762423f286d363ce",
-    "byte_length": 455406
+    "md5": "2bb5e3a2ebc07245663bb4cfd4eba3de",
+    "sha256": "959044d71114a41ac079e40266e2f9819e7e7fbe94830f3426d1c962244ab298",
+    "sha512": "94e4f355116cd3a8c7eae7d239f0e90e4f950ce363a0da117ae5de7c7f13667117f3528f96789d7d5a8f49ccc2f53b8f332bf7d1d9a3c7abca6d0a5c9d3cccd4",
+    "byte_length": 455892
   }
 }
