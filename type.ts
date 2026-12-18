@@ -4377,135 +4377,135 @@ _android_cell_dual_5_bar = 'android_cell_dual_5_bar',
 _android_cell_dual_5_bar_alert = 'android_cell_dual_5_bar_alert',
 /** The design features an arrangement of bars and associated symbols that indicate connection status. This graphic is used to communicate the current state of a cellular or mobile network connection. */
 _android_cell_dual_5_bar_plus = 'android_cell_dual_5_bar_plus',
-/** It depicts three curved, radiating lines indicating a wireless signal strength. This icon is commonly used to show the current connectivity or availability of a Wi-Fi network on a device. */
+/** The design consists of three curved arcs emanating from a central dot. This icon is used to indicate the availability and strength of a wireless internet connection. */
 _android_wifi_3_bar = 'android_wifi_3_bar',
-/** Three stacked curved lines display moderate wireless signal coverage. This indicator shows that an internet connection is available at a usable strength level. */
+/** The design features a standard Wi-Fi signal graphic with three bars, paired with a warning exclamation point. This usually alerts the user to a potential problem or restriction with the Wi-Fi connection, even if a signal is currently present. */
 _android_wifi_3_bar_alert = 'android_wifi_3_bar_alert',
-/** Depicts three vertical lines for signal strength secured by a padlock icon. This typically indicates that the local wireless network is password-protected and requires authorization to connect. */
+/** It depicts a Wi-Fi signal strength indicator alongside a closed padlock symbol. This icon is commonly used to indicate that a network connection is secured and protected. */
 _android_wifi_3_bar_lock = 'android_wifi_3_bar_lock',
-/** This icon displays a stylized wireless symbol with three indicator bars underneath it. It typically indicates that the Wi-Fi feature is turned off or disabled on the connected device. */
+/** The design visually depicts the standard symbol for a wireless network signal. It signifies that the device is either currently disconnected from a network or that the Wi-Fi feature is turned off. */
 _android_wifi_3_bar_off = 'android_wifi_3_bar_off',
-/** It depicts three stylized curved bars of increasing height radiating from a center point. This symbol indicates that the device is connected to Wi-Fi with moderate signal strength. */
+/** The design features a wireless signal icon accompanied by a plus symbol. This icon is used to initiate the process of adding a new Wi-Fi network or scanning for available connections. */
 _android_wifi_3_bar_plus = 'android_wifi_3_bar_plus',
-/** Depicts a standard wireless signal icon with three bars marked by a question mark. This typically indicates an unknown or unavailable Wi-Fi connection status. */
+/** A three-bar Wi-Fi signal is displayed alongside a question mark. This design typically suggests that the Wi-Fi connection is unstable or its status cannot be determined, prompting a check of the network settings. */
 _android_wifi_3_bar_question = 'android_wifi_3_bar_question',
-/** A curved symbol with four radiating bars indicates a signal strength level. This commonly signifies that a device is connected to or has access to a strong Wi-Fi network. */
+/** The icon shows a wireless symbol composed of four radiating bars. It signifies that a device is successfully connected to a wireless network. */
 _android_wifi_4_bar = 'android_wifi_4_bar',
-/** This graphic depicts the recognizable symbol for wireless internet connectivity alongside four solid bars. It indicates that a device is connected to a Wi-Fi network with a strong signal strength. */
+/** It depicts the universal Wi-Fi icon, showing four curved lines emanating from a central source. This typically means the device has achieved a strong, stable connection to a wireless access point. */
 _android_wifi_4_bar_alert = 'android_wifi_4_bar_alert',
-/** It depicts a wireless signal strength indicator showing four bars overlaid with a locked padlock. This typically signifies that the Wi-Fi connection is secure and protected by encryption. */
+/** The image depicts a Wi-Fi signal combined with a closed padlock symbol. This icon typically indicates that the network connection is secure, encrypted, or requires authentication. */
 _android_wifi_4_bar_lock = 'android_wifi_4_bar_lock',
-/** A wireless signal indicator with four distinct bars shows maximum coverage strength. This typically signifies that Wi-Fi connectivity is currently deactivated or turned off on the device. */
+/** The icon displays the recognizable symbol for a wireless Wi-Fi signal. This symbol signifies that the wireless network connection is currently absent or turned off. */
 _android_wifi_4_bar_off = 'android_wifi_4_bar_off',
-/** The image shows a standard graphic depicting Wi-Fi signal strength. This generally indicates strong, reliable wireless internet connectivity. */
+/** The design features four concentric arcs representing a strong wireless signal, accompanied by a plus sign. This icon typically signifies the ability to add a Wi-Fi network, connect a device, or enable tethering functionality. */
 _android_wifi_4_bar_plus = 'android_wifi_4_bar_plus',
-/** Shows four curved lines indicating signal strength next to a question mark symbol. This usually suggests that connectivity is unknown or requires attention regarding network availability. */
+/** The design features a standard Wi-Fi signal icon, displaying four signal bars combined with a question mark. This typically indicates that although a network signal is detected, there is an issue, an error, or uncertainty about the connection status. */
 _android_wifi_4_bar_question = 'android_wifi_4_bar_question',
-/** Moving pictures are displayed sequentially to create the illusion of continuous action and movement. This type of media file holds dynamic, time-based content, conveying a narrative or event over duration. */
+/** The design features a stylized media icon, typically incorporating a play symbol within a frame. It commonly represents the ability to view animated images, videos, or access a media library. */
 _animated_images = 'animated_images',
-/** A revolving or pulsating ring is shown in motion. This typically indicates that content is currently loading, processing, or awaiting an update. */
+/** Several overlapping circles are depicted in a dynamic and swirling formation. This symbol typically represents a state of transition, continuous change, or animation within a digital interface. */
 _animation = 'animation',
-/** Depicts a force or effect that causes objects to float or rise against gravity. It is often used to symbolize overcoming challenges, spiritual lift, or exponential positive change. */
+/** The icon is a thick, highly stylized rendition of the capital letter A. It is often used to represent a starting point, foundation, or a primary concept. */
 _antigravity = 'antigravity',
-/** Depicts a rectangular electronic device screen showing minimal, always-on information. This typically indicates low power mode or that an item is on standby. */
+/** The design shows a simple rectangular outline of a tablet device. It is used to symbolize tablet operation, such as viewing content or indicating a display status. */
 _aod_tablet = 'aod_tablet',
-/** A depiction of a digital watch face with various readouts and interfaces. This typically represents themes related to timekeeping, schedules, or modern wearable technology. */
+/** A clean outline of a digital watch face is depicted in the icon. It signifies a state or feature of a wearable, such as timekeeping, locking, or displaying information when idle. */
 _aod_watch = 'aod_watch',
-/** Depicts a multi-story building structure with visible units or windows. It typically represents housing, residential quarters, or complex living arrangements. */
+/** The icon illustrates a multi-layered stack of geometric blocks. It is commonly used to signify high urban density or a collection of residential units like an apartment complex. */
 _apartment = 'apartment',
-/** It depicts multiple connected hexagonal structures or linked nodes. This typically signifies an Application Programming Interface, representing data flow and system integration. */
+/** The design features a central rhombus surrounded by four identical, angled elements. This icon generally represents a point of focus, a complex structure, or organized information flow. */
 _api = 'api',
-/** A document page icon that signifies a digital application package (APK). It is commonly used to represent Android app files or installation source material. */
+/** The icon depicts a rectangular document sheet containing the recognizable Android robot mascot positioned in its center. This symbol is commonly used to represent an Android application package or APK file. */
 _apk_document = 'apk_document',
-/** A small file resembling a zip archive is shown over an Android device outline. This typically represents the installation or application of software. */
+/** The icon displays a file containing the Android logo, with a downward arrow element suggesting movement. It is commonly used to signify the act of obtaining or installing a mobile application. */
 _apk_install = 'apk_install',
-/** A small circle or badge appears attached to a main icon. This usually indicates a status update, notification count, or achievement label within an application interface. */
+/** The design features a large, open circular ring with a small, solid dot positioned near its upper right side. This motif is commonly used to represent an application badge or a notification count within a user interface. */
 _app_badging = 'app_badging',
-/** A stylized page with input dots and a selection of specialized control keys is displayed. This commonly indicates a process for setup, sign-up, or detailed data enrollment within an application. */
+/** The icon features a grid of small dots accompanied by a digital stylus. It is typically used to signify the process of registering, inputting, or setting up an application. */
 _app_registration = 'app_registration',
-/** A diagram showing a person wearing an apron is displayed. This icon typically relates to laundry, care, or general retail activities. */
+/** A minimalist outline of a short-sleeved t-shirt is depicted. This symbol is commonly used to represent clothing, fashion, or general apparel items in retail settings. */
 _apparel = 'apparel',
-/** A distinctive marker or pin icon positioned on a map. This symbol indicates a specific point of interest, destination, or precise location upon navigation. */
+/** The design features a location marker positioned above a solid base. This icon is widely used to specify a point of interest or mark a destination on any digital map. */
 _approval = 'approval',
-/** A hand is shown with fingers extended and slightly cupped, positioned as if passing something or acknowledging completion. This common gesture can signify approval, agreement, or the transfer of responsibility to another person. */
+/** The illustration shows an open hand with a tick mark floating above it. This symbol is used to indicate confirmation, acceptance, or the successful approval of an action. */
 _approval_delegation = 'approval_delegation',
-/** It depicts a hand making an open gesture of stopping or negation. This sign is typically used to deny permission, reject an action, or switch a feature off. */
+/** The icon displays a stylized hand gesture overlaid with a diagonal strike-through line. This symbol commonly indicates that an approval, delegation, or specific action has been disabled or denied. */
 _approval_delegation_off = 'approval_delegation_off',
-/** A collection of small squares arranged in a neat pattern. This typically represents various applications, settings, or available programs on a device. */
+/** The design features nine dots set in a precise three-by-three square pattern. This arrangement is often used to indicate a collection of programs or a menu of available options. */
 _apps = 'apps',
-/** A screen displays dots and an alert symbol indicating service interruption. This commonly signifies that specific applications or online features are temporarily unavailable. */
+/** The graphic displays a pattern of dots next to a circle containing an exclamation mark. This symbol is used to indicate an application failure or a service outage. */
 _apps_outage = 'apps_outage',
 /** The design depicts a square grid of four empty squares with a prominent plus sign placed next to the arrangement. This icon typically signifies the action of adding a new application, widget, or content block to an existing layout. */
 _apps_plus = 'apps_plus',
-/** This depicts an underlined, wavy line structure with a smaller symbol beneath it. It commonly signifies a query function, specialized formatting element, or unresolved input field in technical writing. */
+/** The design features the uppercase letters A and Q. This symbol is often used to represent a quick query, a search function, or the status of items waiting in a queue. */
 _aq = 'aq',
-/** A diagram indicating environmental monitoring within a structure. This feature tracks various metrics such as humidity levels and air quality inside a home or building. */
+/** The icon shows a square enclosure containing a stylized wavy line. It is commonly used to represent indoor environmental conditions, such as humidity or moisture levels. */
 _aq_indoor = 'aq_indoor',
-/** This depicts a person's head frame with glowing tracking circles around the face. It is used to indicate that an augmented reality filter or visual effect has been activated. */
+/** The face is centered within a grid-like frame, suggesting tracking or visual input. This icon typically indicates that an augmented reality feature is active and analyzing the user's facial expression or presence. */
 _ar_on_you = 'ar_on_you',
-/** A set of animated and static graphical assets designed for digital messages. These elements enrich conversations by adding visual context, emotion, or thematic flair beyond plain text. */
+/** A stylized, smiling face is shown within a rounded, diamond-like frame, resting on a base of two curved lines. It typically signifies a friendly, casual chat environment or a communal space focused on relaxation and sharing. */
 _ar_stickers = 'ar_stickers',
-/** Depicts various structures and detailed building elements of a city or complex scene. This symbol is commonly used to denote physical locations, urban planning, or design history. */
+/** The icon depicts a pair of drafting calipers or compasses used for precise measurement. This symbol represents the accuracy required in architectural design, engineering, and detailed planning. */
 _architecture = 'architecture',
-/** A stack of papers contained within a box or container. This typically symbolizes storage, records, or grouped information. */
+/** A graphic of a file folder containing a large downward-pointing arrow. This symbol typically indicates the action of archiving, downloading, or saving content into a storage location. */
 _archive = 'archive',
-/** A graph displays a line connected by filled-in areas underneath. It is typically used for tracking performance, visualizing trends, or comparing values over a specific duration. */
+/** The illustration depicts a multi-peaked area chart, resembling a stylized mountain range or a fluctuating data line. It is commonly used to represent trends, data fluctuations, or performance changes over a period of time. */
 _area_chart = 'area_chart',
-/** This depiction shows a lock mechanism with an active countdown timer visible. It indicates that security protections are being activated or prepared for use shortly. */
+/** The design features a protective shield filled with symbols related to security and encryption status. It indicates that the system is actively secured and prepared for use. */
 _arming_countdown = 'arming_countdown',
-/** A right-pointing arrow is placed at the corner of a geometric shape. It typically indicates expansion, continuation, or accessing further content within a menu structure. */
+/** An arrow flows downward from a horizontal line or edge. This symbol commonly represents output, data transfer, or navigation into a sub-directory. */
 _arrow_and_edge = 'arrow_and_edge',
-/** An arrow shaped like an arrowhead pointing horizontally to the left. This symbol commonly indicates a navigational action, suggesting returning to the previous screen or step. */
+/** The icon displays a straightforward arrow shape oriented toward the left. It typically functions as a navigation control, allowing users to return to the previous view or step in an application. */
 _arrow_back = 'arrow_back',
-/** A curved arrow is depicted pointing to the left. It commonly indicates navigating back or returning to a previous view in an application interface. */
+/** The design features a simple, bold chevron pointing toward the left. It is commonly used as a navigational indicator to move back to a previous screen or state. */
 _arrow_back_2 = 'arrow_back_2',
-/** A curved arrow pointing left, designed with typical iOS interface styling. It generally functions as a navigation indicator, allowing users to return to the previous screen or step in an app. */
+/** The icon depicts a clean, solid arrow pointing to the left. It is universally used in interfaces to indicate a backward movement or return to a previous screen. */
 _arrow_back_ios = 'arrow_back_ios',
-/** A chevron pointing to the left is displayed next to a line. This icon typically signifies going back or navigating to a previous screen view. */
+/** The design features a clean, left-pointing arrow or chevron. This symbol is widely used to allow users to navigate backward to a prior screen or step. */
 _arrow_back_ios_new = 'arrow_back_ios_new',
-/** A downward pointing arrow enclosed within a circular border. This is commonly used to indicate expansion, reveal more content, or scroll downward. */
+/** A downward-pointing arrow is centered within a circular border. This symbol is widely used in interfaces to indicate downloading content or scrolling to a lower section of a page. */
 _arrow_circle_down = 'arrow_circle_down',
-/** A curved arrow pointing sharply to the left is contained within a circular border. It often signifies returning, going back, or moving to a previous step. */
+/** The icon features a left-pointing arrow centered within a thick circular boundary. It is universally recognized as a control for navigating backward, undoing an action, or returning to a previous view. */
 _arrow_circle_left = 'arrow_circle_left',
-/** A rightward pointing arrow is contained within a complete circle. This commonly indicates moving forward, proceeding to the next step, or continuing. */
+/** The image is a circle containing an arrow moving to the right. This symbol commonly serves as a button to advance or continue to the next item. */
 _arrow_circle_right = 'arrow_circle_right',
-/** A stylized arrow pointing up is contained inside a perfect circle outline. This design often indicates expansion, scrolling up, or increasing value. */
+/** This icon features an upward arrow contained within a circular outline. It is commonly used in software interfaces to indicate uploading files or navigating to the top of a document. */
 _arrow_circle_up = 'arrow_circle_up',
-/** A downward-pointing arrow is depicted. It typically signals that there are more options or a submenu available beneath the current point. */
+/** A bold arrow points straight down in this design. This symbol generally indicates a drop, a decline, or the option to scroll further down a page. */
 _arrow_cool_down = 'arrow_cool_down',
-/** A downward-pointing arrowhead is shown. It often indicates a drop, decrease, or the ability to expand content downward. */
+/** The icon shows a single, solid arrow pointing straight down. It is widely used to indicate movement downward, such as downloading files or navigating to a lower section of a page. */
 _arrow_downward = 'arrow_downward',
-/** A triangle-shaped arrow pointing downward appears within a corner bracket. This symbol often suggests viewing additional details, expanding a menu, or moving to lower content sections. */
+/** The icon shows a solid, downward-pointing arrow. This symbol is typically used in digital interfaces to denote scrolling down, decreasing a quantity, or accessing a menu. */
 _arrow_downward_alt = 'arrow_downward_alt',
-/** A downward-pointing arrow with a short line beneath it. It typically indicates that more options or content are available below this point. */
+/** A simple, downward-pointing triangle is clearly depicted. This symbol is typically used in digital interfaces to indicate a drop-down menu or that additional options are available below the current view. */
 _arrow_drop_down = 'arrow_drop_down',
-/** A downward-pointing arrow enclosed within a circle is displayed. This icon typically signifies expansion, collapse, or viewing more options in an interface. */
+/** The symbol features a downward arrow positioned inside a thick circular outline. It is a standard user interface element used to indicate that additional choices or information are available. */
 _arrow_drop_down_circle = 'arrow_drop_down_circle',
-/** A stylized triangular arrow points vertically toward the top. It frequently signifies upward movement, improvement, or proceeding to the next step. */
+/** The icon is a solid, triangular arrow pointing upward. It is typically used to represent an increase, positive growth, or an upward trend in data. */
 _arrow_drop_up = 'arrow_drop_up',
-/** Depicts an arrow pointing straight to the right. It commonly indicates advancement, proceeding to the next step, or general direction forward. */
+/** This icon features a simple, directional arrow aimed toward the right. It typically indicates navigation, progression, or moving ahead within a system. */
 _arrow_forward = 'arrow_forward',
-/** A right-pointing arrow with a rounded, iOS style is displayed. It commonly indicates proceeding to the next step, screen, or section of content. */
+/** A clean, right-pointing chevron is depicted. It commonly serves as a navigational cue, indicating progression or moving to the next item. */
 _arrow_forward_ios = 'arrow_forward_ios',
-/** This symbol depicts an arrow pointing downward, often appearing at the end of a line or list item. It typically indicates that there is more content available below, suggesting expansion or deeper navigation. */
+/** This icon depicts a simple arrow pointing horizontally to the left. It is commonly used in user interfaces to signify a "back" action or to return to a previous view. */
 _arrow_insert = 'arrow_insert',
-/** A triangular pointer with a shaft pointing to the left. This symbol typically indicates navigation back, suggesting a previous screen or step in a process. */
+/** The icon is a solid black arrow shape pointing toward the left. It is typically used as a navigation element to signify going back or returning to a previous screen. */
 _arrow_left = 'arrow_left',
-/** It depicts a stylized arrow pointing to the left. This symbol commonly indicates moving back, reverting to a previous view, or navigating backward in a sequence. */
+/** A thick, simple arrow is drawn pointing horizontally to the left. This icon is commonly used to signify a "back" action, indicating navigation to a previous page or state. */
 _arrow_left_alt = 'arrow_left_alt',
-/** It depicts an arrow pointing left and sometimes paired with a back-facing chevron. This symbol is commonly used to close an interface element, exit a view, or return to a previous page. */
+/** It shows a left-facing arrow positioned next to a vertical bar. Its common purpose is to allow users to close a specific panel or navigate back to a preceding screen. */
 _arrow_menu_close = 'arrow_menu_close',
-/** This image displays a downward-pointing triangle composed of three connected arrows. It typically indicates that more options are available or that content can be expanded for viewing. */
+/** The icon depicts a vertical line placed immediately adjacent to a right-pointing arrow. It is typically used in user interfaces to indicate that a menu or a set of options can be opened or viewed. */
 _arrow_menu_open = 'arrow_menu_open',
-/** A directional arrow or an edge divider point is depicted. It commonly signifies movement, progression to a new screen, or expanding content within a user interface. */
+/** The icon features two symmetrical arrows positioned side-by-side, both pointing downward. It is typically used to indicate a descent, such as expanding a menu, viewing nested content, or downloading files. */
 _arrow_or_edge = 'arrow_or_edge',
-/** An arrow pointing diagonally upward and to the right. This typically indicates navigation that moves outside of the current section or view. */
+/** The icon depicts a thick, diagonal arrow pointing up and to the right. It commonly signifies outward movement, progression, or the direction of data leaving a system. */
 _arrow_outward = 'arrow_outward',
-/** A horizontal double-sided arrow indicates movement or a connection between two points. It is often used in interfaces to represent a selectable range or expansion option. */
+/** A horizontal line segment is shown, with arrows pointing outward on both the left and right ends. This icon typically represents a range, boundary, or the ability to resize or expand content bidirectionally. */
 _arrow_range = 'arrow_range',
-/** A triangular arrowhead pointing to the right. This symbol commonly indicates proceeding, continuation, or moving forward within an interface. */
+/** This design depicts a simple, filled arrow oriented to the right. It commonly serves as a navigation element, indicating 'next' or 'forward.' */
 _arrow_right = 'arrow_right',
-/** Depicts a stylized arrow that points horizontally to the right. This symbol often indicates proceeding to the next step, navigating forward, or expanding additional content. */
+/** The icon features a simple, thick arrow pointing to the right. It is commonly employed to signify forward direction, progression, or the next item in a sequence. */
 _arrow_right_alt = 'arrow_right_alt',
 /** An outlined cursor shaped like an arrow pointer. It signals that a selection tool is available for choosing or interacting with elements on the screen. */
 _arrow_selector_tool = 'arrow_selector_tool',
