@@ -4507,135 +4507,135 @@ _arrow_range = 'arrow_range',
 _arrow_right = 'arrow_right',
 /** The icon features a simple, thick arrow pointing to the right. It is commonly employed to signify forward direction, progression, or the next item in a sequence. */
 _arrow_right_alt = 'arrow_right_alt',
-/** An outlined cursor shaped like an arrow pointer. It signals that a selection tool is available for choosing or interacting with elements on the screen. */
+/** The icon is a bold, stylized arrow shape. It typically functions as a cursor or a directional indicator within a digital interface. */
 _arrow_selector_tool = 'arrow_selector_tool',
-/** A geometric triangle with an arrow pointing directly above it. This commonly indicates an increase, ascent, or movement to a higher level in digital interfaces. */
+/** This icon shows a simple, bold arrow shaped to point toward the top. It commonly directs attention upwards or indicates an upward trend or increase. */
 _arrow_shape_up = 'arrow_shape_up',
-/** Depicts a stack of multiple arrows pointing upwards. This often signifies growth, increasing levels, or upward progression through a process or hierarchy. */
+/** A single, bold arrow points distinctly upwards. It is commonly used to symbolize growth, an upward trend, or a positive increase in metrics. */
 _arrow_shape_up_stack = 'arrow_shape_up_stack',
-/** Multiple stacked arrows are depicted, all pointing upward in succession. This symbol often represents growth, increasing trends, or a rising progression. */
+/** The design depicts a prominent arrow pointing strongly upward, constructed from multiple nested lines. It is typically used to signify direction, upward movement, or advancement across levels. */
 _arrow_shape_up_stack_2 = 'arrow_shape_up_stack_2',
-/** An arrow that begins at a single point and splits into two separate lines or directions. This frequently indicates options, choices, or divergence from a main path. */
+/** The icon depicts two arrows diverging from a single point. It is commonly used to represent multiple directions, choices, or a split flow of information. */
 _arrow_split = 'arrow_split',
-/** A single arrow is depicted pointing in the upper left diagonal direction. This symbol commonly represents a 'back' action or navigating to a previous screen. */
+/** The icon depicts a thick arrow pointing diagonally upwards and to the left. This symbol generally serves to guide the user back to a previous screen or a higher level in a system. */
 _arrow_top_left = 'arrow_top_left',
-/** It depicts a directional arrow pointing at a 45-degree angle, moving upward and rightward. This symbol frequently indicates that clicking it will link to new content or open in a separate window. */
+/** The icon depicts a simple, thick arrow pointing diagonally upwards and to the right. It is commonly used in user interfaces to indicate forward movement, progression, or to expand content to a higher level. */
 _arrow_top_right = 'arrow_top_right',
-/** An arrow points up while displayed inside a segmented, circular progress ring. This commonly indicates an upload action, data transmission, or the successful submission of information. */
+/** A clear upward arrow is positioned inside a circular graphic that suggests movement or completion. This symbol typically represents an active upload, data submission, or ongoing synchronization process. */
 _arrow_upload_progress = 'arrow_upload_progress',
-/** A curved arrow points upward, indicating movement out of a boundary line. This typically represents uploading data, posting content, or making something available. */
+/** The design features an upward-pointing arrow enclosed within a circular outline. This symbol commonly indicates that a transfer or upload operation is prepared to start. */
 _arrow_upload_ready = 'arrow_upload_ready',
-/** Depicts a simple arrow pointing straight up. It is commonly used to symbolize upward movement, increases, or progression. */
+/** The icon features a straightforward arrow pointing directly upward. It is widely used to indicate an increase, ascent, or a function to return to the top of a page or list. */
 _arrow_upward = 'arrow_upward',
-/** A stylized line drawing of an arrow pointing straight upwards. It often signifies growth, expansion, or increasing value in user interfaces. */
+/** The icon depicts a simple, bold arrow pointing straight upward. It commonly serves as a symbol for ascent, increase, or upward movement. */
 _arrow_upward_alt = 'arrow_upward_alt',
-/** A directional arrow is depicted making a smooth curve at its terminus. This symbol often indicates that something can be refreshed, reset, or looped back around. */
+/** An arrow pointing up is shown above a series of small dots. This icon is frequently used to represent growth, initialization, or a continuous process in a digital interface. */
 _arrow_warm_up = 'arrow_warm_up',
-/** It depicts an arrow pointing toward a designated box or input field. This typically indicates that information must be entered or provided here to proceed. */
+/** The design features four arrows radiating outward from a central point, with arrows pointing both left and right. This icon commonly symbolizes bidirectional input, comparison, or the ability to move between multiple directions. */
 _arrows_input = 'arrows_input',
-/** Two opposing arrows pointing left and right are enclosed by a circular boundary. It typically signifies reversal, mirroring, or toggling between two opposite options. */
+/** The icon depicts two opposing horizontal arrows centered within a circular frame. It is typically used to symbolize the action of swapping, reversing, or exchanging two elements. */
 _arrows_left_right_circle = 'arrows_left_right_circle',
-/** A small arrow pointing downward is depicted in a chevron shape. It often suggests that there are additional options or detailed information to be viewed below this point. */
+/** This illustration shows an angular arrow where the point directs toward the bottom. It is commonly used to indicate that more content or choices are available below. */
 _arrows_more_down = 'arrows_more_down',
-/** A stylized icon showing an arrow pointing upward. It is commonly used to indicate growth, positive trends, or increasing metrics. */
+/** The design shows a stylized arrow formed by two opposing lines pointing sharply upward. This symbol is commonly used in interfaces to indicate expansion, access to more content, or an increase in value. */
 _arrows_more_up = 'arrows_more_up',
-/** This graphic depicts a process or input mechanism connected to an arrow pointing outwards. It is commonly used to represent results, final actions, or data exiting a system. */
+/** The design features four directional arrows pointing outwards from a central point. This icon commonly signifies expanding content, maximizing a window, or viewing an output in a larger format. */
 _arrows_output = 'arrows_output',
-/** Depicts four arrows radiating outwards from a small central point. This symbol usually indicates an external link or that content will expand away from the current view. */
+/** The design displays two horizontal arrows, one pointing left and one pointing right. This symbol is typically used to represent comparison, reciprocity, or movement between two distinct states. */
 _arrows_outward = 'arrows_outward',
-/** Four opposing arrowheads point north, south, east, and west within a circle. This icon often indicates bidirectional movement or the ability to select from multiple axes of direction. */
+/** A circle contains a vertical double-headed arrow. This symbol is widely used to indicate refresh functionality, synchronization, or the ability to adjust values. */
 _arrows_up_down_circle = 'arrows_up_down_circle',
-/** A mountain landscape featuring a funicular train set against peak and valley scenery. This icon often represents travel, scenic routes, or mountainous destinations. */
+/** The icon displays a stylized mountain peak within a square frame, positioned alongside two parallel vertical lines. It is typically used to denote a specific track, sequence, or progression, often related to curated or creative content. */
 _art_track = 'art_track',
-/** Depicts a stack of documents resembling folded newspapers or structured written material. This symbol typically indicates news articles, educational content, or long-form reading material. */
+/** The icon depicts a square document outline containing three parallel horizontal lines. It is typically used to represent a written article, general document, or piece of content. */
 _article = 'article',
-/** A stick figure standing in front of a piece of paper. This generally represents an individual or person within the context of articles, documents, or information sharing. */
+/** The icon shows a stylized document with lines of text next to a person silhouette. It is typically used to denote an article, news report, or profile featuring a specific individual. */
 _article_person = 'article_person',
-/** A page of paper is depicted with a small tag or bookmark icon attached. This usually indicates a quick link to saved content, allowing easy access to an article later. */
+/** The icon displays a stylized document accompanied by a prominent curved arrow originating near the bottom edge. It is used to signify a quick link or shortcut, providing immediate access to an article or file. */
 _article_shortcut = 'article_shortcut',
-/** Represents a skilled person or professional creator. It is commonly used in contexts related to creative arts, performances, or specialized craftsmanship. */
+/** A person icon is paired visually with a musical note. This symbol is commonly used to represent a music creator or an artist's dedicated profile. */
 _artist = 'artist',
-/** This icon displays interlocking geometric shapes defining proportional dimensions and boundaries. It signifies the required ratio between an object's width and height when scaling or framing media. */
+/** The icon illustrates a rectangular frame with small markers placed in two opposite corners. It is used to indicate or set the proportions and aspect ratio of content. */
 _aspect_ratio = 'aspect_ratio',
-/** Depicts a formal document containing structured bullet points and lines of text. This icon typically represents tasks, required projects, or planned steps that need to be completed. */
+/** The illustration depicts a clipboard holding a structured list of items. This symbol is commonly used to represent an assignment, a checklist, or a formal document requiring attention. */
 _assignment = 'assignment',
-/** It displays a plus sign placed next to or within documents and lists. This commonly indicates the function to add new items, content, or details to an existing structure. */
+/** The icon shows a document or clipboard marked with lines, accompanied by a large plus sign. It is used to indicate the action of adding a new item, document, or entry to a system. */
 _assignment_add = 'assignment_add',
-/** Depicts a document or report structured with various elements overlaid onto a world map. This typically signifies a global scope, international assignment, or widespread educational coverage. */
+/** A document outline is paired with a globe symbol. This icon represents documents that are globally managed, exported, or shared across networks. */
 _assignment_globe = 'assignment_globe',
-/** A graphic featuring an exclamation point within a triangle, often combined with symbols indicating data storage alerts. This generally signals a system error, failure to complete a process, or required immediate user intervention. */
+/** The icon depicts a clipboard secured with a clip, featuring a prominent circular stamp on the document area. This symbol is typically used to indicate a task, assignment, or document that requires review or attention. */
 _assignment_ind = 'assignment_ind',
-/** It depicts a document or assignment sheet paired with an alert symbol. This commonly signifies that a task or item is overdue or past its required deadline. */
+/** The icon depicts a clipboard with a prominent exclamation mark centered on the page. It typically alerts the user to a critical matter, such as a missed deadline or a late assignment. */
 _assignment_late = 'assignment_late',
-/** The curved arrow signifies a path returning to its origin point. It is typically used in educational or workflow interfaces to indicate submitting completed work or handing it back for review. */
+/** Depicted is a clipboard shape containing a clear arrow pointing to the left. This icon typically signifies the action of returning a task or navigating back to a previous state. */
 _assignment_return = 'assignment_return',
-/** A visual representation indicating a completed task or piece of work being brought back to the user. This typically signifies that your grades or instructor feedback are ready for review. */
+/** The icon features a clipboard with a downward-pointing arrow. It typically represents the action of returning or submitting a completed task. */
 _assignment_returned = 'assignment_returned',
-/** A paper with a stylized arrow and a small seal depicts the action of completing or submitting work. This icon is typically used to represent turning in an assignment, finishing a task, or finalizing submission. */
+/** The design features a clipboard with a large checkmark placed upon it. This icon typically signifies that a task, assignment, or document has been successfully completed or turned in. */
 _assignment_turned_in = 'assignment_turned_in',
-/** A wheeled frame with wheels and handles is depicted. This object is typically used by individuals needing support for mobility or stability. */
+/** The illustration depicts a person walking alongside a wheeled mobility aid. This icon represents assistance for individuals needing support to move around, often those who are elderly or have limited mobility. */
 _assist_walker = 'assist_walker',
-/** A cylindrical device sits on a base, representing a voice assistant or smart home hub. This icon indicates advanced connectivity used for controlling household functions through voice command. */
+/** The icon depicts a stylized, rounded electronic device with a prominent central circle. It represents various smart devices, including home assistants and networked sensors. */
 _assistant_device = 'assistant_device',
-/** A set of arrows pointing in various directions, suggesting pathways and movement. It typically indicates navigation assistance or a choice of routes within a location. */
+/** The design shows two opposing arrows situated within a rotated square. It is commonly used in maps and signage to denote a change in direction or an intersection. */
 _assistant_direction = 'assistant_direction',
-/** A stylized pointer or arrow suggests a guided path toward a destination. This is typically used in apps to initiate hands-free guidance or directions from an assistance feature. */
+/** A bold upward-pointing arrow is centered within a surrounding circular frame. This symbol commonly indicates a navigational feature, upward movement, or the availability of guidance assistance. */
 _assistant_navigation = 'assistant_navigation',
-/** A figure appears to be operating a central connecting hub or interface screen. It commonly represents access to connected devices, digital assistance, or integrated smart features. */
+/** Depicted is a rectangular screen shape containing three small circular elements. This icon typically signifies an active digital assistant or a connected smart hub. */
 _assistant_on_hub = 'assistant_on_hub',
-/** Depicts a list of items to be checked alongside associated financial elements. It commonly represents confirmed transactions, successful verifications, and completed payment processes. */
+/** A stylized building graphic is paired with a protective shield featuring a verification checkmark. This icon signifies that a financial or service process is verified, secure, and reliably assured. */
 _assured_workload = 'assured_workload',
-/** This symbol depicts a star-like figure composed of several points radiating from a center. It is often used in writing to mark footnotes, additional information, or placeholders. */
+/** This icon displays a stylized asterisk, appearing as a symmetrical burst of radiating points. It commonly serves as a universal marker for footnotes, placeholders, or mathematical operations. */
 _asterisk = 'asterisk',
-/** A picture of an Automated Teller Machine with a card slot. It typically indicates the availability of cash withdrawals and banking services. */
+/** This symbol consists of three capitalized letters. It is widely recognized as the shorthand for an automated banking machine, indicating where customers can perform financial transactions. */
 _atm = 'atm',
-/** A series of small dots are arranged in a horizontal line. This indicator typically shows current signal strength or connectivity status for cellular service. */
+/** Three solid dots are arranged in a triangular pattern. This configuration often indicates cellular signal status, system calibration, or active sensor detection. */
 _atr = 'atr',
-/** A paperclip is placed next to a stylized envelope icon. This indicates the function of attaching files or documents when sending an electronic message. */
+/** The design features a classic envelope combined with a clip icon. This symbol is used to indicate the function of attaching external documents to a mail message. */
 _attach_email = 'attach_email',
-/** The image depicts a paperclip attached to a sheet of paper or document. This symbol is typically used to indicate that an additional file, attachment, or piece of information is included with the content. */
+/** This icon depicts a recognizable, curved paperclip symbol. It signifies the functionality to attach or link an external document or media file. */
 _attach_file = 'attach_file',
-/** This image depicts a file representation with a plus sign attached to it. It is commonly used to indicate the ability to add or attach documents to a message. */
+/** The icon features a continuous, curved line paired with a distinct plus glyph. This symbol is commonly used to indicate the function for adding or attaching external files or media. */
 _attach_file_add = 'attach_file_add',
-/** A paperclip or file icon is shown with a visible cancellation or strikethrough mark. This signifies that the function to attach documents or files is currently disabled or unavailable in this context. */
+/** The icon depicts a wavy, underlined line that is crossed out by a diagonal slash. This commonly indicates that a feature, such as file attachment, is currently not available. */
 _attach_file_off = 'attach_file_off',
-/** A paperclip connects several common global currency symbols like pounds and rupees. This icon often represents financial attachments, transactions, or handling monetary funds. */
+/** The icon features the distinct dollar sign symbol. It is commonly used to represent monetary value, finance, or various forms of currency. */
 _attach_money = 'attach_money',
-/** A small metallic paperclip is shown connecting two pieces of paper. This typically indicates that additional files or documents are attached to a message or post. */
+/** The icon depicts a simple, stylized outline of a looped clip shape. It indicates that a file, image, or other document has been attached to the communication. */
 _attachment = 'attachment',
-/** A series of connected circles form a patterned network structure. This icon typically represents connections, nodes, or the interconnected nature of information and systems. */
+/** A central node is connected by lines to several orbiting points arranged in a circular pattern. This icon commonly signifies a network structure, a central hub, or various points of attraction radiating from a core source. */
 _attractions = 'attractions',
-/** A symbol representing an external source or citation indicator. It denotes where information originates, helping to provide proper credit and acknowledge authorship for content. */
+/** The icon features a simple silhouette of a person contained within a circular border. It is universally recognized as a symbol for general information or a user profile. */
 _attribution = 'attribution',
 /** The design is a depiction of an omnidirectional microphone element or capsule. It universally signifies recording audio, allowing the user to capture ambient sound or voice input. */
 _audio_capture = 'audio_capture',
-/** Depicts radiating sound waves emanating from a speaker or source. This indicates that an accompanying audio track or verbal explanation is available for better accessibility. */
+/** The icon presents a stylized symbol representing auditory information. It is used to signal that accessibility features, such as audio descriptions, are available for the media. */
 _audio_description = 'audio_description',
-/** A vertical rectangle with a curved corner and a small triangle at the top indicates an audio recording. This suggests that sound content is contained within this file. */
+/** The icon illustrates a standard document shape adorned with a musical note symbol. This design is used to signify a file that contains audio data or musical content. */
 _audio_file = 'audio_file',
-/** A rectangular unit featuring a screen, knobs, and various input/output ports. It represents electronic equipment used for controlling audio and video sources. */
+/** The icon depicts a generic electronic audio receiver characterized by a main rectangular housing and internal elements like a display window and a tuning knob. It is typically used to signify devices involved in receiving or playing audio and video content. */
 _audio_video_receiver = 'audio_video_receiver',
-/** The icon depicts multiple small images arranged in an interlocking grid pattern. It commonly represents a gallery or album view containing various related items. */
+/** The icon depicts a collection of four shapes—a tall vertical rectangle on the left and two adjacent squares stacked on the right—contained within a frame. This arrangement typically symbolizes a mosaic, a collage, or the display of various content formats. */
 _auto_awesome_mosaic = 'auto_awesome_mosaic',
-/** Depicts flowing arrows that suggest movement or transformation from one point to another. This symbol is commonly used in user interfaces to indicate animations, transitions, or a dynamic process. */
+/** The icon depicts three rectangular shapes layered upon each other, suggesting depth or sequence. It is commonly used to represent progression, a workflow, or dynamic movement. */
 _auto_awesome_motion = 'auto_awesome_motion',
-/** An icon depicting a time mechanism leading to disappearance or deletion. This indicates that content, data, or messages will be removed automatically after a certain period of inactivity. */
+/** The design shows a container, resembling a trash bin, paired with a clock face. This symbol indicates that content will be automatically deleted after a preset time period. */
 _auto_delete = 'auto_delete',
-/** Two parallel vertical lines are depicted together. This symbol usually indicates the option to pause a running activity, such as automatic playback or continuous reading. */
+/** The icon features a speech bubble containing the universal pause symbol. This signifies the option to temporarily halt an automated reading or text-to-speech function. */
 _auto_read_pause = 'auto_read_pause',
-/** A sideways triangle pointing right indicates playback or starting an action. It signals that content should begin playing automatically or manually. */
+/** The icon depicts a speech bubble with a play triangle centered inside it. It typically signifies the option to automatically play or view a video file within a chat or communication environment. */
 _auto_read_play = 'auto_read_play',
-/** A stack of books with ribbons tied around them, suggesting multiple stories or sections. This typically indicates a feed of curated content, saved reads, or automatically generated narrative collections. */
+/** Depicting an open book, the design includes a distinct vertical shape that serves as a visual bookmark. This icon generally symbolizes library content or curated story collections. */
 _auto_stories = 'auto_stories',
-/** A stylized open book is visible next to a toggle switch indicating the feature has been disabled. This setting prevents automatic suggestions and content from appearing based on your reading history. */
+/** An open book is shown with a strike-through symbol placed over it. This icon signifies that automatic story features or content feeds are currently disabled. */
 _auto_stories_off = 'auto_stories_off',
-/** A service vehicle is shown with an extended hook, pulling another automobile. This icon typically symbolizes roadside assistance, towing services, or vehicle repair. */
+/** A simple black silhouette of a transport truck is displayed. It is used to communicate the concept of towing or mobile vehicle service. */
 _auto_towing = 'auto_towing',
-/** It shows radiating curved bars, typically representing a wireless connectivity signal strength. This indicates that the connection or transmission is automatically optimized or managed by the system. */
+/** The design illustrates a central horizontal line connecting several upward-extending vertical lines, each topped with a circular node. This icon typically represents network topology, system connectivity, or the distribution of data among multiple points. */
 _auto_transmission = 'auto_transmission',
-/** The icon displays several individual dots connected by thin lines. It indicates functionality related to automatically detecting or highlighting multiple points simultaneously. */
+/** A circle containing a large capital letter A is displayed above a row of horizontal bars of varying lengths. This symbol typically indicates functions related to text formatting, such as selecting a font or adjusting alignment. */
 _autofps_select = 'autofps_select',
-/** A continuous, curved arrow forms a repeating loop shape. It commonly represents cyclical processes or automatic actions that repeat without manual input. */
+/** The icon displays a flowing, curved line with two circular endpoints. This symbol is widely used to represent automated processes or the continuous flow of data. */
 _automation = 'automation',
 /** A face with eyes conveying enthusiasm and wide smiles. It is used to express strong happiness, pleasure, or deep satisfaction with a given situation. */
 _autopause = 'autopause',
