@@ -4637,133 +4637,133 @@ _auto_transmission = 'auto_transmission',
 _autofps_select = 'autofps_select',
 /** The icon displays a flowing, curved line with two circular endpoints. This symbol is widely used to represent automated processes or the continuous flow of data. */
 _automation = 'automation',
-/** A face with eyes conveying enthusiasm and wide smiles. It is used to express strong happiness, pleasure, or deep satisfaction with a given situation. */
+/** The illustration displays a cheerful emoticon enclosed within a circle, accompanied by a looping arrow. This icon commonly symbolizes a continuous, positive cycle or an automated, recurring process. */
 _autopause = 'autopause',
-/** It depicts a visual switch or symbol signaling automated continuation of content. This setting ensures that videos and other media will begin playing immediately without requiring user input. */
+/** It depicts a triangular play button positioned inside a circular, looping arrow. This icon typically indicates that content will begin playing automatically or will loop continuously. */
 _autoplay = 'autoplay',
-/** Depicts a circular, continuous arrow formation suggesting a looping action. This typically indicates that content will automatically refresh or update over time. */
+/** The design features two opposing, curved arrows arranged in a continuous loop. This symbol universally represents a cyclical action, indicating that a process or data stream will automatically renew or refresh itself. */
 _autorenew = 'autorenew',
-/** A circular blue sign featuring directional arrows and stopping prompts. It typically marks a designated roadside spot where drivers are permitted to temporarily pause or pick up passengers. */
+/** The design features a continuous circular arrow surrounding a centered square. This symbol is typically used to indicate that a process is running automatically or that content is being refreshed. */
 _autostop = 'autostop',
-/** It depicts multiple colored cables connected to an input port. This sign commonly indicates the availability of connections for transmitting both video and stereo audio signals. */
+/** It is a simple graphic displaying the alphanumeric code AV1 inside a rectangular frame. This symbol refers to the AV1 video coding format, which is a modern standard known for providing high-efficiency video compression. */
 _av1 = 'av1',
-/** A hand is pointing at a stopwatch with a curved arrow beside it. This symbol commonly indicates the timing or measurement of elapsed time. */
+/** The design features a circular element with a curved segment that appears to be progressing. This icon is typically used to indicate that a process is currently loading or a timer is actively running. */
 _av_timer = 'av_timer',
-/** This symbol depicts combined ports representing both audio and video signals. It typically indicates a connection point used for linking media components or receivers. */
+/** The icon displays the capitalized letters A, V, and C positioned inside a simple rectangular frame. This symbol is commonly used to denote a specific technical setting or system identifier. */
 _avc = 'avc',
-/** A speedometer-like gauge shows a cursor positioned on an adjustable scale. This symbol indicates average pace, speed, or measured rate of progress over time. */
+/** The icon shows a simple clock face with a directional hand. It is commonly used to represent average pace, speed, or the time taken to complete a task. */
 _avg_pace = 'avg_pace',
-/** Depicts a measurement gauge or pointer indicating an average value. This tool helps track mean rates, speeds, or values over a specific period of time. */
+/** The design shows a circular boundary containing a fluctuating wave pattern. This icon is typically used to symbolize continuous monitoring, such as tracking vital signs or calculating an average value over time. */
 _avg_time = 'avg_time',
-/** A smiling pregnant woman holds a baby and points to an avocado. This icon is often used in contexts related to pregnancy, motherhood, or nutritional advice. */
+/** The image combines an avocado and a curved bean side-by-side. This icon is often used in contexts related to pregnancy, baby feeding, or general wellness. */
 _avocado_bean = 'avocado_bean',
-/** A diagram shows a set table with forks and spoons placed on plates. This icon generally represents a dining experience, often related to meals or formal eating settings. */
+/** The icon depicts a fork and a spoon enclosed inside a stylized, eight-pointed star or badge. It is typically used to represent restaurant service, dining options, or a curated meal experience. */
 _award_meal = 'award_meal',
-/** A large, five-pointed star surrounded by a circular wreath design. This symbol often represents excellence, achievement, or top recognition. */
+/** The graphic depicts a five-pointed star centered within a stylized, multi-pointed medallion. It is commonly used to denote excellence, high achievement, or a premium award status. */
 _award_star = 'award_star',
-/** Depicts two opposing arrows connected by a line. It commonly signifies exchange, symmetry, or movement in both directions between points. */
+/** The icon is a stylized, angular symbol composed of two arrows forming a chevron shape. It is commonly used to indicate advancement, direction, or forward movement. */
 _azm = 'azm',
-/** It is a small, solid circle shape. It is commonly used as a marker for list items or bullet points in textual information. */
+/** A capital letter B is centered within a thick circular border. This design is commonly used as a label or indicator, usually signifying a specific category or initial. */
 _b_circle = 'b_circle',
-/** A piece of furniture designed for bathing and dressing infants is shown. This icon indicates a facility equipped for baby care, such as changing services or maternity needs. */
+/** The icon depicts an adult figure standing beside a surface that holds a baby. This symbol is used to indicate the availability of facilities for infant care, such as changing stations or breastfeeding areas. */
 _baby_changing_station = 'baby_changing_station',
-/** The image shows a human hand extended, displaying the knuckles and the back of the palm. It is commonly used to indicate a casual wave, goodbye, or a dismissive hand gesture. */
+/** The icon depicts a stylized, minimalist outline of an open hand gesture. It is typically employed to signal a wave, a stop command, or a general dismissal. */
 _back_hand = 'back_hand',
-/** An arrow pointing left is displayed on a plain background. This icon generally indicates navigation to the previous screen, history item, or open tab. */
+/** The symbol depicts a square outline with two opposing arrows pointing away from the center. It typically indicates the ability to switch between different views, pages, or sections within a digital interface. */
 _back_to_tab = 'back_to_tab',
-/** Depicts a single, large solid circle or dot. This element is typically used in design and interfaces for structural separation, visual markers, or background styling. */
+/** The design features a square tile marked with four dots arranged in a 2x2 pattern. This motif is often used to represent basic game elements, such as dice, dominoes, or scoreboard indicators. */
 _background_dot_large = 'background_dot_large',
-/** A small, solid square point. This icon typically represents a navigation marker or a pagination indicator within user interfaces. */
+/** This design is a square containing a uniformly arranged 3x3 array of small dots. It typically symbolizes various options, settings, or a grid-like data visualization. */
 _background_dot_small = 'background_dot_small',
-/** A small grid pattern composed of dots and lines is shown. It typically represents a tiled background, a structured display area, or an activated grid view. */
+/** It depicts a compact array of small, equally sized squares. It is typically used to indicate that items are displayed in a structured, grid format. */
 _background_grid_small = 'background_grid_small',
-/** Depicts an element that allows a visual backdrop to be exchanged or customized. This feature is typically used to change the overall look and aesthetic background of an interface. */
+/** The icon features a solid silhouette of a head and shoulders. It is commonly used to represent the function of replacing or modifying a background. */
 _background_replace = 'background_replace',
-/** A bright, glowing square with a beam shining from the top. It indicates high illumination levels or optimal ambient lighting conditions. */
+/** The design features a central light source surrounded by radiating segments. It typically represents maximum brightness or high illumination. */
 _backlight_high = 'backlight_high',
-/** A representation of a toggle switch for device illumination control. This indicates that the backlight feature is currently switched off or deactivated. */
+/** A radiating light source is depicted, which is crossed out by a diagonal slash. This icon is used to signify that the high brightness or backlight feature has been turned off. */
 _backlight_high_off = 'backlight_high_off',
-/** Depicts an illuminated area set to a dim or reduced level of brightness. This generally signifies the option to lower light intensity while preserving adequate functionality. */
+/** This minimalist face icon conveys a subdued or neutral expression. It is commonly used to signify a low power or low backlight status. */
 _backlight_low = 'backlight_low',
-/** A rectangular bag designed to be worn on the back by two adjustable straps. This symbol commonly suggests school, travel, carrying belongings, or preparedness for a journey. */
+/** The icon depicts a simple, rounded silhouette of a carrier bag. It is commonly used to represent portability, essential supplies, or a heavy workload. */
 _backpack = 'backpack',
-/** The icon shows a left-pointing arrow in the shape of an eraser key. This indicates the action used to delete or revert the last character typed while editing text. */
+/** The icon depicts a prominent 'X' mark centered within a defined rectangular shape. It commonly serves as a control to delete content or reverse the last action taken. */
 _backspace = 'backspace',
-/** Depicts a clearly delineated grid structure with intersecting rows and columns. This icon typically represents structured data or content, like a spreadsheet or table format. */
+/** This graphic illustrates a simple, rectangular grid outline composed of intersecting lines. It is commonly used to denote structured data, such as a spreadsheet or a backup archive. */
 _backup_table = 'backup_table',
-/** Depicts a circular patch or stylized sticker that can be affixed to clothing or an object. This symbol is commonly used to denote special status, membership, or recognized achievement. */
+/** The icon displays a document card featuring a silhouette of a person and lines representing professional data. It is typically used to symbolize identity, credentials, or a user profile. */
 _badge = 'badge',
-/** Shows a stylized indicator of an energy cell with critically low charge levels. This commonly warns the user that the device needs to be charged immediately for continued use. */
+/** A simple rectangular battery silhouette is depicted. This symbol serves as an urgent warning that the device power level is critically low and requires charging. */
 _badge_critical_battery = 'badge_critical_battery',
-/** A depiction of two racquets and a shuttlecock, the primary equipment for badminton. This icon is used to represent sports activities, athleticism, or recreational physical exercise. */
+/** This icon displays a magnifying glass, a classic symbol for close examination or searching. It is universally used in digital interfaces to signify a search function, allowing users to find specific information or details. */
 _badminton = 'badminton',
-/** A person wearing an apron is seated at a table with a background indicating commercial baking and dining. This icon often signifies establishments related to pastries, baked goods, or casual meals. */
+/** The design features a layered, symmetrical shape. It is used to designate a location that functions as both a bakery and a dining establishment. */
 _bakery_dining = 'bakery_dining',
-/** A set of scales balanced on a central fulcrum with two pans suspended on either side. This universally represents justice, equilibrium, measurement, or weighing opposing factors. */
+/** The icon depicts a traditional balance scale featuring two pans suspended from a central horizontal beam. It commonly symbolizes justice, equilibrium, measurement, or the comparison of values. */
 _balance = 'balance',
-/** A raised outdoor platform attached to a building's exterior. This icon typically indicates architectural features or property listings related to living spaces. */
+/** The icon depicts a stylized arched top resting upon a defined rectangular base. It is commonly used to represent a balcony or terrace, signifying an outdoor area attached to a structure. */
 _balcony = 'balcony',
-/** A folded sheet of paper, resembling a voting or selection form. It typically represents a ballot for choosing options or casting a vote in an election. */
+/** The icon displays a structured sheet containing symbolic elements arranged in two rows. This symbol generally represents a checklist, task list, or a document that requires review. */
 _ballot = 'ballot',
-/** Depicts a graph made up of several vertical rectangular columns of varying heights. It is typically used to visualize data, track statistics, and compare different metrics or trends. */
+/** The design features three vertical bars of varying heights, representing a simple data visualization. It serves as a visual indicator for tracking metrics, comparing categories, or displaying statistical trends. */
 _bar_chart = 'bar_chart',
-/** A chart displaying four vertical columns of unequal height. This typically represents analyzed data, metrics, or statistical comparisons. */
+/** This design shows four distinct vertical columns of unequal height. It is typically employed in applications to visualize data trends or measure key performance indicators. */
 _bar_chart_4_bars = 'bar_chart_4_bars',
-/** A signal indicator composed of vertical bars with an overlaying switch or slash mark. This commonly signifies that a service, connection, or feature is currently turned off or unavailable. */
+/** It depicts a vertical bar chart crossed by a diagonal negation line. This icon is typically used to indicate that a data display, metric, or measurement has been turned off or is currently unavailable. */
 _bar_chart_off = 'bar_chart_off',
-/** A series of vertical black lines indicates a standard product identification barcode. This symbol is used for retail scanning and tracking inventory information. */
+/** The icon depicts a series of parallel vertical bars of varying thickness. This pattern is a barcode used to encode product or transaction information for automated scanning and identification. */
 _barcode = 'barcode',
-/** A device is depicted scanning a set of vertical lines. This typically represents the process of reading product information or inventory data. */
+/** The design depicts a stylized, handheld scanning device. This icon represents the function of capturing information, typically by reading barcodes or inventory codes. */
 _barcode_reader = 'barcode_reader',
-/** A handheld device with a scanning area over stacked lines. It typically represents tracking items or accessing information through codes and identification numbers. */
+/** The icon displays a sequence of parallel vertical lines enclosed by square brackets. This design represents a barcode scanner or the process of reading product data. */
 _barcode_scanner = 'barcode_scanner',
-/** Depicts a single foot print left on the ground. It is often used to signify walking, hiking trails, or travel directions. */
+/** The design is a clear, simple outline of a bare human foot. It commonly signifies walking, hiking, or general travel, often suggesting a connection to nature or outdoor exploration. */
 _barefoot = 'barefoot',
-/** A graphic showing multiple items or data points being processed toward a single outcome. This indicates calculating forecasts or running large-scale analyses across an entire dataset simultaneously. */
+/** The design features a query mark inside a square, with horizontal lines above it, symbolizing a data request or status check. This icon typically signifies that a batch process, prediction, or large-scale calculation is pending, uncertain, or requires review. */
 _batch_prediction = 'batch_prediction',
-/** Depicts a bathing setting with a structure resembling stone or rock surrounding the tub area. This suggests themes of spa life, renovations, or natural indoor wellness features. */
+/** The design shows a contained object with wavy lines above it. It generally represents a device or area that generates warmth, such as an oven, grill, or hot tub. */
 _bath_bedrock = 'bath_bedrock',
-/** A bathtub setup positioned outdoors, suggesting a backyard spa experience. It is commonly used to indicate relaxation, luxurious bathing, or water activities in an open-air setting. */
+/** The icon displays stylized flames rising from a rugged, circular base. It is commonly used to represent grilling, outdoor fire pits, or any general source of heat. */
 _bath_outdoor = 'bath_outdoor',
-/** A designated bathtub area that appears private and separate from other guests. It typically indicates the location of an available private bathroom or spa amenity. */
+/** This illustration features a figure enjoying a soak in a tub, usually indicating warm water or heat. The icon signifies private bathing facilities, such as a hot tub or a sauna. */
 _bath_private = 'bath_private',
-/** A public bath area featuring multiple seats, steam vents, and heating elements. This sign indicates available facilities for bathing or soaking in a communal pool. */
+/** Several figures are shown inside a large enclosure, with steam rising above the surface. This icon typically represents public bathing facilities, hot tubs, or communal warming areas like saunas. */
 _bath_public_large = 'bath_public_large',
-/** A bathtub is shown filled with water and emanating steam. This typically signifies relaxation, bathing, or a comforting soak. */
+/** The icon depicts a figure reclining in a tub, with wavy lines rising above to represent steam or heat. It is typically used to indicate facilities such as hot tubs, saunas, or relaxing soaking baths. */
 _bath_soak = 'bath_soak',
-/** It depicts a stylized silhouette of plumbing fixtures commonly found in a washroom. This symbol is typically used to indicate the location of restroom facilities in public areas. */
+/** The design shows a curved basin at the top, with multiple dots positioned below it to represent dripping water. It is widely used to denote a restroom, washroom, or bathroom facility. */
 _bathroom = 'bathroom',
-/** A porcelain bathtub stands in a room, suggesting relaxation and cleanliness. It is commonly used to depict bathing, self-care, or spa experiences. */
+/** The design depicts a stylized human figure reclining inside a large, rectangular bathtub with a visible faucet. This icon typically symbolizes bathing, relaxation, or spa services. */
 _bathtub = 'bathtub',
-/** A rectangular outline contains a minus bar, indicating very low power levels. This typically signals that the device requires immediate charging or attention. */
+/** The design is a simple, upright battery symbol showing no charge level. It indicates that the device power is critically low and needs immediate recharging. */
 _battery_0_bar = 'battery_0_bar',
-/** A rectangular outline depicts a power source with minimal charge remaining. This signifies that the device battery is almost depleted and requires immediate recharging. */
+/** The design features a standard battery outline with a single bar filled in. This symbol is used to display the current charge status of a device. */
 _battery_1_bar = 'battery_1_bar',
-/** Depicts a rectangular power source container with two segmented bars shown as charged. This visual indicates that the device battery charge is low and requires recharging soon. */
+/** A stylized battery shape is illustrated, containing two bars that represent the current charge level. This symbol is commonly used to alert the user that the device's power is partially depleted. */
 _battery_2_bar = 'battery_2_bar',
-/** The icon displays a rectangular outline representing a rechargeable battery with three segments filled in. It typically signifies that the device has moderate power remaining and may require charging soon. */
+/** The icon depicts a solid, upright battery shape with three illuminated bars. This symbol is commonly used to indicate that a device has a moderate or medium remaining charge. */
 _battery_3_bar = 'battery_3_bar',
-/** Depicts a rectangular battery symbol with four segments filled in. This often signifies that the device has a healthy and moderately charged power level remaining. */
+/** The icon shows a solid, rectangular battery shape with four filled segments. This visual commonly indicates a strong or moderate level of remaining power in a device. */
 _battery_4_bar = 'battery_4_bar',
-/** A rectangular shape with five vertical segments drawn inside it. This typically indicates the remaining power level of a device or gadget. */
+/** The icon depicts a vertical battery shape with five full bars displayed inside. This symbol commonly indicates that a device is fully or nearly charged, signifying a strong power reserve. */
 _battery_5_bar = 'battery_5_bar',
-/** Shows a segmented bar graphic indicating electrical charge capacity. This icon typically signals the current battery power level remaining on an electronic device. */
+/** The icon depicts a solid, rectangular battery shape containing several segmented bars. It is used to indicate the current charge level or remaining power of an electronic device. */
 _battery_6_bar = 'battery_6_bar',
-/** A rectangular shape with internal segments and an accompanying warning symbol. This icon typically indicates that the power source is running low or requires immediate attention for charging. */
+/** A stylized battery is shown, marked with an exclamation point in its center. This icon signifies that the battery requires attention, often due to being critically low or experiencing an error. */
 _battery_alert = 'battery_alert',
-/** A rectangular frame surrounding a segmented energy cell indicates the capacity of a power source. It commonly signals that a mobile device battery has been fully drained or needs immediate charging. */
+/** The icon is a clean, stylized representation of a rectangular battery cell. It serves as a universal indicator for the energy level or power status of a mobile device. */
 _battery_android_0 = 'battery_android_0',
-/** Depicts the classic outline of an internal rechargeable battery source. This indicator commonly represents the current power level or charge status of an electronic device. */
+/** The design is a solid silhouette of a standard rectangular battery. This icon is used to inform users about the device's remaining charge or overall power status. */
 _battery_android_1 = 'battery_android_1',
-/** Depicts a rectangular battery indicator with internal segments and a charging level. This visual usually indicates the current power status of a mobile device. */
+/** The image is a stylized graphic representation of a battery unit. It is commonly used to indicate the current power level or charging status of a mobile device. */
 _battery_android_2 = 'battery_android_2',
-/** The graphic depicts a rectangular mobile battery meter with a partial fill level. This indicator typically signals that the device is connected to power and actively recharging. */
+/** A silhouette of a rectangular battery is displayed. This icon is used to communicate the current power level or charging status of an electronic device. */
 _battery_android_3 = 'battery_android_3',
-/** A stylized representation of an Android-style battery level indicator. It commonly signifies the power status and remaining energy of a mobile device. */
+/** The icon is a graphic representation of a rectangular battery shape. It is typically used within mobile interfaces to represent the energy level or charging status of a device. */
 _battery_android_4 = 'battery_android_4',
-/** A rectangular battery graphic is displayed with a fully charged indicator. It represents the device's power level and general connectivity status. */
+/** A solid, rectangular shape represents a battery cell. This symbol is used to inform users about the mobile device's power status or charging progress. */
 _battery_android_5 = 'battery_android_5',
-/** A vertical rectangular shape with terminals on either end depicts the power source indicator for a modern electronic device. It typically represents the current operational charge status of a phone or portable gadget. */
+/** The icon depicts a simple, rectangular battery shape, characteristic of modern Android interfaces. It is used to visually represent the current power level and charging status of a mobile device. */
 _battery_android_6 = 'battery_android_6',
 /** Depicts a simplified graphic of an electronic battery that is mostly drained. It typically alerts users to critically low power or remaining charge on a portable device. */
 _battery_android_alert = 'battery_android_alert',
