@@ -4765,101 +4765,101 @@ _battery_android_4 = 'battery_android_4',
 _battery_android_5 = 'battery_android_5',
 /** The icon depicts a simple, rectangular battery shape, characteristic of modern Android interfaces. It is used to visually represent the current power level and charging status of a mobile device. */
 _battery_android_6 = 'battery_android_6',
-/** Depicts a simplified graphic of an electronic battery that is mostly drained. It typically alerts users to critically low power or remaining charge on a portable device. */
+/** The icon is a stylized representation of a battery cell. It serves as a warning indicator to inform the user that the device's power level is low and needs attention. */
 _battery_android_alert = 'battery_android_alert',
-/** It displays a rectangular battery indicator containing a bright lightning bolt. This signifies that the electronic device is currently connected and rapidly receiving power. */
+/** The design shows a battery outline paired with a lightning bolt. This icon commonly signifies that the device is currently connected to a charger or receiving power. */
 _battery_android_bolt = 'battery_android_bolt',
-/** A stylized rectangle resembling a battery is depicted, typically containing internal segments that indicate charge capacity. This icon communicates the current power level or charging status of an electronic device. */
+/** The icon depicts a simple, rectangular outline of a battery cell. It is commonly used to visually represent the power status or charge level of an electronic device. */
 _battery_android_frame_1 = 'battery_android_frame_1',
-/** It depicts a rectangular framework surrounding an electrical battery symbol. This commonly indicates the current charge level and power status of an Android-compatible device. */
+/** The icon depicts a stylized rectangle representing a battery cell. It serves as a visual indicator of the device's current power level or charging status. */
 _battery_android_frame_2 = 'battery_android_frame_2',
-/** Depicts a rectangular battery symbol contained within an Android operating system frame. This commonly indicates the current power level or remaining charge status of a portable electronic device. */
+/** The icon depicts a standard, rectangular battery shape designed to represent power storage. It is used to indicate the current power level or charging status of an electronic device. */
 _battery_android_frame_3 = 'battery_android_frame_3',
-/** A rectangular graphic displaying the charge level of an Android-style smartphone battery. It is commonly used to indicate the current battery power or charging status of a device. */
+/** The design depicts a classic, rectangular battery shape. It serves as a universal indicator for the power status of an electronic device. */
 _battery_android_frame_4 = 'battery_android_frame_4',
-/** A stylized depiction of a rectangular battery indicator enclosed within a structural frame. This symbol is commonly used to display the current power level or charging status of an electronic device. */
+/** The icon features a basic battery silhouette. It serves to visually represent the device's energy level. */
 _battery_android_frame_5 = 'battery_android_frame_5',
-/** A framed graphic depicting a phone's internal power source and charge level. This is used to show the battery status of an electronic device or mobile gadget. */
+/** A stylized battery cell, depicted as a solid black rectangle with rounded corners, forms the icon. This symbol is widely used to indicate the power level or charging status of a portable electronic device. */
 _battery_android_frame_6 = 'battery_android_frame_6',
-/** The image depicts a rectangular battery housed in an outlined frame, accompanied by a visible warning sign. This typically alerts users that the device’s power level is critically low and needs charging. */
+/** The icon depicts a rectangular battery outline accompanied by an alert symbol. It is used to signal a warning, typically indicating low power or a critical battery status. */
 _battery_android_frame_alert = 'battery_android_frame_alert',
-/** The icon depicts an Android-style battery outline with a prominent lightning bolt running across it. This graphic usually indicates that the electronic device is actively charging or requires electrical power. */
+/** The design features a rectangular battery shape accompanied by a stylized lightning bolt. This universally indicates that the device is actively plugged in and receiving power. */
 _battery_android_frame_bolt = 'battery_android_frame_bolt',
-/** It depicts a stylized, framed representation of a rectangular battery cell at full capacity. This visual indicator confirms that the device's power supply is charged to its maximum level. */
+/** The icon shows a rectangular battery frame that is entirely filled in. It is widely used to indicate that the device's power source has reached its maximum charge. */
 _battery_android_frame_full = 'battery_android_frame_full',
-/** This graphic depicts a rectangular battery segmented into levels with an added plus symbol indicator. It typically signifies that the device is fully charged, connected to power, or capable of adding more capacity. */
+/** The graphic features a solid battery shape juxtaposed with a large plus sign. This symbol is commonly used to indicate that the battery is actively charging or needs power replenishment. */
 _battery_android_frame_plus = 'battery_android_frame_plus',
-/** Depicts a rechargeable battery symbol contained within a smartphone frame that is marked with a question mark. This icon typically indicates an unknown, indeterminate, or unreadable status concerning the device's power level. */
+/** The icon features a battery outline combined with a large question mark symbol. It is used to communicate that the battery status or charge level is currently unknown or indeterminate. */
 _battery_android_frame_question = 'battery_android_frame_question',
-/** A power cell icon is displayed next to the universal symbol for sharing content. This generally indicates options related to sharing device data, usage metrics, or energy status. */
+/** A battery silhouette is shown connected to an arrow pointing away from its structure. This symbol is typically used to indicate sharing content or exporting data from the current application. */
 _battery_android_frame_share = 'battery_android_frame_share',
-/** A shield symbol overlays a stylized battery charge indicator inside a phone frame. This typically signifies an active safety feature or protective lock safeguarding the device’s power source. */
+/** The icon depicts a battery-like outline combined with a shield symbol. It typically signifies battery protection, a critical power alert, or a security feature related to device power management. */
 _battery_android_frame_shield = 'battery_android_frame_shield',
-/** Depicts a rectangular battery unit with its internal power indicator completely filled up. This typically signifies that the device has a full charge and is ready for use. */
+/** The icon depicts a solid, rectangular silhouette representing a battery. It is used to show that the device's power source is completely charged. */
 _battery_android_full = 'battery_android_full',
-/** A rectangular indicator shows a stylized battery charge level inside a frame. It typically represents the current power capacity and charging status of an electronic device. */
+/** The icon visually combines a battery indicator with a plus sign. It is typically used to represent charging capability or the addition of power to a device. */
 _battery_android_plus = 'battery_android_plus',
-/** A lightning bolt intersects a battery indicator with an accompanying question mark. This typically signals a low-power status and indicates a potential connection or power issue needing attention. */
+/** A rectangular battery outline integrates a prominent question mark symbol. This icon is typically used to indicate an unknown status, a technical problem, or uncertainty regarding the device's power or connectivity. */
 _battery_android_question = 'battery_android_question',
-/** A stylized battery indicator is displayed next to the universal sharing symbol. This typically represents the action of sharing device status, battery level, or system information. */
+/** The design features a battery icon connected to an arrow pointing outward. This typically represents the function of sharing battery information or exporting related power data. */
 _battery_android_share = 'battery_android_share',
-/** A stylized battery is paired with a protective shield symbol. This indicates that the device's security features are active and providing strong, encrypted protection. */
+/** This graphic is a clear depiction of a protective shield. It is typically used to alert the user that security features are active, such as encryption or a locked VPN connection. */
 _battery_android_shield = 'battery_android_shield',
-/** A graphic depiction of a power cell, often filled or emptied with segments. It is used universally to show the current charge level and charging status of electronic devices. */
+/** A rectangular battery symbol is shown in a vertical orientation. This icon is used to communicate a device's current charge level or indicate that it requires charging. */
 _battery_change = 'battery_change',
-/** A rectangular battery container shows a percentage fill level and an electrical bolt. This icon typically signifies that the device is currently recharging its power source. */
+/** A battery outline is shown alongside a lightning bolt graphic. This icon is used to alert the user that the battery is low and currently in the process of charging. */
 _battery_charging_20 = 'battery_charging_20',
-/** A rectangular battery graphic is displayed alongside a lightning bolt indicator. This commonly signifies that the device is plugged in and actively recharging its power level. */
+/** The icon shows a battery graphic accompanied by a lightning bolt. This symbol indicates that the device is actively receiving power and charging its battery. */
 _battery_charging_20_2 = 'battery_charging_20_2',
-/** A rectangular battery shape is shown with a partial charge level and an electrical bolt. This indicates the device is currently receiving power or needs charging soon. */
+/** A battery outline is paired with a charging symbol. This status icon tells the user that the battery is currently being recharged to a level of 30%. */
 _battery_charging_30 = 'battery_charging_30',
-/** A graphic representation of an electrical battery being recharged via a plug icon. This indicator shows the current charge level, typically around 30%, while power is actively flowing into the device. */
+/** The icon depicts a battery indicator paired with a lightning bolt, signifying an active power source. This symbol is widely used in digital interfaces to indicate that the device is currently charging. */
 _battery_charging_30_2 = 'battery_charging_30_2',
-/** Depicts an electrical battery graphic displaying around 50% capacity with visible charging indicators. This generally means a device is actively plugged in and gaining power. */
+/** The design features a battery silhouette visually filled to the halfway mark. This icon signifies that the device is currently charging and has reached a 50% power level. */
 _battery_charging_50 = 'battery_charging_50',
-/** Depicts a vertical, rectangular battery symbol with approximately half of its capacity filled and an electrical bolt connecting to it. This indicates that the power source is actively receiving energy or displays a 50% charged level. */
+/** The illustration features a battery graphic next to a distinct lightning bolt. This icon lets users know that their device is currently plugged in and gaining power. */
 _battery_charging_50_2 = 'battery_charging_50_2',
-/** A battery icon is displayed alongside a plug and charging indicator. This graphic signifies that an electronic device is actively recharging, reaching approximately sixty percent capacity. */
+/** The design features a vertical battery graphic that is partially filled, accompanied by a charging indicator. This icon indicates that the device's battery is actively being recharged and currently holds 60% power. */
 _battery_charging_60 = 'battery_charging_60',
-/** A standard phone-style rectangular battery graphic displays a moderate level of charge, accompanied by lightning bolt symbols. This indicates that the device is currently plugged in and actively replenishing its power source. */
+/** The image depicts a stylized battery outline paired with a lightning bolt symbol. This icon signifies that the device's power source is currently connected to a charger and replenishing its energy. */
 _battery_charging_60_2 = 'battery_charging_60_2',
-/** The image shows a battery icon with electricity flowing into it, filled to an 80% capacity level. This symbol is commonly used to indicate that a device is currently recharging its power source. */
+/** The icon displays a battery symbol accompanied by a charging indicator. It signals that the device is currently replenishing power and has reached an 80% charge level. */
 _battery_charging_80 = 'battery_charging_80',
-/** Depicts a rectangular battery symbol showing a high, partial charge connected to a charging bolt. This indicates that the electronic device is currently plugged in and gaining power. */
+/** The icon depicts a battery shape paired with a lightning bolt symbol. It is used to indicate that the device's battery is actively charging or receiving power. */
 _battery_charging_80_2 = 'battery_charging_80_2',
-/** The image depicts an electric battery symbol showing a high remaining charge and a charging bolt. It commonly indicates that the device power level is nearing a full charge. */
+/** The icon depicts a dark, stylized battery silhouette. It is used to indicate that the device is currently charging and is nearing full power. */
 _battery_charging_90 = 'battery_charging_90',
-/** A vertical rectangular object depicts a full charge level alongside an electrical charging symbol. This indicates that the battery has reached 100% capacity and is fully charged. */
+/** A block shape represents a power source, indicating the device's battery status. This icon signifies that the power supply is completely charged and ready for use. */
 _battery_charging_full = 'battery_charging_full',
-/** A rectangular container displays a solid fill, indicating a full power reserve. The icon confirms that the associated device is charged to maximum capacity and operational. */
+/** The design features a battery outline adjacent to a lightning bolt icon. This symbol communicates that the device is fully charged and ready for use. */
 _battery_charging_full_2 = 'battery_charging_full_2',
-/** A battery icon is shown along with an exclamation point to indicate a power issue. This warns the user that the device's energy source has encountered an error or warning state. */
+/** The icon shows a vertical battery shape overlaid with a large cross mark. This universally signals that the battery is malfunctioning or experiencing a critical power error. */
 _battery_error = 'battery_error',
-/** A rectangular symbol is displayed with a solid fill, indicating maximum power. This signifies that the electronic device has fully charged energy and is ready to use. */
+/** The icon is a solid black silhouette of a battery. It is used to indicate that the device's power supply is at its maximum charge level. */
 _battery_full = 'battery_full',
-/** Depicts a stylized battery indicator with its charge level fully filled. This signal typically informs users that the device has sufficient power available to operate normally. */
+/** The icon depicts a solid black silhouette of a battery block. It commonly indicates that the device has reached maximum power and is fully charged. */
 _battery_full_alt = 'battery_full_alt',
-/** A horizontal rectangular outline is depicted containing segmented power indicators. This symbol universally communicates the current energy level or battery charge status of an electronic device. */
+/** The icon depicts a solid horizontal battery cell. It is used to represent the power status or energy supply of a device. */
 _battery_horiz_000 = 'battery_horiz_000',
-/** The icon depicts a rectangular container filled with internal segments and an indicator line. It is typically used to show the current power level or remaining battery life of electronic devices. */
+/** The icon depicts a rectangular, horizontal battery unit. This symbol is commonly used as a status indicator for electronic devices. */
 _battery_horiz_050 = 'battery_horiz_050',
-/** A rectangular block with a small lightning bolt symbol on the right. This indicates the current power level and suggests that charging is possible or in progress. */
+/** The icon depicts a solid, horizontal silhouette of a battery cell. It is universally used to indicate the remaining power or charge level of an electronic device. */
 _battery_horiz_075 = 'battery_horiz_075',
-/** It depicts a battery symbol that is nearly empty or critically drained. This common indicator signals that the electronic device's power source needs urgent charging attention. */
+/** The icon depicts a simple, solid rectangular battery shape. It is a common symbol used to represent the electrical charge status of a device. */
 _battery_low = 'battery_low',
-/** Depicts a standard battery graphic with an upward-facing plus symbol next to it. This typically signifies that the item is currently being charged or has received added power. */
+/** The icon displays a battery silhouette augmented by a plus symbol. It is commonly used to signify the charging process or the addition of power to a device. */
 _battery_plus = 'battery_plus',
-/** A stylized graphic of a rectangular power cell with an associated status display or gauge next to it. This icon represents detailed information regarding power health, consumption rates, and management options. */
+/** A battery symbol is paired with a gear icon, suggesting a configuration panel. This typically represents options for adjusting power usage or managing battery performance settings. */
 _battery_profile = 'battery_profile',
-/** A rectangular battery outline with an internal plug and a radiating bolt. It is used to indicate the ability to share power wirelessly or via connection. */
+/** A battery symbol is depicted with a clear arrow emerging from its frame. This icon is used to represent the ability to share or transfer power between devices. */
 _battery_share = 'battery_share',
-/** Depicts a graphical representation of a rechargeable battery that is charged to a high capacity. This indicates that the device has adequate power and sufficient resources remaining. */
+/** The icon features a battery silhouette combined with a prominent checkmark. It indicates that the battery level is adequate or that the battery is performing optimally. */
 _battery_status_good = 'battery_status_good',
-/** Depicts a rectangular battery container with an unknown charge level indicated by a question mark. It signals that the device's power status is currently undetermined or unavailable. */
+/** The design features a battery outline paired with a question mark. This icon is used to signify that the current battery charge or status is unknown or unavailable. */
 _battery_unknown = 'battery_unknown',
-/** The icon depicts a standard battery shape with only minimal segments illuminated. This indicator means that the device's power is critically low and needs immediate charging. */
+/** It depicts the outline of a standard battery indicator. This icon warns the user that the device's power level is critically low and requires charging soon. */
 _battery_very_low = 'battery_very_low',
-/** A path leads from sandy ground directly into blue ocean waves. This symbol indicates nearby access to a beach or waterfront area for recreation. */
+/** The design shows a simple, open umbrella supported by a curved handle. It is commonly used to signify access to a beach, indicating seaside or recreational opportunities. */
 _beach_access = 'beach_access',
 /** The icon depicts a tapered, asymmetrical shape. It is typically used to signify a strong projection or an elevated state of functionality. */
 _beam_high = 'beam_high',
@@ -4867,37 +4867,37 @@ _beam_high = 'beam_high',
 _beam_low = 'beam_low',
 /** The icon is a stylized graphical representation of a battery charge level. It shows the power level is in the middle range. */
 _beam_mid = 'beam_mid',
-/** A representation of a made-up bed with a blanket covering it. It typically suggests topics related to sleep, accommodation, or rest. */
+/** The icon features a clean, minimalist outline of a bed. It is commonly used to signify rest, sleep, or lodging options. */
 _bed = 'bed',
-/** A baby resting in a crib or bed is shown within a framed rectangle. This icon typically denotes sleeping areas, childcare, or infant care services. */
+/** The design features a solid black silhouette of a horse mounted on a circular merry-go-round. This icon typically suggests themes of childhood, fun, or classic entertainment. */
 _bedroom_baby = 'bedroom_baby',
-/** This icon depicts a single bed adjacent to a stylized human silhouette representing a child. It commonly suggests accommodation suitable for families, such as hotel rooms with space for both children and parents. */
+/** The icon shows a simple line drawing of a bed within a square frame. This symbol generally represents a sleeping arrangement or an accommodation room. */
 _bedroom_child = 'bedroom_child',
-/** A stylized image depicting a parent with one child in a bedroom setting. This icon is often used in travel or hospitality contexts to indicate accommodation suitable for families. */
+/** The icon depicts the simple shape of a bed. It is commonly used to signify accommodation or a bedroom setting. */
 _bedroom_parent = 'bedroom_parent',
-/** It depicts a crescent moon above an open book, suggesting quiet activity after sundown. This icon generally signifies winding down, rest time, or preparation for sleep. */
+/** A stylized crescent moon is depicted here. This symbol is typically used to denote periods of rest or nighttime functionality. */
 _bedtime = 'bedtime',
-/** Depicts a crescent moon with several small stars scattered around it. This symbol commonly indicates nighttime themes, restful sleep, or content meant for late viewing. */
+/** The icon is a smooth, stylized curve resembling a crescent shape. It is used to denote a period of rest, time off, or winding down. */
 _bedtime_off = 'bedtime_off',
-/** A map pin accompanied by a checkmark is displayed. This indicates that the location has been visited or successfully logged as a point of presence. */
+/** The design features a shield outline with a bold checkmark centered within it. It is widely used to convey that something is verified, safe, or has passed a security check. */
 _beenhere = 'beenhere',
-/** A beer mug next to a plate of food. This pairing often signifies a casual pub experience or the enjoyment of food and drink together. */
+/** The design illustrates a rounded vessel situated beside a solid rectangular shape. It is commonly used to symbolize a pairing of beverages and food, such as a casual meal. */
 _beer_meal = 'beer_meal',
-/** A structured, segmented layout within a rectangle is depicted. This indicates organizing multiple distinct pieces of content or modules into one cohesive view. */
+/** The design is a rectangle divided into two major sections, with a single dot placed inside the left panel. This typically symbolizes split-screen capability or the organization of multiple active applications within a single view. */
 _bento = 'bento',
-/** Depicts several abstract items or containers arranged together in a cohesive structure. This typically symbolizes stored resources, comprehensive data sets, or an expanded collection of functions. */
+/** The design is a stylized outline of a compact storage unit or archive box. It is commonly used to represent a collection of files, stored data, or a complete resource library. */
 _bia = 'bia',
-/** A depiction of a letter standing in an open wooden box. This symbolizes the act of receiving or managing correspondence via physical mail. */
+/** The design features a square boundary containing a dynamic line graph. It is typically used to symbolize data, trends, or performance metrics. */
 _bid_landscape = 'bid_landscape',
-/** A rectangular control element with an indicator suggesting bidding activity is displayed as inactive. This typically means that bidding is currently suspended or unavailable for this item. */
+/** The illustration depicts a square outline crossed by a diagonal slash. This icon is used to indicate that the associated email or messaging service has been turned off or is currently inaccessible. */
 _bid_landscape_disabled = 'bid_landscape_disabled',
-/** Depicts a large, rounded canopy structure commonly associated with circuses or fairs. It often signals entertainment, announcements, or new content available within an application. */
+/** The design features a central point surrounded by concentric, radiating arcs. This symbol is commonly used to indicate the availability and strength of a wireless network connection, such as Wi-Fi or cellular service. */
 _bigtop_updates = 'bigtop_updates',
-/** A structure designed for securing and storing multiple cycles. This signifies an area or station dedicated to bicycle parking. */
+/** The design is a solid, vertical silhouette characterized by a wide, stable foundation and a slender, tapered shaft. It typically represents a prominent landmark, a signal source, or a distinct vertical marker. */
 _bike_dock = 'bike_dock',
-/** A paved area marked specifically for bicycles. This signifies a designated, safe route for cyclists within an urban environment. */
+/** The design shows a figure riding a bicycle. This symbol is typically used to indicate a designated route or path intended for cyclists. */
 _bike_lane = 'bike_lane',
-/** A two-wheeled vehicle with a central body and wheels is depicted. This commonly represents alternative or shared mobility options for urban transit. */
+/** The icon depicts a lightweight, two-wheeled personal mobility device. It commonly symbolizes accessible transportation or a means of movement for individuals requiring mobility assistance. */
 _bike_scooter = 'bike_scooter',
 /** Depicts a double spiral structure commonly used to represent genetic material. This symbol indicates concepts related to life sciences, medicine, and advanced biological research. */
 _biotech = 'biotech',
