@@ -4899,133 +4899,133 @@ _bike_dock = 'bike_dock',
 _bike_lane = 'bike_lane',
 /** The icon depicts a lightweight, two-wheeled personal mobility device. It commonly symbolizes accessible transportation or a means of movement for individuals requiring mobility assistance. */
 _bike_scooter = 'bike_scooter',
-/** Depicts a double spiral structure commonly used to represent genetic material. This symbol indicates concepts related to life sciences, medicine, and advanced biological research. */
+/** The image displays a detailed, classic rendering of a microscope. It serves as a common visual shorthand for biological research, science, and biotechnology. */
 _biotech = 'biotech',
-/** A soft textile material is shown spread out, often folded or draped. This commonly represents warmth, coziness, comfort, or rest. */
+/** The icon shows a neatly rolled-up blanket or textile object. It is commonly used to represent comfort, coziness, or warmth. */
 _blanket = 'blanket',
-/** Depicts an electric counter-top appliance consisting of a motor base and detachable blending pitcher. It is used for blending ingredients, such as making smoothies or purees. */
+/** The icon shows a piece of kitchen equipment designed for mixing ingredients. It represents general kitchen utility and food preparation tasks. */
 _blender = 'blender',
-/** A person equipped with a white cane navigates through an area. This symbol denotes accessibility features for individuals who are visually impaired or blind. */
+/** The design features a stylized figure moving forward, assisted by a long stick or cane. It is typically used to denote accessibility features, senior mobility, or the need for walking assistance. */
 _blind = 'blind',
-/** It depicts several stacked, horizontal lines or slats. This is commonly used to indicate a filter, restricted view, or the availability of advanced settings. */
+/** The design features a vertical rectangle containing multiple stacked horizontal lines. It is commonly used to represent window blinds or adjustable window coverings. */
 _blinds = 'blinds',
-/** It depicts horizontal slats covering a window opening. This design typically represents themes of privacy, filtration, or controlled viewing access. */
+/** The icon depicts a rectangular object resembling a set of horizontal blinds or shutters. It is commonly used to symbolize privacy, light control, or a container for household supplies. */
 _blinds_2 = 'blinds_2',
-/** Shows two sets of closed horizontal blinds covering a window or opening. This symbol typically represents privacy, restricted access, or that an area is currently unavailable. */
+/** The image shows a rectangular window covered by stacked horizontal slats. This icon is typically used to indicate that a window is closed or that privacy screening is active. */
 _blinds_2_closed = 'blinds_2_closed',
-/** The image depicts closed window blinds covering a window pane. This usually signifies privacy, restricted access to content, or a section that is hidden from view. */
+/** The design shows a stack of horizontal lines contained within a rectangular frame. This icon is typically used to indicate a closed state, suggesting that a view is obscured or temporarily unavailable. */
 _blinds_closed = 'blinds_closed',
-/** It depicts a solid shape composed of multiple joined squares or rectangles. This symbol is commonly used to indicate that an option, feature, or action has been disabled or restricted. */
+/** The design shows a circle intersected by a single diagonal line. This symbol is universally used to indicate prohibition, denial, or that an action is forbidden. */
 _block = 'block',
-/** A cuff wrapped around an arm with gauges and tubing visible. This symbolizes the monitoring of circulatory health or blood pressure readings, often used in medical apps. */
+/** The icon displays a combination of a line graph and a circular reading indicator. This symbol is commonly used to denote the monitoring and measurement of physiological health data. */
 _blood_pressure = 'blood_pressure',
-/** The image depicts a stylized drop of blood accompanied by classification letters. This symbol is commonly used to indicate human blood typing and compatibility groups, such as A, B, O, and AB. */
+/** The design is a simple teardrop shape containing a plus and a minus sign. It is commonly used to symbolize blood type, indicating whether the sample is positive or negative. */
 _bloodtype = 'bloodtype',
-/** The symbol shows three curved arcs intersecting over a circle. It signifies the presence or status of short-range wireless connectivity between electronic devices. */
+/** The image displays a recognizable logo made of two curved and angled segments. It is used to indicate that wireless devices are connected using a short-range radio frequency. */
 _bluetooth = 'bluetooth',
-/** Depicts the standard Bluetooth logo surrounding linked elements. This indicates that a peripheral device is currently connected and operational over wireless Bluetooth technology. */
+/** The icon displays the standardized, geometric Bluetooth symbol. This means a wireless link is established, confirming successful connection to another device. */
 _bluetooth_connected = 'bluetooth_connected',
-/** The standard symbol for wireless connection is shown crossed out. This indicates that Bluetooth functionality is currently disabled on the device. */
+/** The design depicts the Bluetooth symbol with a diagonal line crossing through it. This icon is used to indicate that the Bluetooth functionality is currently disabled or turned off. */
 _bluetooth_disabled = 'bluetooth_disabled',
-/** A stylized automobile is shown alongside a wireless signal icon. This suggests connectivity options for features within or related to a vehicle, such as hands-free calling. */
+/** The design shows a side profile of a vehicle alongside the recognizable Bluetooth signal icon. This icon indicates that the car supports wireless connectivity, often used for phone calls or music playback. */
 _bluetooth_drive = 'bluetooth_drive',
-/** The recognizable Bluetooth symbol appears with radiating waves suggesting an ongoing scan. This indicates that the device is actively searching for nearby compatible devices to connect to. */
+/** The design features the universally recognized symbol for Bluetooth connectivity. It indicates the device's current status regarding nearby wireless devices. */
 _bluetooth_searching = 'bluetooth_searching',
-/** This depicts a circle with an intentionally blurred or faded texture. It is often used to represent content that is inaccessible, placeholder data, or information being deliberately hidden. */
+/** This design features a large, circular shape filled with a symmetrical pattern of small dots. It commonly serves as an indicator for when data is unavailable or when a signal has been paused. */
 _blur_circular = 'blur_circular',
-/** A series of dots connected by flowing lines suggests a gradual blurring effect across space. This symbol commonly indicates data interpolation, signal strength visualization, or smooth transitions in diagrams. */
+/** The design depicts a structured matrix composed of rows and columns of small dots. It commonly symbolizes data arrays or functions related to linear processing and visual blurring. */
 _blur_linear = 'blur_linear',
-/** It shows an area with intentionally reduced sharpness and visible focus loss. This effect signals that content is obscured, often used to protect sensitive data or guide attention in a user interface. */
+/** The design features a short horizontal dash followed by a distinct circular outline. It is typically used to indicate a moderate level of atmospheric blur or haze. */
 _blur_medium = 'blur_medium',
-/** This depicts a toggle switch meant to control content clarity or visibility settings. When enabled, it removes any blur applied to data, allowing users to see the complete image or information. */
+/** A diagonal line crosses over a scattered arrangement of small dots. This symbol typically indicates that a specific visual effect has been disabled or turned off. */
 _blur_off = 'blur_off',
-/** This icon depicts a toggle switch activated to turn on blur functionality. It is typically used to obscure sensitive information, enhancing user privacy within an application. */
+/** The icon depicts a cluster of black dots of varying sizes arranged in a scattered pattern. It is commonly used to signify signal noise, data instability, or when a visual element is intentionally blurred. */
 _blur_on = 'blur_on',
-/** It depicts a section of indistinct visual blurring. This effect is commonly used in user interfaces to mask sensitive or private information. */
+/** The illustration depicts a stylized directional stroke transitioning into a smooth, rounded loop. This icon typically signifies a subtle transition, a gentle flow, or a controlled blurring effect within a design. */
 _blur_short = 'blur_short',
-/** A stylized depiction of a vessel with integrated transportation elements. This suggests ferry service or a route linking water and land transit systems. */
+/** A bus and a boat are illustrated together in this icon. This symbol commonly signifies multimodal transportation, representing travel that involves different modes like water and land. */
 _boat_bus = 'boat_bus',
-/** The image depicts a boat positioned next to railway tracks on land. This symbolizes multimodal transportation or routes connecting water travel with train service. */
+/** The icon depicts a stylized boat positioned next to a train or railway vehicle. It is commonly used to represent multimodal transportation, indicating routes or services that combine water and land travel. */
 _boat_railway = 'boat_railway',
-/** A silhouette of a human body with shaded areas indicating various fat deposits. This icon is used to visually represent body composition or weight tracking in health contexts. */
+/** Depicting a simple, stylized arrow pointing strongly to the right, the icon visually suggests forward momentum. It is commonly used in interfaces to denote flow, continuation, or moving ahead in a process. */
 _body_fat = 'body_fat',
-/** It depicts a simplified silhouette of the human upper body with internal physiological markings. This symbol is commonly used in contexts related to anatomy, health monitoring, or biological systems. */
+/** The image displays a silhouette of a person walking contained within a surrounding circle. It is commonly used to indicate that a place or service offers accessibility for people with disabilities. */
 _body_system = 'body_system',
-/** It depicts a sharp, zigzagging path suggesting intense electricity. It commonly signifies power, high energy levels, charging status, or an immediate burst of speed. */
+/** It is a stylized depiction of a sharp, jagged lightning bolt. This symbol commonly represents electricity, power, or the process of charging a battery. */
 _bolt = 'bolt',
-/** A jagged lightning bolt is shown with arrows pointing in both directions. This often indicates rapid energy transfer or maximum capacity. */
+/** A prominent lightning bolt is displayed in the icon. It commonly signifies the process of charging or the rapid input of energy into a device. */
 _bolt_boost = 'bolt_boost',
-/** A round explosive device is shown with a lit fuse extending from its surface. This symbol commonly denotes danger, immediate threat, or an explosive element. */
+/** The design features an outline of an explosive device accompanied by radiating lines suggesting a blast. It functions as a clear warning icon, typically symbolizing danger, crisis, or sudden volatility. */
 _bomb = 'bomb',
-/** A rectangular object bound with multiple sheets of paper. It commonly represents knowledge, learning, reading material, or academic content. */
+/** The icon depicts a stylized closed book, featuring a folded tab or ribbon at the top edge. It is commonly used to represent literature, knowledge, or the act of saving an item to a collection. */
 _book = 'book',
-/** Depicts several closed books stacked one upon the other, suggesting a library or collection. This symbol commonly indicates source material, archives of knowledge, or stored content. */
+/** The icon displays a simple outline of an open book. It is typically used in applications to represent reading content, saved documents, or a collection of literature. */
 _book_2 = 'book_2',
-/** Three bound books are depicted standing together side-by-side. This commonly represents a library, academic resources, or comprehensive knowledge. */
+/** The icon is a simple outline of a book. It is commonly used to represent reading materials, library collections, or assigned documents. */
 _book_3 = 'book_3',
-/** A stack of four bound books is depicted in an upright vertical arrangement. This symbolizes knowledge, academic resources, or a collection of published materials. */
+/** This symbol shows a stylized, closed book. It is commonly employed to indicate functions related to reading, accessing a library, or managing bookmarks. */
 _book_4 = 'book_4',
-/** The icon depicts an elevated stack of several books, suggesting a varied library or academic resource set. This symbol typically represents knowledge, learning materials, reading collections, or published works. */
+/** The icon features a stylized stack of books, represented by layered rectangular shapes. It is typically used to symbolize literature, knowledge, or a collection of documents. */
 _book_5 = 'book_5',
-/** Depicts a set of several books placed together. This icon typically represents learning resources, knowledge bases, or educational material. */
+/** The icon depicts a stylized document outline featuring a prominent capital letter A centered on its cover. It is commonly used to represent written content, files, or documentation. */
 _book_6 = 'book_6',
-/** An opened book features a decorative ribbon sticking out from its pages. This symbol commonly represents literature, education, or saved reading material. */
+/** The design shows an open book from which a ribbon or bookmark is extending. It is widely used to symbolize reading material, saving a citation, or bookmarking a page. */
 _book_ribbon = 'book_ribbon',
-/** This icon depicts a stylized ribbon or tab, often with a folded corner. It is commonly used to save content or mark a specific spot for viewing later. */
+/** The icon depicts a stylized, folded ribbon shape. This symbol is used to mark specific information or web pages for easy access and reference. */
 _bookmark = 'bookmark',
-/** A stylized ribbon symbol with a plus sign attached to its side. This button allows users to save, mark, or add an item to their collection for future reference. */
+/** A bookmark outline is shown next to a plus symbol. This icon signifies the action of adding a new item to a collection or digital library. */
 _bookmark_add = 'bookmark_add',
-/** Depicts a stylized bookmark ribbon next to a small plus or checkmark symbol. This commonly indicates that an item has been successfully saved, marked for later review, or added to your collection. */
+/** The icon shows a bookmark outline containing a checkmark. This symbol indicates that an item has been successfully added or saved to a collection. */
 _bookmark_added = 'bookmark_added',
-/** Depicts a structured piece of travel luggage or a bag. It typically indicates information related to baggage handling, claim status, or personal belongings during travel. */
+/** The icon depicts a stylized piece of luggage centered within a tag-like shape. It is commonly used to bookmark or save important information concerning travel and baggage. */
 _bookmark_bag = 'bookmark_bag',
-/** A ribbon marker is shown with a checkmark beside it. This suggests that content has been successfully saved or marked as completed for later reference. */
+/** The image depicts a ribbon shape, resembling a bookmark, containing a checkmark. This icon typically indicates that an item has been successfully saved and confirmed, signifying completion or selection. */
 _bookmark_check = 'bookmark_check',
-/** Depicts a flag attached to the end of a stylized bookmark ribbon. It is used to save or mark content for easy retrieval and reference later on. */
+/** The icon is a stylized pennant or flag shape. It is used to signify the ability to save or mark a page, allowing users to easily return to that content later. */
 _bookmark_flag = 'bookmark_flag',
-/** A stylized ribbon marker is placed on top of a heart shape. This generally indicates saving an item or flagging content that holds sentimental value. */
+/** The icon displays a heart centered within a flowing banner shape. It generally signifies a cherished item or a saved entry that holds emotional significance. */
 _bookmark_heart = 'bookmark_heart',
-/** Depicts a structured list or folder containing several pinned markers. It indicates the ability to save, organize, and access previously marked links or favorite materials. */
+/** The icon features a file folder symbol positioned next to an editing stylus. It is used to signify the ability to organize and modify important content. */
 _bookmark_manager = 'bookmark_manager',
-/** A folded ribbon shape with a notch is positioned next to a small cross mark. It generally indicates the option to remove a previously saved item or unmark content. */
+/** The icon depicts a bookmark ribbon crossed out by a line. It is used to indicate the removal or deletion of a previously saved or pinned item. */
 _bookmark_remove = 'bookmark_remove',
-/** A stack of rectangular cards, each marked with an open ribbon tab. This indicates a collection or library of saved favorites and bookmarks. */
+/** The icon depicts three stacked, downward-pointing chevron shapes, resembling a stylized stack. It typically signifies a collection of saved content, such as bookmarks or reading lists. */
 _bookmark_stacks = 'bookmark_stacks',
-/** This symbol depicts a five-pointed star attached to a bookmark ribbon. It is commonly used to save favorites or mark items of high importance and quality. */
+/** The design shows a stylized ribbon or tag shape that contains a central five-pointed star. It typically functions as an indicator for a highly rated item, an award, or a saved favorite. */
 _bookmark_star = 'bookmark_star',
-/** A stylized ribbon strip is depicted, resembling a page marker. This icon is used to save or mark content so you can easily return to it later. */
+/** The icon depicts a folded ribbon, similar to a traditional page marker. It is used to save specific information, like articles or pages, so you can find it easily later. */
 _bookmarks = 'bookmarks',
-/** Depicts books, a film reel or camera, and musical notes clustered together. This symbol commonly represents diverse media content or a comprehensive entertainment library. */
+/** The icon shows a file folder next to a playback arrow. It represents a repository of digital content that can be played back, such as video, audio, or e-books. */
 _books_movies_and_music = 'books_movies_and_music',
-/** It depicts a small, organized grid made up of squares with distinct borders surrounding each section. This feature is used to apply uniform boundaries or outlines across all selected elements in a layout or table. */
+/** The icon depicts a large square divided equally into nine smaller, distinct squares. It is typically used to symbolize a grid layout, a tiled interface, or a multi-panel structure in software. */
 _border_all = 'border_all',
-/** It depicts a single, continuous horizontal line placed along the base of a section. This is commonly used to create visual boundaries or separate distinct blocks of content on a page. */
+/** A pattern of dots is shown, beneath which a single, solid horizontal line runs across the width. This symbol generally signifies a defined bottom border or data limit. */
 _border_bottom = 'border_bottom',
-/** Depicts a box with an "X" drawn across it. This symbol typically means clearing, resetting, or removing existing borders and values from a field. */
+/** The icon consists of nine solid black dots arranged in a precise 3x3 square grid. It typically represents structured data, a foundational pattern, or a defined set of points. */
 _border_clear = 'border_clear',
-/** A square outline with a visible dial or swatch set within its corners. Use this tool when selecting or adjusting the aesthetic color of borders and frames. */
+/** A sharp writing implement, resembling a pencil, is shown positioned above a horizontal marker. This symbol generally indicates tools for drawing, highlighting, or formatting. */
 _border_color = 'border_color',
-/** It depicts a single straight line drawn across the width of an area. It is commonly used to visually separate distinct sections of content or information on a page. */
+/** The design consists of a matrix of small dots crossed by a prominent horizontal line. It typically functions as a visual separator, indicating a division between sections of data or content. */
 _border_horizontal = 'border_horizontal',
-/** Depicts a short, segmented horizontal line. It is commonly used to visually separate distinct sections of content without fully dividing the information. */
+/** The icon shows a central cross formed by a vertical and horizontal line, set against a backdrop of surrounding dots. It is used to represent precise alignment, centering, or the inner boundary of a section. */
 _border_inner = 'border_inner',
-/** A straight vertical line is depicted along the left side of a content area. It is commonly used to visually segment content or indicate structure within a design layout. */
+/** The graphic consists of a prominent vertical line followed by a rectangular arrangement of dots. It typically signifies a left margin, a structural border, or a distinct separation line. */
 _border_left = 'border_left',
-/** A rectangular outline is depicted with no fill. This element is commonly used in user interfaces to frame content or indicate an editable area. */
+/** The icon depicts a square frame containing five dots, with one central dot surrounded by four others. This symbol typically signifies multiple points of sensor detection, connectivity, or input status within a device. */
 _border_outer = 'border_outer',
-/** Depicts a solid vertical line segment placed along the right edge of an area. It is commonly used to visually separate distinct sections or columns of content in a layout. */
+/** It shows a sequence of dots aligned in a pattern, suggesting a line. This element is often employed to visually separate content or indicate a right-hand boundary in a design. */
 _border_right = 'border_right',
-/** It depicts multiple variations of outlines around a rectangular shape. This controls how boundaries appear for various elements in a design or interface. */
+/** The icon depicts a square outline accompanied by a cluster of dots in the corner. It is used to specify that a border or frame should utilize a dotted style. */
 _border_style = 'border_style',
-/** A solid horizontal line is drawn across the top of an area. This element typically serves as a visual divider, separating distinct sections of content on a page. */
+/** A prominent thick line spans the top of the image, sitting above a field of regularly spaced dots arranged in rows and columns. This glyph is typically used to denote a top border, a specified limit, or the structure of an organized data array. */
 _border_top = 'border_top',
-/** It depicts a single straight line drawn vertically from top to bottom. This symbol is commonly used to visually separate content, such as organizing columns or distinct sections of information. */
+/** There is a central vertical line flanked by rows of dots on both sides. This symbol is typically used as a visual divider to separate content or denote a clear boundary. */
 _border_vertical = 'border_vertical',
-/** Depicts an interlocking series of hexagonal structures that form a complete, stable container. It commonly symbolizes automatic worker tasks, distributed services, or reliable maintenance processes within a system architecture. */
+/** The icon features a geometric hexagon shape defined by a bold outline. It is typically used to represent a central node, a distributed network, or a complex structural system. */
 _borg = 'borg',
-/** A solid horizontal bar located across the bottom of a digital screen, displaying multiple small app icons. It functions as a primary navigation element for quickly accessing core installed applications. */
+/** The design depicts a square frame with a horizontal line near the bottom, featuring a central circular marker. It typically represents a persistent navigation or application bar found on a device interface, such as a Chromebook. */
 _bottom_app_bar = 'bottom_app_bar',
-/** Depicts a rectangular object that has been partially pulled out from underneath its container. This commonly indicates expandable content, hidden settings, or additional options available to view. */
+/** The icon shows a rectangular frame with an internal horizontal line near the bottom edge. It is commonly used to represent a drawer, a collapsible panel, or a menu element that slides out from the bottom. */
 _bottom_drawer = 'bottom_drawer',
 /** A horizontal row of several distinct icons is positioned along the base of a container. This element typically provides primary, persistent navigation links for moving between core sections of an application. */
 _bottom_navigation = 'bottom_navigation',
