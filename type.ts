@@ -5027,135 +5027,135 @@ _borg = 'borg',
 _bottom_app_bar = 'bottom_app_bar',
 /** The icon shows a rectangular frame with an internal horizontal line near the bottom edge. It is commonly used to represent a drawer, a collapsible panel, or a menu element that slides out from the bottom. */
 _bottom_drawer = 'bottom_drawer',
-/** A horizontal row of several distinct icons is positioned along the base of a container. This element typically provides primary, persistent navigation links for moving between core sections of an application. */
+/** The icon depicts a simple, horizontal bar shape. It signifies the main navigation area, allowing users to quickly access various sections of an application or website. */
 _bottom_navigation = 'bottom_navigation',
-/** A hand is shown pressing a closing "X" button in the corner of a rectangular area. This typically indicates that a panel, window, or modal view can be dismissed or hidden. */
+/** The design features a stylized mailbox or envelope with a downward triangle. It is commonly used to represent email features or general messaging functions. */
 _bottom_panel_close = 'bottom_panel_close',
-/** The symbol displays a horizontal bar at the bottom of a screen, indicating several quick access points or settings. This signifies that a control panel or expanded contextual menu is currently visible to the user. */
+/** It shows a graphic symbolizing a system interface. This icon is used to show that the bottom menu bar or control tray is open and accessible. */
 _bottom_panel_open = 'bottom_panel_open',
-/** It depicts three small, horizontal dots grouped together in the bottom right corner. This generally signals that more options or advanced actions are available when clicked. */
+/** Depicting a horizontal baseline from which an arrow descends, this icon visually suggests a selection from a lower area. It is commonly used to indicate the availability of a context menu or a secondary action. */
 _bottom_right_click = 'bottom_right_click',
-/** Depicts several nested rectangular panels rising from the base area. This commonly represents supplemental content or options that slide up over existing views for quick access. */
+/** The icon depicts a square outline that is divided horizontally into two equal rectangles. It typically represents a dynamic panel or menu that appears over the main content of the screen. */
 _bottom_sheets = 'bottom_sheets',
-/** A simple rectangular container or cube is shown. This commonly signifies a bundle, collection, or contained unit of data or assets. */
+/** The icon illustrates a simple, closed shipping container or box. It is typically used to represent packages, storage, or encapsulated assets. */
 _box = 'box',
-/** The icon shows a square box containing an addition symbol. This typically indicates the option to add new items, expand content, or start a fresh entry. */
+/** The design features a square box accompanied by a plus sign. This symbol is commonly used to indicate the action of adding new items, such as adding products to a cart or files to a collection. */
 _box_add = 'box_add',
-/** It displays a box with a small pen or pencil inside it. This indicates that the content within the area is editable and can be modified by the user. */
+/** The design features a box outline paired with a wrench icon. This icon is commonly used to indicate that an item or file is editable or configurable. */
 _box_edit = 'box_edit',
-/** It depicts a stylized figure of a young boy. This icon commonly indicates facilities designed for males, such as a restroom or changing area. */
+/** This icon shows a simple, full-body silhouette of a man. It commonly functions as a gender identifier, such as designating male restrooms or specific services. */
 _boy = 'boy',
-/** Depicts elements radiating outward from a central point or object. It represents the increased visibility, recognition, and widespread knowledge of a brand or concept. */
+/** A megaphone shape is shown with lines indicating sound waves. It typically represents volume control or the presence of audio communication. */
 _brand_awareness = 'brand_awareness',
-/** A grouping of connected logos or abstract shapes represents interconnected components. This symbol is used to signify various products or entities that belong together within a single brand ecosystem. */
+/** The icon depicts several different forms of a single letter, grouped together for comparison. It signifies the complete range of characters available in a single typographic or brand family. */
 _brand_family = 'brand_family',
-/** Depicts a faint, semi-transparent pattern placed over an area of content. This mark is commonly used to protect intellectual property or indicate usage rights. */
+/** The design features a thick square outline surrounding a solid inner square. It is typically used to symbolize a watermark, a logo placement area, or general branding element. */
 _branding_watermark = 'branding_watermark',
-/** It depicts a dining table ready with assorted breakfast-style food items. This symbol is typically used to indicate a location or service for meals, such as brunch or breakfast. */
+/** A simple outline of a slice of toast is depicted. It is commonly used to represent food, dining, or breakfast options. */
 _breakfast_dining = 'breakfast_dining',
-/** A stylized paper element with an upward-pointing arrow indicates a significant update or breaking news alert. This commonly signals fresh, important information that requires immediate attention. */
+/** The icon shows a stylized rectangular document containing structured horizontal lines. It is used to highlight significant updates or breaking news content. */
 _breaking_news = 'breaking_news',
-/** A stylized megaphone is displayed alongside a red banner strip. This typically alerts users to urgent, time-sensitive, or newly released information. */
+/** A square frame holds a short list of horizontal lines alongside a prominent exclamation mark. This icon typically signifies an important alert, a critical status, or a significant news update. */
 _breaking_news_alt_1 = 'breaking_news_alt_1',
-/** Depicts an adult nursing a baby while breastfeeding. It commonly indicates resources, rooms, or amenities available for lactating parents and infants. */
+/** The icon features a simple, solid black silhouette of a person. It serves as a universal symbol for an individual or user profile. */
 _breastfeeding = 'breastfeeding',
-/** Depicts a square, rectangular block typically used for construction. It often symbolizes foundation, structure, or masonry materials. */
+/** The design shows a simple, rectangular piece of luggage with a handle. It is commonly used to represent bags, personal carry-ons, or travel luggage. */
 _brick = 'brick',
-/** A briefcase is paired with various eating utensils like forks and spoons. This represents meal service options or catering provided within a professional or work setting. */
+/** The illustration depicts a briefcase paired with a fork and spoon. It commonly signifies a complete meal package, portable lunch service, or catered dining option. */
 _briefcase_meal = 'briefcase_meal',
-/** A circle containing three curved lines radiating outward from a central point. It typically symbolizes settings for illumination or adjusting the visual contrast and brightness levels. */
+/** The design is a simple, thick circle rendered as a continuous outline. It typically functions as a visual indicator or control element for adjusting light intensity or contrast in a display. */
 _brightness_1 = 'brightness_1',
-/** Depicts a lighted bulb with energy rays emanating from it. It indicates illumination levels and is often used for adjusting display brightness or showing visibility settings. */
+/** The design is a simple outline of a crescent moon. It is commonly used to symbolize nighttime, sleep mode, or a transition to a dim setting. */
 _brightness_2 = 'brightness_2',
-/** Depicts three vertical lines of increasing height or intensity. This symbol typically represents varying levels, such as signal strength, volume, or brightness settings. */
+/** The design shows a simple, curved crescent moon. It is commonly used in interfaces to signify night mode or a dimming setting. */
 _brightness_3 = 'brightness_3',
-/** A circle composed of four segmented quadrants arranged around a central point. This symbol typically indicates the ability to adjust light levels or image contrast. */
+/** The icon depicts a stylized star outline surrounding a crescent moon shape. This symbol is typically used to control or indicate the current brightness or contrast level of a display. */
 _brightness_4 = 'brightness_4',
-/** The icon depicts a central circle from which several radiating lines extend outward. It commonly represents light intensity, brightness levels, or visibility settings. */
+/** The icon features a central circle enclosed by multiple stylized, pointed segments, resembling a gear or sunburst. It is commonly used to represent adjustable settings, such as the intensity or brightness level of a device. */
 _brightness_5 = 'brightness_5',
-/** The icon depicts multiple concentric, radiating curved lines emanating from a central point. This symbol commonly indicates brightness settings, illumination levels, or signal intensity. */
+/** The design is a stylized, multi-pointed badge containing a curved internal shape. It typically indicates a specific level or setting related to light intensity or illumination. */
 _brightness_6 = 'brightness_6',
-/** A circle with emanating lines representing radiant energy. This symbol indicates or allows for adjustment of light intensity, visibility, or focus level. */
+/** The icon illustrates a stylized sunburst shape encompassing a solid central circle. It generally signifies light intensity, brightness levels, or related solar and focus functions. */
 _brightness_7 = 'brightness_7',
-/** A glowing circle surrounds an exclamation mark. This typically indicates a warning related to brightness levels or lighting conditions. */
+/** The icon depicts a prominent exclamation mark contained within a multi-pointed, stylized badge shape. It is used to alert users to important notifications or changes, such as a warning regarding brightness levels. */
 _brightness_alert = 'brightness_alert',
-/** A stylized sun symbol is placed within a circular adjustment dial. This indicates that the device will automatically adjust brightness to match surrounding ambient light. */
+/** The icon depicts a stylized, multi-pointed badge containing a centered capital letter 'A'. This design typically represents a high standard, optimal setting, or automatic adjustment feature. */
 _brightness_auto = 'brightness_auto',
-/** A graphic element consisting of emanating rays around a central point. It commonly signifies illumination controls, contrast settings, or brightness levels. */
+/** This icon depicts a highly stylized, multi-pointed star emblem. It signifies an empty or default setting for brightness levels. */
 _brightness_empty = 'brightness_empty',
-/** Depicts four radiating lines emanating from a central point. This icon often signifies a moderate or medium level of intensity for light, sound, or volume settings. */
+/** The icon features a stylized, multi-pointed badge outline surrounding a bold, centered capital letter D. This design typically serves as a marker or indicator for a specific feature or category within an interface. */
 _brightness_medium = 'brightness_medium',
-/** Indicates that personalized connection data can be used globally. This allows users to connect using their specific or private network identity rather than default settings. */
+/** The icon depicts a stylized depiction of the world or globe. It indicates the ability to use a custom or specific IP address for improved network routing or privacy. */
 _bring_your_own_ip = 'bring_your_own_ip',
-/** The icon depicts a stylized house with signal waves radiating from its top. It commonly indicates local network access or that a Wi-Fi broadcast is available at this location. */
+/** The icon features a mobile device positioned next to a Wi-Fi signal graphic. It indicates that the device is currently acting as a portable Wi-Fi source or hotspot. */
 _broadcast_on_home = 'broadcast_on_home',
-/** Depicts wireless signal radiating outward from a central point. This indicates localized broadcasting, often used for private networks or home connectivity. */
+/** This icon features a stylized house paired with a radiating Wi-Fi signal. It is used to denote a personal or local network broadcast within a residential setting. */
 _broadcast_on_personal = 'broadcast_on_personal',
-/** Depicts a rectangular frame with jagged edges and a broken appearance inside the boundary. This commonly indicates that an image or picture failed to load or is unavailable for viewing. */
+/** A simple square outline holds a pattern of jagged, broken lines. This design indicates that an image resource could not be found or displayed correctly. */
 _broken_image = 'broken_image',
-/** Depicts a stack of papers or multiple documents side-by-side. This suggests viewing available content, exploring options, or reviewing multiple resources. */
+/** The icon is a simple grid composed of four identically sized rectangles. It is generally used to represent a selection menu or a directory of available options. */
 _browse = 'browse',
-/** Shows a collection of stacked pages or documents streaming into an area, representing continuous content. It indicates the ability to track recent user activity or monitor aggregate data feeds. */
+/** The design depicts a rectangular screen containing a simple activity line or waveform. It generally represents reviewing usage patterns, browsing activity, or tracking information flow. */
 _browse_activity = 'browse_activity',
-/** A grid structure composed of multiple squares or rectangles is displayed. This typically signifies access to an album, collection, or gallery of media items. */
+/** A stylized circular clock face is displayed next to a dynamic, curved signal line. This icon commonly represents time tracking, loading status, or scheduled events. */
 _browse_gallery = 'browse_gallery',
-/** A depiction of a screen or webpage accompanied by an element suggesting refreshing or cycles. This generally indicates that the software has received important updates and requires installation. */
+/** The image depicts a computer monitor screen with a large downward arrow superimposed upon it. This symbol is used to indicate that software or browser content has been successfully updated or downloaded. */
 _browser_updated = 'browser_updated',
-/** The image depicts a laid out dining table setting with various implements and glassware. It typically signifies services or locations related to daytime meals, such as brunch or cafe visits. */
+/** The image features a simple table surface next to a tall, elegant drinking glass. It is commonly used to indicate a restaurant, a bar, or a dedicated dining experience. */
 _brunch_dining = 'brunch_dining',
-/** A handheld cleaning tool with visible bristles attached to a handle. It commonly represents the action of refreshing content, clearing data, or resetting settings. */
+/** The image shows a stylized icon of a paintbrush. It is commonly used to represent artistic tools or creative functions in software interfaces. */
 _brush = 'brush',
-/** A rounded shape with a narrow tail points down from the main body. It commonly indicates speech or thought, representing dialogue in comics or apps. */
+/** A directional arrow is contained within a circular outline. This symbol commonly represents a cyclical process, such as refreshing, resetting, or continuous data flow. */
 _bubble = 'bubble',
-/** It shows a chart made up of connected circles, resembling an interconnected bubble graph. This symbol is commonly used for visualizing market trends, financial data, or complex relationships between variables. */
+/** The icon depicts a collection of circles, each with a distinct size. This graphic is typically used to signify data analysis or a visualization of relative values. */
 _bubble_chart = 'bubble_chart',
-/** Multiple small circles are shown floating above each other. This icon typically represents communication, messaging, or a chat function. */
+/** The icon depicts one or more rounded or circular shapes, often used to represent a pop-up or notification. It generally signals new messages, system alerts, or pending information requiring the user's attention. */
 _bubbles = 'bubbles',
-/** The icon depicts an open bucket paired with a prominent checkmark symbol. This generally indicates successful completion, verification, or the confirmation of all tasks within a set scope. */
+/** The icon depicts a simple container, resembling a bucket, which contains a prominent checkmark. This symbol is commonly used to indicate successful completion, confirmation, or the approval of a checklist. */
 _bucket_check = 'bucket_check',
-/** Shows a small insect positioned near a sheet of paper or document. This symbol is typically used to denote the reporting of technical errors or software bugs. */
+/** The icon depicts a stylized insect, often referred to as a bug. It is commonly used to signify an error, a technical issue, or a report of a software bug. */
 _bug_report = 'bug_report',
-/** A stylized wrench is depicted, often associated with mechanical work or repair. It typically signifies a settings menu, maintenance options, or modification functionality. */
+/** The icon depicts a stylized adjustable wrench, a universal symbol of manual labor and repair. It is typically used to denote tools, maintenance modes, or configuration settings within software. */
 _build = 'build',
-/** Depicts an adjustable wrench enclosed within a circle. This commonly indicates tools, maintenance, or general configuration settings. */
+/** The icon illustrates a stylized wrench enclosed within a circular border. This symbol is commonly used to represent tools, maintenance, configuration, or general repair functions. */
 _build_circle = 'build_circle',
 /** The icon depicts a main rectangular frame containing multiple internal horizontal bars. It is used to visually represent data comparisons or track multiple measurements against a scale. */
 _bullet_chart = 'bullet_chart',
-/** A single-story house with a pitched roof and simple design is depicted. This icon generally suggests a cozy, approachable home or cottage setting. */
+/** The design is a clean, minimalist outline of a single-family home with a pitched roof. It is widely used to represent a residential address, shelter, or the general concept of home. */
 _bungalow = 'bungalow',
-/** It depicts a central point surrounded by radiating lines suggesting an explosion or intense energy. This symbol is typically used to indicate enhanced performance, high speed, or peak functionality. */
+/** The icon displays three vertical bars next to a square containing a mountain peak graphic. It commonly signifies a high-speed or burst mode for data transmission or connectivity. */
 _burst_mode = 'burst_mode',
-/** A stylized bus icon accompanied by an exclamation point in a triangle. This typically indicates an alert, delay, or important update regarding local bus routes or public transit service. */
+/** The icon shows a stylized transit bus alongside a clear warning sign featuring an exclamation point. This symbol is typically used to alert riders about service disruptions, delays, or important updates concerning public transportation. */
 _bus_alert = 'bus_alert',
-/** A map pin marker rests on top of an icon representing a bus or street transit line. This symbol is used to pinpoint a location or stop for public transportation routes on maps. */
+/** The icon combines the shape of a bus and a location pin marker. It is typically used to mark a specific bus stop, route, or transit location on a map. */
 _bus_map_pin = 'bus_map_pin',
-/** Depicts a vehicle similar to a bus running along fixed metal tracks. It commonly represents public transit options like trams or trolleys. */
+/** Depicting a bus and a railway car, this image represents different modes of conveyance. It commonly indicates options for public travel, such as buses and rail. */
 _bus_railway = 'bus_railway',
-/** Depicts a professional briefcase within an architectural or service context. This symbol often denotes business services, corporate amenities, or travel support areas. */
+/** This icon features a clean silhouette of a professional briefcase. It is typically used to signify a business center, professional services, or a collection of important assets. */
 _business_center = 'business_center',
-/** A rectangle showing a small square chip inserted into it. This symbol typically indicates modern and secure electronic payment processing. */
+/** The design features a solid silhouette of a briefcase contained within a rounded border. This symbol is commonly used to represent business travel, professional services, or essential corporate luggage. */
 _business_chip = 'business_chip',
-/** A stack of papers is shown alongside communication symbols, such as speech bubbles. This icon usually indicates a dedicated area for work correspondence or message history. */
+/** The design shows a document shape containing two arrows pointing in opposite directions. It is used to indicate the sending, receiving, or synchronized exchange of business messages. */
 _business_messages = 'business_messages',
-/** The icon shows a cluster of rectangular shapes, resembling a group of accessible buttons or switches. This typically indicates interactive elements, controls, or selectable choices within an application interface. */
+/** The design is a rectangular battery outline featuring a plus symbol inside the frame. This icon is commonly used to indicate that the device is actively charging or is at full capacity. */
 _buttons_alt = 'buttons_alt',
-/** A small, stylized house on stilts surrounded by trees. This commonly represents a vacation getaway or rustic retreat location. */
+/** The icon is a simple house silhouette. It is commonly used to represent a detached cottage or a rural dwelling. */
 _cabin = 'cabin',
-/** A looped cord with rectangular connectors at the ends. It typically represents electrical connectivity, power transfer, or data linkage. */
+/** This icon depicts a flexible electrical cord with a distinct plug attachment. It commonly signifies the process of charging a device or establishing a connection. */
 _cable = 'cable',
-/** A gondola cabin is shown descending on cables between buildings. This typically indicates a method of sightseeing or transporting people across an elevated urban area. */
+/** The design features a distinctive, enclosed vehicle resting upon tracks, resembling a historic tram or funicular. It commonly signifies public transit, specialized travel, or movement within an urban environment. */
 _cable_car = 'cable_car',
-/** A cyclical arrow design points back into a starting point. This indicates that information has been temporarily stored for faster access, or it may represent clearing out stored data. */
+/** The icon depicts two arrows forming a continuous, circular loop. It is typically used to indicate that content is being refreshed, synchronized, or reloaded. */
 _cached = 'cached',
-/** The symbol shows a repetitive wave or dot pattern, indicating structured movement across time. This usually represents the rhythm, timing, or predictable tempo of a process or sequence. */
+/** The icon displays a rhythmic pulse, characterized by a curved upper line and descending vertical lines. It is used to indicate the detection or reception of a signal. */
 _cadence = 'cadence',
-/** A small, layered cake adorned with candles. This frequently signifies celebrations or sweet treats for sharing. */
+/** The design depicts a simple, tiered cake with a candle on top. It is widely used to represent happy occasions, such as birthdays or celebrations. */
 _cake = 'cake',
-/** Depicts a decorated cake placed near a visible plus symbol. This generally indicates the option to add a celebration, party element, or special event setting. */
+/** A tiered cake with a candle is shown, alongside a plus symbol. This icon is commonly used to initiate or add a celebratory function. */
 _cake_add = 'cake_add',
-/** Represents an arithmetic formula or computational process using input values. This is used to derive total outcomes, generate metrics, or perform complex data modeling. */
+/** The icon is a square frame containing several prominent mathematical symbols, specifically a plus, minus, equals, and multiplication sign. It signifies the ability to perform arithmetic operations, indicating a function for calculation or data processing. */
 _calculate = 'calculate',
-/** Depicts a calendar interface connected to an external plus sign symbol. This indicates the option to add specialized features, integrations, or additional tools to scheduling views. */
+/** The icon displays a calendar graphic combined with a plus sign. It is typically used to initiate the process of adding a new entry or appointment to a schedule. */
 _calendar_add_on = 'calendar_add_on',
 /** A calendar is shown with overlaid scripting or workflow elements. This typically represents advanced scheduling automation, integration, or programmable features within the app. */
 _calendar_apps_script = 'calendar_apps_script',
