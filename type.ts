@@ -5157,135 +5157,135 @@ _cake_add = 'cake_add',
 _calculate = 'calculate',
 /** The icon displays a calendar graphic combined with a plus sign. It is typically used to initiate the process of adding a new entry or appointment to a schedule. */
 _calendar_add_on = 'calendar_add_on',
-/** A calendar is shown with overlaid scripting or workflow elements. This typically represents advanced scheduling automation, integration, or programmable features within the app. */
+/** The icon shows a stylized calendar page with a pointing hand gesture interacting with it. This symbol is commonly used for scheduling features, planning appointments, or managing a daily workload. */
 _calendar_apps_script = 'calendar_apps_script',
-/** A grid representing dates has been marked with a prominent checkmark. This usually indicates that an appointment or scheduled event on the calendar is confirmed or completed. */
+/** The icon depicts a calendar page overlaid with a confirmation checkmark. It is typically used to indicate that a planned event or task has been successfully completed or verified. */
 _calendar_check = 'calendar_check',
-/** This image depicts a clock overlaid onto a page marked with dates. It typically represents scheduling, appointments, or tracking time-sensitive events on a calendar basis. */
+/** The icon combines a stylized calendar or document with a circular clock face. It is commonly used to represent setting, viewing, or managing scheduled events and appointments. */
 _calendar_clock = 'calendar_clock',
-/** A calendar featuring a padlock icon is displayed. This typically indicates that access to scheduled dates or events is restricted and requires authorization. */
+/** The image shows a calendar page overlaid with a security padlock. It is typically used to indicate that scheduled events or time-sensitive data are protected by strong encryption. */
 _calendar_lock = 'calendar_lock',
-/** This depiction combines a calendar grid with utensils like forks and spoons. It is typically used to indicate scheduled times for meals, dining events, or meal planning. */
+/** The design illustrates a fork and a knife placed upon a simple, bordered surface. This icon is commonly used to represent dining reservations, scheduled meals, or restaurant services. */
 _calendar_meal = 'calendar_meal',
-/** Depicts a calendar page with elements suggesting food or a structured meal plan. This icon typically indicates the scheduling of meals, dietary logging, or reservations. */
+/** The icon features a square frame, resembling a calendar, with a stylized cloud symbol centered within. This design typically represents scheduling or planning related to cloud data, backups, or synchronization events. */
 _calendar_meal_2 = 'calendar_meal_2',
-/** Shows a grid layout arranged in rows and columns representing the days of a specific month. This icon is commonly used for date selection or visualizing a schedule's timeline. */
+/** The icon depicts a stylized monthly calendar, featuring a grid structure for displaying dates. It is commonly used to manage schedules, track appointments, or view time-based planning. */
 _calendar_month = 'calendar_month',
-/** A grid layout is displayed, featuring numbered blocks representing months and days. This icon is used to indicate scheduling functions, booking appointments, or viewing today's date. */
+/** The icon is a simple, square representation of a calendar page. It is used to signify dates, scheduling, and the tracking of events. */
 _calendar_today = 'calendar_today',
-/** A square box with the number one inside it and surrounding lines suggesting a monthly format. This is typically used to select or view details specific to a particular day. */
+/** The design features three horizontal lines, with the central line forming a solid, thick rectangle. This icon is commonly used to denote a structured, day-specific view, such as a calendar or a daily agenda. */
 _calendar_view_day = 'calendar_view_day',
-/** A segmented grid displays the days of a month in a typical calendar format. It is commonly used to navigate and view dates over an extended period. */
+/** A rectangular grid composed of uniform squares is depicted in the icon. It signifies a structured or organized view, commonly used to represent a calendar month or a tiled display. */
 _calendar_view_month = 'calendar_view_month',
-/** Depicts a grid structure divided into seven vertical columns and multiple rows. It is commonly used to indicate weekly schedules, date viewing, or planning time-based events. */
+/** The design features five prominent vertical bars standing next to each other. This icon is used to represent a weekly schedule, timeline, or calendar view. */
 _calendar_view_week = 'calendar_view_week',
-/** Depicts a stylized graphic of a telephone handset, often enclosed in a circle or bracket. This symbol typically indicates features related to voice communication, making calls, or contacting someone. */
+/** The design shows a classic telephone receiver handset. It is commonly used to represent phone calls, contact information, or general communication features. */
 _call = 'call',
-/** Depicts a telephone handset being placed down or separated from the body. This is used to signify that an active voice call has been ended or disconnected. */
+/** A simple, elegant curve with two tapered ends forms the design. This icon typically indicates that a phone call has been ended or disconnected. */
 _call_end = 'call_end',
-/** Depicts a stacked list, typically showing entries for various communications. This panel allows users to view a detailed history of their calls, including missed or completed contacts. */
+/** The design shows a phone handset positioned next to a set of horizontal lines. This symbol generally represents the record or history of phone calls. */
 _call_log = 'call_log',
-/** A graphic depiction of a vintage telephone receiver is shown. This indicates that communication was successful or that a call has been made. */
+/** The icon depicts a simple line forming an arrow pointing diagonally up and to the right. It is typically used to indicate that content can be expanded, opened, or navigated to a sub-level. */
 _call_made = 'call_made',
-/** Two phone handset outlines are joined together at a central junction point. This indicates the function of merging two or more separate calls into one session. */
+/** A solid arrow points directly upward in this icon. It is typically used to signify an increase or advancement. */
 _call_merge = 'call_merge',
-/** A stylized drawing of a telephone receiver is shown in an inactive or failed state. This typically indicates that a call attempt was made but was unanswered or did not connect. */
+/** The design features a bold, stylized V-shape created by two diverging arrowheads. This icon generally signals a pending event, a state of divergence, or a notification that requires attention. */
 _call_missed = 'call_missed',
-/** The symbol depicts a stylized telephone interface showing varying call indicators. It typically signals communication history, such as a missed call or an outgoing call attempt. */
+/** The icon consists of two connected lines forming a sharp arrow pointing from the bottom-left toward the top-right. This symbol commonly represents an outgoing action, such as a missed or active call. */
 _call_missed_outgoing = 'call_missed_outgoing',
-/** Signal waves are displayed radiating outward from a central point. This indicates the perceived quality and stability of the current voice connection. */
+/** The icon depicts a stylized telephone handset. It is used to symbolize phone calls, contact functions, and general communication. */
 _call_quality = 'call_quality',
-/** A phone handset is shown with a small incoming indicator near the receiver. This typically indicates that a call has arrived and requires attention. */
+/** The symbol is a simple checkmark pointing down. It is used to confirm that a call has been successfully connected or received. */
 _call_received = 'call_received',
-/** A central path visibly divides into multiple directional lines. This typically indicates a point where one process splits into several alternatives or branches out. */
+/** The illustration consists of two directional arrows pointing away from a common origin point. It typically denotes a split function, representing the divergence or simultaneous comparison of two separate paths or processes. */
 _call_split = 'call_split',
-/** Depicts a graphical element designed to initiate an immediate response from the user. It is typically used to direct attention and guide users toward completing a desired action. */
+/** The image depicts a bold, rectangular shape with a horizontal line centered within its boundaries. This design is commonly used to signify a primary call to action, urging the user to interact or proceed. */
 _call_to_action = 'call_to_action',
-/** A device with a lens and viewing window is depicted. This commonly signifies functions related to photography or visual capture. */
+/** The design features a circular aperture composed of overlapping blades. It is commonly used in digital interfaces to represent camera settings and photography controls. */
 _camera = 'camera',
-/** Depicts a security or video camera mounted inside an occupied space. This symbol typically indicates features related to indoor monitoring, viewing, or recording functions. */
+/** The icon depicts a house silhouette containing a camera graphic. It is typically used to denote video or camera services within a domestic location. */
 _camera_indoor = 'camera_indoor',
-/** A camera is mounted on an exterior structure, typically positioned to monitor a surrounding area. This commonly represents security features or external monitoring systems for a property. */
+/** The design features a stylized house silhouette alongside a video camera emblem. This icon commonly represents external surveillance or a smart security camera installed at a residence. */
 _camera_outdoor = 'camera_outdoor',
-/** Depicts a stack of overlapping pictures or images. This typically signifies access to your device's complete library of stored media. */
+/** The icon depicts a stylized rectangular badge or storage card with segmented features. It typically represents the complete archive or collection of files stored on a device. */
 _camera_roll = 'camera_roll',
-/** This symbol depicts a recording device combined with a film strip or media progress indicator. It is typically used to signify the ability to capture, record, or watch multimedia content. */
+/** The design features a simple, stylized outline of a camera with a central lens. This icon is widely used to denote functions related to taking photos or recording videos. */
 _camera_video = 'camera_video',
-/** Shows two distinct representations of cameras linked by a switching mechanism. This function allows users to easily toggle between the device's front and rear lenses for different capture needs. */
+/** The illustration depicts a camera image encircled by a sweeping, rotational arrow design. It commonly signifies the ability to toggle the active camera, such as switching between the front and rear lenses. */
 _cameraswitch = 'cameraswitch',
-/** It depicts a loudspeaker projecting sound waves outward. It usually signals a promotion, an organized event, or general public announcement. */
+/** The icon depicts a megaphone or loudspeaker emitting radiating sound waves. It is typically used to represent broadcasting, making an announcement, or indicating speech volume. */
 _campaign = 'campaign',
-/** Depicts a stylized representation of an outdoor recreational area with tents and natural elements. It typically indicates available sites or services for overnight camping accommodation. */
+/** The icon is a simple, geometric outline of a pitched tent. It is commonly used to symbolize camping, outdoor travel, or temporary shelter. */
 _camping = 'camping',
-/** It depicts two intersecting diagonal lines forming an X shape. This symbol typically indicates the ability to close a window, remove content, or cancel an action. */
+/** The design features a prominent 'X' mark centered within a circle. It is universally used to signify canceling an action, closing a window, or dismissing a selection. */
 _cancel = 'cancel',
-/** Depicts an 'X' or stop symbol commonly placed over content. It signifies the action to immediately abort a presentation or cancel an ongoing workflow. */
+/** The design features a bold cross mark centered within a clean square outline. This symbol typically indicates the action of dismissing, canceling, or closing an ongoing presentation or view. */
 _cancel_presentation = 'cancel_presentation',
-/** Depicts a circular clock element next to an arrow pointing away from the center. This icon is commonly used for canceling or withdrawing a previously scheduled action or communication. */
+/** The icon visually depicts a stylized, angular symbol alongside a circle containing a cancellation mark. It is used to indicate the action of canceling or rejecting a scheduled message or transmission. */
 _cancel_schedule_send = 'cancel_schedule_send',
-/** A single candle held upright is depicted. It often symbolizes remembrance, commemoration, or a guiding light. */
+/** The design illustrates a stylized candle with a visible flame rising from its wick, resting on a base. It is commonly used to symbolize light, warmth, hope, or quiet reflection. */
 _candle = 'candle',
-/** The image shows a chart composed of vertical bars with rectangular bodies and connecting lines. This visualization is commonly used to track the historical movement and volatility of asset prices in financial markets. */
+/** The icon displays two vertical bars with lines extending from their top and bottom. It is commonly used to illustrate the fluctuations and trends of stock prices in financial markets. */
 _candlestick_chart = 'candlestick_chart',
-/** A cluster of distinctly shaped green leaves is depicted in a natural arrangement. This symbol often represents nature, herbal remedies, or a feeling of calm and tranquility. */
+/** The icon depicts a stylized cannabis leaf with its characteristic palmate and pointed lobes. It is commonly used to symbolize cannabis, relaxation, or a calm, meditative state of mind. */
 _cannabis = 'cannabis',
-/** It depicts a gateway positioned over a wireless signal graphic. This indicates that network access is restricted and requires authentication or login before proceeding. */
+/** The design features a stylized representation of the world alongside a directional arrow. This icon often signals that network access is restricted and requires a specific step, such as logging in, before browsing the internet. */
 _captive_portal = 'captive_portal',
-/** A lens and film strip are contained within a square boundary. This typically indicates the function to take a picture, record video, or capture content. */
+/** The icon depicts a simple, thick-bordered rectangle. It generally indicates a frame, a selection area, or a feature designed to focus on specific content. */
 _capture = 'capture',
-/** The image depicts multiple vehicles clustered together in a state of impact or damage. It is used to signify a traffic accident, collision site, or road hazard. */
+/** It shows vehicles impacting each other dramatically. This symbol signifies a car crash, often used in emergency or transportation alerts. */
 _car_crash = 'car_crash',
-/** Depicts horizontal lines with a curve on the left side of a windshield icon. This symbol is used to activate the defroster function for that specific section of glass. */
+/** The icon depicts a stylized representation of vehicle climate control. It is used to engage the defrost feature specifically for the left side of the car. */
 _car_defrost_left = 'car_defrost_left',
-/** The image depicts a pane of frosted or foggy glass with directional arrows pointing toward clearing it. This sign signals that the car's windows need to be defrosted or cleared due to condensation or frost. */
+/** No description. */
 _car_defrost_low_left = 'car_defrost_low_left',
-/** A wavy depiction is placed in the lower right corner of a surface. This indicates an activated vent for defrosting or heating that specific area of the vehicle's glass. */
+/** A silhouette of a person sitting in a vehicle is shown beneath a curved indicator featuring two upward arrows. This symbol indicates that the car's defrosting function is currently activated. */
 _car_defrost_low_right = 'car_defrost_low_right',
-/** Depicts an arrow pattern showing airflow across the center-left portion of a windshield. It indicates that the vehicle's heating system will provide defrosting air to this area. */
+/** The icon illustrates a directional indicator within a vehicle's climate control system. It is used to activate the defrost or heating function for the middle-left portion of the car. */
 _car_defrost_mid_left = 'car_defrost_mid_left',
-/** A fan blowing air pattern is shown across a vertical surface. This indicates the activation of the defrost function to clear condensation or fog from that side of the windshield. */
+/** The icon depicts a car window with directional indicators focused on the lower-left quadrant. This symbol is used to activate the defrost or heating function for that specific side of the vehicle. */
 _car_defrost_mid_low_left = 'car_defrost_mid_low_left',
-/** The icon shows waves emanating from a directional arrow pointing down and right. This indicator typically means that the vehicle's rear defroster or ventilation system is active. */
+/** The icon illustrates a car silhouette with arrows showing airflow originating from the top and directed down the right side. This symbol indicates that the climate control system is active, specifically engaging the defrost or heating function on the right side of the vehicle. */
 _car_defrost_mid_low_right = 'car_defrost_mid_low_right',
-/** Depicts a car windshield with radiating lines centered on the right side. This usually indicates that the defrost feature is active or available for clear viewing glass. */
+/** The image depicts a silhouette of a person seated in a vehicle with directional arrows pointing toward them. This symbol is used to activate the defrost or heating function specifically for the right side of the car. */
 _car_defrost_mid_right = 'car_defrost_mid_right',
-/** Depicts an indication for defrost functionality aimed to the right side of the vehicle. This feature is used to activate heating elements that clear moisture and fog from windshield glass. */
+/** This icon represents a climate control setting within a vehicle. It is used to activate the defrost or heating function specifically targeting the right-hand side of the car. */
 _car_defrost_right = 'car_defrost_right',
-/** It depicts a stylized representation of air moving from the lower left side. This symbol indicates active ventilation or climate control settings within a vehicle. */
+/** The icon depicts a seated figure accompanied by a downward arrow. This symbol is used to indicate the option to recline the seat. */
 _car_fan_low_left = 'car_fan_low_left',
-/** The icon shows stylized curved lines representing a stream of air coming from the lower left area. It typically signifies that the vehicle’s climate control or airflow system is active and engaged. */
+/** The design depicts a person seated with an arrow indicating airflow directed towards them. This icon signifies the option to activate a cooling fan specifically for the left seat. */
 _car_fan_low_mid_left = 'car_fan_low_mid_left',
-/** A fan symbol positioned in the lower right corner of a console or dash panel. This indicates that the vehicle's climate control system is active, directing airflow from this side. */
+/** A seated silhouette is shown with a downward arrow pointing toward the seat area. This icon typically represents activating seat cooling or adjusting the recline position. */
 _car_fan_low_right = 'car_fan_low_right',
-/** It depicts a stylized fan icon positioned within an automotive context. This typically indicates ventilation controls or available fresh air flow settings in a vehicle. */
+/** The icon depicts a silhouette of a person seated with a directional arrow pointing to the left. It is commonly used to indicate movement, such as turning left, or to show navigational options. */
 _car_fan_mid_left = 'car_fan_mid_left',
-/** The symbol depicts a fan structure positioned near the lower right console of a vehicle. This typically indicates available airflow or climate control settings for that side of the car. */
+/** The icon depicts a seated figure with arrows indicating the direction of air flow or adjustment. It is commonly used to control or modify the climate functions of the seat, such as adjusting fan direction or cooling. */
 _car_fan_mid_low_right = 'car_fan_mid_low_right',
-/** A stylized representation of an oscillating fan mounted in the mid-right section. This icon is commonly used to indicate active air circulation or climate control features in a car. */
+/** A seated figure is shown with a directional arrow pointing toward them. It indicates the availability of targeted air circulation, such as a fan or personalized climate control setting. */
 _car_fan_mid_right = 'car_fan_mid_right',
-/** It depicts airflow lines moving back towards the interior of the car. Using this setting circulates cabin air inside the vehicle to maintain temperature and humidity. */
+/** The illustration depicts a simple outline of a car with an internal arrow showing a circular flow. This symbol indicates that the ventilation system is set to recirculate the cabin air, keeping it inside the vehicle. */
 _car_fan_recirculate = 'car_fan_recirculate',
-/** Shows two arrows forming a closed loop within a windshield fan icon. This setting circulates the existing cabin air and prevents outdoor pollutants from entering the vehicle. */
+/** The icon depicts a vehicle silhouette accompanied by a looping arrow graphic. This symbol is used to indicate that the car's air conditioning system is set to recirculate cabin air. */
 _car_fan_recirculate_2 = 'car_fan_recirculate_2',
-/** A cogwheel is displayed next to an automobile silhouette. This typically indicates options related to maintenance, technical settings, or drive mechanics. */
+/** The design features a simple outline of a vehicle accompanied by an adjacent gear icon. This combination is typically used to represent automotive service, maintenance, or mechanical settings. */
 _car_gear = 'car_gear',
-/** This symbol depicts a padlock over or near an automobile outline. It indicates that the vehicle is secured, suggesting protection or locked status. */
+/** The icon depicts a vehicle silhouette alongside a clear lock symbol. It is commonly used to indicate that the car is locked, secured, or requires specific access. */
 _car_lock = 'car_lock',
-/** A vehicle's outer side mirror is displayed with an integrated heat symbol. This indicates that the mirror has a defroster function, helpful for clear visibility in cold weather. */
+/** The design features a car-related component with heat waves surrounding it. It is used to signal that the defroster or heater for that particular area is currently active. */
 _car_mirror_heat = 'car_mirror_heat',
-/** A stylized depiction of a passenger car is shown. This suggests the availability of vehicles for rent or temporary transportation booking. */
+/** The design features a stylized car silhouette positioned beneath a key icon. This icon is commonly used to represent car rental services or the ability to access a vehicle. */
 _car_rental = 'car_rental',
-/** Depicts a vehicle positioned near specialized equipment suggesting maintenance work. This icon generally indicates auto service, repairs, or mechanic assistance. */
+/** The design shows a clear outline of a passenger car. The accompanying symbol generally indicates automotive servicing or vehicle maintenance. */
 _car_repair = 'car_repair',
 /** The design depicts a side view of a car seat with a diagonal slash drawn across the entire object. This symbol typically warns that the seat is unusable, deactivated, or that its function is currently off. */
 _car_seat_off = 'car_seat_off',
-/** A rectangular plate is depicted on the exterior of a vehicle. This symbol typically relates to vehicle identification, parking status, or local transportation service alerts. */
+/** The icon depicts a stylized car accompanied by a distinct tag or label. It is typically used to represent vehicle services, such as car rentals, taxi bookings, or general transportation alerts. */
 _car_tag = 'car_tag',
-/** It depicts a horizontal identification or membership card. This symbol is used to represent customer status, belonging, or accessing member-exclusive features. */
+/** The icon depicts a stylized rectangular card. It is used to symbolize identification, membership, or a secure access pass. */
 _card_membership = 'card_membership',
-/** A card is depicted alongside various types of luggage and travel bags. This commonly indicates access to transit services, identification needed for journeys, or baggage policies. */
+/** The icon illustrates a minimalist, stylized outline of a structured bag or briefcase. It is typically used to represent travel, luggage, or the transport of important items. */
 _card_travel = 'card_travel',
-/** A heart accompanied by a spinning indicator suggests data retrieval is in progress. This typically indicates that cardiac or health information is currently loading into view. */
+/** The design is a stylized heart silhouette with horizontal lines crossing through its center. This icon commonly signifies health monitoring, vital signs, or cardiac activity tracking. */
 _cardio_load = 'cardio_load',
 /** It depicts a stylized heart with an electrocardiogram wave running across it. This symbol represents cardiovascular health, monitoring vital signs, and cardiac care services. */
 _cardiology = 'cardiology',
